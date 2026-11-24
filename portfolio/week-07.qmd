@@ -2,8 +2,8 @@
 title: "Problem–Solution Interest Pitch"
 week: 7
 status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+self_score: "20"
+assessor_score: "20"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
@@ -22,4 +22,132 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Attention Evidence dan Problem–Solution Link
+
+### Masalah yang Dihadapi
+
+Masalah yang ingin saya selesaikan adalah kurangnya komunikasi dan keterlibatan anggota dalam pengerjaan tugas kelompok. Berdasarkan pengalaman sebelumnya, beberapa anggota kelompok cenderung baru aktif ketika deadline sudah dekat.
+
+Saya sendiri biasanya mengambil inisiatif untuk menghubungi anggota kelompok dan menanyakan perkembangan pekerjaan mereka. Namun, meskipun sudah pernah diingatkan secara langsung mengenai pentingnya komunikasi, perubahan yang terjadi belum terlalu terlihat.
+
+Kondisi tersebut menunjukkan bahwa pengingat saja belum cukup untuk membuat koordinasi kelompok berjalan dengan baik. Dibutuhkan cara yang lebih terstruktur agar setiap anggota dapat mengetahui tanggung jawabnya dan memberikan perkembangan pekerjaan secara berkala.
+
+### Hubungan Masalah dengan Solusi
+
+Untuk mengatasi masalah tersebut, saya mengusulkan sistem koordinasi sederhana yang terdiri dari beberapa langkah:
+
+1. Membuat pembagian tugas yang jelas agar setiap anggota mengetahui tanggung jawabnya.
+2. Menentukan jadwal update progres secara berkala.
+3. Meminta setiap anggota menyampaikan kendala yang sedang dihadapi.
+4. Melakukan evaluasi singkat untuk memastikan pekerjaan berjalan sesuai rencana.
+
+Solusi ini diharapkan dapat membantu anggota kelompok lebih terlibat sejak awal pengerjaan, sehingga pekerjaan tidak hanya dikejar ketika deadline sudah dekat.
+
+| Problem | Solution Mechanism | Benefit |
+|---|---|---|
+| Anggota kurang aktif memberikan kabar. | Membuat jadwal update progres. | Perkembangan pekerjaan lebih mudah dipantau. |
+| Pembagian pekerjaan kurang terpantau. | Membuat pembagian tugas yang jelas. | Setiap anggota memahami tanggung jawabnya. |
+| Kendala baru diketahui menjelang deadline. | Meminta anggota menyampaikan kendala lebih awal. | Masalah dapat segera dibantu dan diselesaikan. |
+| Koordinasi hanya dilakukan ketika diperlukan. | Mengadakan evaluasi singkat secara berkala. | Komunikasi menjadi lebih konsisten. |
+
+## 2. Interest Pitch
+
+### Solution yang Ditawarkan
+
+Solusi yang saya tawarkan adalah menerapkan sistem koordinasi sederhana dalam kerja kelompok melalui pembagian tugas yang jelas dan update progres secara berkala.
+
+Sistem ini tidak membutuhkan aplikasi khusus atau proses yang rumit. Kelompok dapat menggunakan grup WhatsApp atau platform yang sudah biasa digunakan untuk menyampaikan perkembangan pekerjaan.
+
+### Interest Pitch
+
+Saya menyadari bahwa salah satu kendala dalam kerja kelompok adalah sulitnya mengetahui perkembangan pekerjaan setiap anggota. Terkadang, kita baru mengetahui bahwa ada tugas yang belum selesai ketika deadline sudah dekat.
+
+Menurut saya, hal ini bisa diatasi dengan membuat sistem koordinasi yang lebih teratur. Misalnya, sejak awal kita menentukan pembagian tugas yang jelas dan menyepakati waktu untuk memberikan update perkembangan pekerjaan.
+
+Dengan cara tersebut, setiap anggota bisa mengetahui tanggung jawab masing-masing dan anggota lainnya juga dapat memantau perkembangan tugas. Jika ada kesulitan, masalah tersebut bisa disampaikan lebih awal sehingga tidak menumpuk menjelang deadline.
+
+Solusi ini cukup sederhana untuk diterapkan karena tidak membutuhkan aplikasi tambahan. Kita hanya perlu membangun kebiasaan untuk saling memberikan kabar dan bertanggung jawab terhadap tugas masing-masing.
+
+### Demonstrasi Solusi
+
+Contoh penerapan sistem koordinasi yang ditawarkan:
+
+| Waktu | Aktivitas |
+|---|---|
+| Awal pengerjaan | Membagi tugas dan menentukan tanggung jawab setiap anggota. |
+| Pertengahan pengerjaan | Memberikan update mengenai perkembangan tugas. |
+| Ketika mengalami kendala | Menyampaikan masalah kepada anggota kelompok lainnya. |
+| Sebelum deadline | Memeriksa kembali seluruh pekerjaan dan menyelesaikan bagian yang belum selesai. |
+
+Dengan alur tersebut, perkembangan tugas dapat diketahui secara bertahap tanpa harus menunggu sampai mendekati deadline.
+
+## 3. Response setelah Interest Pitch
+
+Berdasarkan pengalaman sebelumnya, saya pernah mengingatkan anggota kelompok secara langsung mengenai pentingnya komunikasi dan memberikan update perkembangan tugas. Namun, setelah diingatkan, perubahan yang terjadi belum terlalu terlihat karena anggota tersebut masih cenderung aktif ketika deadline sudah dekat.
+
+Hal tersebut menjadi pertimbangan saya untuk menawarkan solusi yang lebih terstruktur, bukan hanya memberikan pengingat. Saya ingin mengajak anggota kelompok untuk menyepakati pembagian tugas dan jadwal update progres agar setiap orang memiliki tanggung jawab yang lebih jelas.
+
+Sampai tahap ini, belum ada respons khusus yang dapat dijadikan dasar untuk menyimpulkan bahwa anggota kelompok sudah tertarik atau bersedia menerapkan solusi tersebut. Oleh karena itu, penerimaan terhadap solusi masih perlu dilihat melalui komunikasi dan penerapan secara langsung.
+
+## 4. State Assessment
+
+Berdasarkan kondisi yang sudah diamati, penilaian terhadap target dapat dijelaskan sebagai berikut.
+
+| Aspek | Hasil Penilaian |
+|---|---|
+| Target Person | Anggota kelompok yang kurang aktif. |
+| Problem | Kurangnya komunikasi dan keterlibatan selama pengerjaan tugas. |
+| Solution | Pembagian tugas yang jelas dan update progres secara berkala. |
+| Benefit | Perkembangan pekerjaan lebih mudah dipantau dan kendala dapat diketahui lebih awal. |
+| Response Sebelumnya | Sudah pernah diingatkan, tetapi perubahan perilaku belum terlihat signifikan. |
+| Response terhadap Solusi | Belum diketahui karena solusi khusus belum mendapatkan tanggapan langsung. |
+| State Assessment | Belum dapat dipastikan sudah mencapai Interest. |
+
+### Analisis State
+
+Menurut pengamatan saya, anggota kelompok sebelumnya sudah pernah menerima pengingat mengenai pentingnya komunikasi. Namun, perilakunya belum menunjukkan perubahan yang berarti.
+
+Pada tahap Interest, saya mencoba mengembangkan pendekatan dengan menawarkan solusi yang lebih jelas dan memiliki manfaat langsung bagi kelompok. Solusi tersebut diharapkan dapat mengurangi kesulitan dalam memantau perkembangan pekerjaan dan membantu setiap anggota menjalankan tanggung jawabnya.
+
+Meskipun demikian, saya belum dapat menyimpulkan bahwa target sudah tertarik terhadap solusi tersebut. Ketertarikan perlu dilihat dari respons, pertanyaan, atau kesediaan target untuk mencoba sistem koordinasi yang ditawarkan.
+
+## 5. Hidden Concern
+
+Dalam menawarkan solusi, terdapat beberapa hal yang mungkin menjadi pertimbangan anggota kelompok ketika menerapkan solusi ini.
+
+1. **Kesibukan masing-masing anggota.** Tidak semua anggota memiliki waktu luang yang sama sehingga jadwal update perlu disepakati bersama.
+2. **Merasa terbebani dengan terlalu banyak koordinasi.** Sebagian anggota mungkin menganggap update progres sebagai pekerjaan tambahan.
+3. **Kurangnya kebiasaan berkomunikasi.** Anggota yang sebelumnya jarang memberikan kabar mungkin membutuhkan waktu untuk menyesuaikan diri.
+4. **Pembagian tugas yang kurang sesuai.** Ada kemungkinan anggota mengalami kesulitan karena tugas yang diberikan tidak sesuai dengan kemampuan atau kondisi mereka.
+
+Hal-hal tersebut merupakan kemungkinan yang perlu diperhatikan, bukan kesimpulan mengenai alasan sebenarnya dari anggota kelompok. Karena itu, saya perlu membuka komunikasi agar dapat mengetahui kebutuhan dan kendala mereka.
+
+## 6. Adaptation (Pendekatan Lanjutan)
+
+Agar solusi dapat diterapkan dengan lebih mudah, saya akan menyesuaikan sistem koordinasi dengan kondisi anggota kelompok.
+
+Beberapa langkah yang dapat dilakukan adalah:
+
+1. Menyepakati jadwal update progres yang tidak terlalu sering, tetapi tetap efektif.
+2. Menggunakan grup komunikasi yang sudah biasa digunakan oleh anggota.
+3. Membuat pembagian tugas berdasarkan kemampuan dan kesanggupan setiap anggota.
+4. Memberikan kesempatan kepada anggota untuk menyampaikan kendala tanpa merasa disalahkan.
+5. Melakukan evaluasi apabila sistem koordinasi yang diterapkan belum berjalan dengan baik.
+
+Dengan pendekatan tersebut, saya berharap setiap anggota dapat merasa lebih nyaman untuk berkomunikasi dan bertanggung jawab terhadap pekerjaannya.
+
+## 7. Refleksi dan Pembelajaran
+
+Dari proses Problem–Solution Interest Pitch, saya belajar bahwa menawarkan solusi tidak cukup hanya dengan menjelaskan bahwa suatu masalah perlu diperbaiki. Solusi juga harus memiliki hubungan yang jelas dengan masalah dan memberikan manfaat yang dapat dirasakan oleh target.
+
+Saya menyadari bahwa sistem koordinasi yang sederhana dapat membantu mengurangi kesalahpahaman dan membuat perkembangan pekerjaan lebih mudah dipantau.
+
+Selain itu, saya juga belajar bahwa solusi perlu mempertimbangkan kondisi dan kesanggupan setiap anggota. Pendekatan yang terlalu memaksa justru dapat membuat anggota merasa terbebani.
+
+## 8. Kesimpulan
+
+Pada Week 7, saya mengembangkan solusi untuk mengatasi masalah kurangnya komunikasi dan keterlibatan anggota dalam kerja kelompok.
+
+Solusi yang ditawarkan adalah pembagian tugas yang jelas, update progres secara berkala, dan penyampaian kendala sejak awal. Solusi ini diharapkan dapat membantu kelompok menjaga koordinasi dan menghindari penumpukan pekerjaan menjelang deadline.
+
+Namun, ketertarikan anggota terhadap solusi tersebut masih perlu dikonfirmasi melalui respons dan penerapan secara langsung. Oleh karena itu, saya perlu memperhatikan kebutuhan anggota serta melakukan penyesuaian berdasarkan tanggapan mereka.

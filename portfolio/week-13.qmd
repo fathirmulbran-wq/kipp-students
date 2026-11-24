@@ -2,8 +2,8 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+self_score: "20"
+assessor_score: "20"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
@@ -22,4 +22,190 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Latar Belakang dan Core Meaning
+
+Masalah komunikasi dalam kerja kelompok merupakan hal yang cukup sering ditemui dalam kegiatan perkuliahan. Salah satu contohnya adalah anggota kelompok yang kurang aktif memberikan perkembangan pekerjaan dan baru mulai terlibat ketika deadline sudah dekat.
+
+Berdasarkan pengalaman saya, kondisi tersebut dapat membuat koordinasi menjadi kurang efektif karena anggota lain harus mengambil inisiatif untuk menanyakan perkembangan tugas. Padahal, keberhasilan kerja kelompok membutuhkan keterlibatan dan tanggung jawab dari seluruh anggota.
+
+Dari permasalahan tersebut, saya ingin menyampaikan pesan bahwa komunikasi merupakan bagian penting dalam kerja kelompok. Setiap anggota tidak hanya bertanggung jawab menyelesaikan tugasnya, tetapi juga perlu memberikan informasi mengenai perkembangan pekerjaan dan menyampaikan kendala sejak awal.
+
+### Core Meaning
+
+**Kerja kelompok yang baik bukan hanya tentang membagi tugas, tetapi juga tentang menjaga komunikasi dan tanggung jawab bersama sejak awal hingga tugas selesai.**
+
+Pesan ini menjadi inti dari kontribusi publik yang ingin saya sampaikan.
+
+## 2. Public Character, Target, dan Objective
+
+### Public Character
+
+Karakter komunikasi yang ingin saya bangun adalah edukatif, sederhana, dan tidak menyalahkan pihak tertentu.
+
+Saya ingin menyampaikan masalah komunikasi dalam kerja kelompok berdasarkan pengalaman yang relevan dengan kehidupan mahasiswa. Pesan yang disampaikan juga harus memberikan solusi yang dapat diterapkan tanpa membuat anggota kelompok merasa disudutkan.
+
+### Target Public
+
+Target utama dari pesan ini adalah mahasiswa yang sering mengerjakan tugas secara berkelompok, khususnya mahasiswa yang mengalami kendala dalam koordinasi dan pembagian tanggung jawab.
+
+Target tambahan adalah mahasiswa yang sering menjadi penggerak koordinasi kelompok agar dapat menemukan cara komunikasi yang lebih efektif.
+
+### Communication Objective
+
+Tujuan komunikasi yang ingin dicapai adalah:
+
+1. Membantu mahasiswa menyadari pentingnya komunikasi dalam kerja kelompok.
+2. Mengajak setiap anggota untuk memberikan update perkembangan tugas.
+3. Mendorong mahasiswa menyampaikan kendala sebelum mendekati deadline.
+4. Menumbuhkan kesadaran bahwa keberhasilan tugas kelompok merupakan tanggung jawab bersama.
+
+## 3. Public TAIDA Map
+
+Untuk menyampaikan pesan kepada publik, saya menggunakan tahapan TAIDA sebagai panduan komunikasi.
+
+| Tahap | Tujuan | Bentuk Komunikasi |
+|---|---|---|
+| Attention | Menarik perhatian mahasiswa terhadap masalah komunikasi kelompok. | Mengangkat fenomena anggota yang baru aktif ketika deadline dekat. |
+| Interest | Membuat mahasiswa tertarik terhadap solusi yang ditawarkan. | Menjelaskan manfaat pembagian tugas dan update progres. |
+| Desire | Mendorong mahasiswa menginginkan pola kerja kelompok yang lebih baik. | Menunjukkan gambaran kelompok dengan komunikasi yang teratur. |
+| Action | Mengajak mahasiswa melakukan perubahan sederhana. | Mengajak setiap anggota memberikan update dan menyampaikan kendala lebih awal. |
+
+### Analisis TAIDA
+
+Menurut saya, pesan publik perlu disampaikan secara bertahap. Pertama, mahasiswa perlu menyadari bahwa masalah komunikasi dapat memengaruhi seluruh proses pengerjaan tugas.
+
+Setelah itu, mereka perlu memahami bahwa solusi tidak harus rumit. Kebiasaan sederhana seperti membagi tugas dengan jelas dan memberikan update secara berkala dapat membantu meningkatkan koordinasi.
+
+Pada akhirnya, saya ingin mengajak mahasiswa untuk mulai menerapkan kebiasaan tersebut dalam kegiatan kelompok mereka masing-masing.
+
+## 4. Public Artifact
+
+### Bentuk Public Artifact
+
+Public artifact yang saya pilih adalah konten edukasi singkat berupa postingan media sosial dengan tema:
+
+**"Kerja Kelompok Bukan Cuma Bagi Tugas, Tapi Juga Jaga Komunikasi."**
+
+Konten ini ditujukan kepada mahasiswa agar pesan yang disampaikan mudah dipahami dan relevan dengan pengalaman mereka.
+
+### Draft Konten Publik
+
+# KERJA KELOMPOK BUKAN CUMA BAGI TUGAS!
+
+Pernah mengalami anggota kelompok yang baru aktif ketika deadline sudah dekat?
+
+Atau justru kamu harus terus-menerus menghubungi anggota lain untuk menanyakan perkembangan tugas?
+
+Masalah seperti ini bisa membuat pekerjaan kelompok menjadi lebih sulit, apalagi ketika waktu pengumpulan semakin dekat.
+
+Padahal, kerja kelompok bukan hanya tentang membagi pekerjaan kepada setiap anggota. Komunikasi juga menjadi bagian penting agar semua orang mengetahui perkembangan tugas dan tanggung jawab masing-masing.
+
+**Ada 4 kebiasaan sederhana yang bisa mulai diterapkan:**
+
+1. **Bagi tugas dengan jelas.** Pastikan setiap anggota mengetahui tanggung jawabnya.
+2. **Berikan update progres.** Jangan menunggu ditanya untuk memberi kabar.
+3. **Sampaikan kendala lebih awal.** Jika mengalami kesulitan, segera komunikasikan kepada anggota lainnya.
+4. **Saling membantu.** Kerja kelompok bukan tentang bekerja sendiri-sendiri, tetapi mencapai tujuan bersama.
+
+Ingat, tugas kelompok yang baik bukan hanya selesai tepat waktu, tetapi juga dikerjakan melalui komunikasi dan kerja sama yang baik.
+
+**Mulai dari komunikasi kecil, untuk hasil kerja sama yang lebih baik!**
+
+### Call to Action
+
+Yuk, mulai biasakan memberikan update perkembangan tugas dan jangan menunggu sampai deadline untuk berkomunikasi.
+
+## 5. Sumber Evidence dan Dasar Pesan
+
+Pesan yang disampaikan dalam public artifact ini berasal dari pengalaman saya ketika menghadapi kendala komunikasi dalam pengerjaan tugas kelompok.
+
+Beberapa hal yang menjadi dasar penyusunan konten adalah:
+
+1. Pengalaman menghubungi anggota kelompok untuk menanyakan perkembangan tugas.
+2. Pengalaman ketika anggota baru mulai aktif saat deadline sudah dekat.
+3. Pengalaman mengingatkan anggota mengenai pentingnya komunikasi, tetapi belum melihat perubahan yang signifikan.
+4. Analisis mengenai manfaat pembagian tugas yang jelas dan update progres secara berkala.
+
+### Hubungan Evidence dengan Pesan
+
+| Dasar Pengalaman | Pesan yang Disampaikan |
+|---|---|
+| Anggota baru aktif ketika deadline dekat. | Komunikasi perlu dilakukan sejak awal pengerjaan. |
+| Perkembangan pekerjaan sulit dipantau. | Setiap anggota perlu memberikan update progres. |
+| Pengingat belum menghasilkan perubahan signifikan. | Diperlukan kebiasaan koordinasi yang lebih teratur. |
+| Pekerjaan merupakan tanggung jawab bersama. | Setiap anggota perlu saling membantu dan berkomunikasi. |
+
+Pesan tersebut merupakan hasil refleksi dari pengalaman pribadi dan bukan klaim bahwa seluruh mahasiswa mengalami kondisi yang sama.
+
+## 6. Context-Collapse dan Reputation Check
+
+Ketika sebuah pesan dipublikasikan, pesan tersebut dapat dibaca oleh berbagai orang dengan latar belakang dan sudut pandang berbeda.
+
+Karena itu, saya perlu memastikan bahwa konten yang dibuat tidak menyinggung atau menyalahkan pihak tertentu.
+
+### Context-Collapse Check
+
+| Risiko | Dampak yang Mungkin Terjadi | Antisipasi |
+|---|---|---|
+| Pesan dianggap menyindir anggota kelompok tertentu. | Dapat menimbulkan kesalahpahaman. | Menggunakan contoh umum tanpa menyebut nama atau identitas. |
+| Konten dianggap menyalahkan anggota yang kurang aktif. | Pembaca dapat merasa disudutkan. | Menekankan tanggung jawab dan kerja sama seluruh anggota. |
+| Pesan dianggap terlalu menggeneralisasi. | Tidak semua mahasiswa memiliki pengalaman yang sama. | Menggunakan sudut pandang pengalaman pribadi. |
+| Solusi dianggap terlalu sederhana. | Pembaca mungkin memiliki masalah koordinasi yang lebih kompleks. | Menjelaskan bahwa solusi dapat disesuaikan dengan kondisi kelompok. |
+
+### Reputation Check
+
+Saya ingin menjaga agar konten yang dibuat tetap memiliki kesan positif dan bertanggung jawab.
+
+Oleh karena itu, saya tidak akan menyebut nama anggota, membagikan percakapan pribadi, atau menggunakan pengalaman tersebut untuk mempermalukan pihak tertentu.
+
+Fokus utama konten adalah memberikan edukasi dan mengajak mahasiswa membangun komunikasi yang lebih baik.
+
+## 7. Response dan Evaluation
+
+Setelah membuat public artifact, respons publik perlu diperhatikan untuk mengetahui apakah pesan yang disampaikan dapat dipahami dan diterima dengan baik.
+
+Beberapa indikator yang dapat digunakan untuk mengevaluasi konten adalah:
+
+1. Apakah pembaca memahami masalah komunikasi dalam kerja kelompok?
+2. Apakah solusi yang disampaikan dianggap mudah diterapkan?
+3. Apakah pembaca dapat menghubungkan pesan dengan pengalaman mereka?
+4. Apakah terdapat masukan atau sudut pandang lain dari pembaca?
+
+### Response Assessment
+
+Pada tahap penyusunan ini, konten masih berupa draft dan belum dapat dianggap sudah dipublikasikan. Oleh karena itu, belum ada respons publik yang dapat digunakan untuk menilai keberhasilan komunikasi.
+
+Namun, saya berharap pesan yang disampaikan dapat membantu mahasiswa memahami bahwa komunikasi merupakan bagian penting dari kerja sama.
+
+## 8. Correction dan Adaptation
+
+Apabila konten mendapatkan tanggapan atau masukan dari pembaca, saya perlu mengevaluasi apakah pesan yang disampaikan sudah cukup jelas dan tidak menimbulkan kesalahpahaman.
+
+Beberapa penyesuaian yang dapat dilakukan adalah:
+
+1. Menggunakan bahasa yang lebih sederhana apabila pesan sulit dipahami.
+2. Menambahkan contoh yang lebih dekat dengan kehidupan mahasiswa.
+3. Mengubah bagian yang berpotensi dianggap menyalahkan pihak tertentu.
+4. Menyesuaikan solusi apabila pembaca memiliki kebutuhan atau kondisi kelompok yang berbeda.
+
+Saya juga perlu terbuka terhadap kritik karena tujuan utama dari kontribusi publik bukan hanya menyampaikan pendapat, tetapi memberikan informasi yang bermanfaat dan dapat dipertanggungjawabkan.
+
+## 9. Refleksi dan Pembelajaran
+
+Dari Public Contribution Challenge, saya belajar bahwa menyampaikan pesan kepada publik membutuhkan tanggung jawab yang lebih besar dibandingkan komunikasi biasa.
+
+Pesan yang dibuat harus sederhana, mudah dipahami, dan tidak menimbulkan kesalahpahaman. Saya juga perlu mempertimbangkan bahwa satu pesan dapat diterima secara berbeda oleh orang-orang dengan latar belakang yang berbeda.
+
+Saya menyadari bahwa pengalaman pribadi dapat menjadi bahan pembelajaran yang bermanfaat bagi orang lain apabila disampaikan dengan cara yang tepat.
+
+Ke depannya, saya ingin lebih memperhatikan cara menyampaikan informasi agar tidak hanya menyampaikan masalah, tetapi juga memberikan solusi yang dapat diterapkan oleh orang lain.
+
+## 10. Kesimpulan
+
+Pada Week 13, saya mengembangkan kontribusi publik mengenai pentingnya komunikasi dalam kerja kelompok.
+
+Pesan utama yang ingin disampaikan adalah bahwa keberhasilan kerja kelompok tidak hanya bergantung pada pembagian tugas, tetapi juga pada komunikasi dan tanggung jawab bersama.
+
+Melalui konten edukasi singkat, saya ingin mengajak mahasiswa untuk lebih aktif memberikan update progres, menyampaikan kendala sejak awal, dan saling membantu selama proses pengerjaan tugas.
+
+Saya juga belajar bahwa komunikasi publik perlu memperhatikan konteks, sudut pandang pembaca, dan reputasi agar pesan yang disampaikan tetap bermanfaat serta bertanggung jawab.

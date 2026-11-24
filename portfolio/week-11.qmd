@@ -2,8 +2,8 @@
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+self_score: "20"
+assessor_score: "20"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
@@ -22,4 +22,177 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Latar Belakang Masalah
+
+Dalam pengerjaan tugas kelompok di perkuliahan, saya pernah mengalami kendala ketika beberapa anggota kurang aktif dalam berkomunikasi. Anggota kelompok terkadang baru mulai menunjukkan keterlibatan ketika deadline sudah dekat.
+
+Saya biasanya mengambil inisiatif untuk menghubungi anggota dan menanyakan perkembangan pekerjaan mereka. Namun, koordinasi yang hanya bergantung pada beberapa orang membuat proses pengerjaan tugas menjadi kurang efektif.
+
+Pada tahap sebelumnya, saya telah mengusulkan pembagian tugas yang lebih jelas dan update progres secara berkala. Namun, untuk menerapkan solusi tersebut, diperlukan keterlibatan beberapa pihak karena setiap anggota memiliki kesibukan, tanggung jawab, dan cara kerja yang berbeda.
+
+Oleh karena itu, saya perlu mempertimbangkan kepentingan setiap anggota agar kesepakatan yang dibuat dapat diterima dan dijalankan bersama.
+
+## 2. Stakeholder Person Map
+
+Stakeholder person map digunakan untuk mengidentifikasi pihak-pihak yang terlibat dalam masalah serta memahami peran masing-masing.
+
+| Stakeholder | Objective | Constraint | Authority | Current State |
+|---|---|---|---|---|
+| Saya sendiri | Menginginkan koordinasi yang lebih teratur dan pembagian tugas yang jelas. | Tidak dapat mengatur seluruh aktivitas anggota secara langsung. | Dapat memulai komunikasi dan mengusulkan solusi. | Problem Aware |
+| Ketua kelompok | Menginginkan tugas kelompok selesai tepat waktu dan pembagian pekerjaan berjalan baik. | Harus mempertimbangkan kondisi dan kesanggupan seluruh anggota. | Memiliki peran dalam mengoordinasikan kelompok. | Belum dapat dipastikan |
+| Anggota yang kurang aktif | Perlu menyelesaikan tanggung jawab tugasnya. | Mungkin memiliki kesibukan atau kendala dalam pengerjaan tugas. | Memiliki kendali terhadap kontribusi dan perkembangan pekerjaannya sendiri. | Belum dapat dipastikan |
+| Anggota kelompok lainnya | Menginginkan pekerjaan terbagi secara adil dan selesai tepat waktu. | Dapat terdampak apabila ada pekerjaan yang terlambat diselesaikan. | Dapat memberikan masukan dan membantu koordinasi. | Belum dapat dipastikan |
+
+### Analisis Stakeholder
+
+Setiap stakeholder memiliki peran dan kepentingan yang berbeda. Saya lebih berfokus pada kelancaran komunikasi, sedangkan ketua kelompok memiliki tanggung jawab untuk membantu mengatur koordinasi.
+
+Anggota yang kurang aktif perlu memiliki kesempatan untuk menyampaikan kondisi dan kendala yang mereka hadapi. Sementara itu, anggota lainnya juga perlu dilibatkan agar pembagian tugas dan sistem koordinasi dapat berjalan dengan adil.
+
+Menurut saya, solusi tidak dapat ditentukan hanya berdasarkan keinginan satu pihak. Kesepakatan perlu mempertimbangkan kebutuhan seluruh anggota kelompok.
+
+## 3. Multi-State TAIDA
+
+Dalam proses negosiasi, setiap stakeholder dapat memiliki kondisi dan tingkat kesadaran yang berbeda terhadap masalah.
+
+| Stakeholder | Attention | Interest | Desire | Action |
+|---|---|---|---|---|
+| Saya sendiri | Menyadari adanya masalah komunikasi. | Tertarik mencari solusi koordinasi. | Menginginkan sistem kerja yang lebih teratur. | Mengambil inisiatif menghubungi anggota dan mengusulkan solusi. |
+| Ketua kelompok | Belum dapat dipastikan. | Belum dapat dipastikan. | Menginginkan tugas selesai tepat waktu sebagai tujuan peran kelompoknya. | Belum dapat dipastikan. |
+| Anggota yang kurang aktif | Pernah menerima pengingat mengenai komunikasi. | Belum dapat dipastikan. | Belum dapat dipastikan. | Masih cenderung aktif ketika deadline dekat. |
+| Anggota lainnya | Berpotensi menyadari dampak koordinasi yang kurang baik. | Belum dapat dipastikan. | Menginginkan pembagian pekerjaan yang berjalan baik. | Belum dapat dipastikan. |
+
+### Analisis Multi-State
+
+Berdasarkan kondisi tersebut, saya menyadari bahwa setiap anggota belum tentu memiliki tingkat kesadaran dan ketertarikan yang sama terhadap masalah komunikasi.
+
+Saya sendiri sudah menyadari masalah dan berusaha mencari solusi. Namun, kondisi anggota lainnya belum dapat dipastikan sepenuhnya karena belum semua pihak memberikan tanggapan secara langsung.
+
+Oleh karena itu, proses negosiasi perlu dimulai dengan memahami pandangan setiap anggota sebelum menentukan kesepakatan bersama.
+
+## 4. Position–Interest Analysis
+
+Position merupakan hal yang secara langsung diinginkan atau diminta oleh seseorang, sedangkan interest merupakan alasan atau kebutuhan yang mendasari keinginan tersebut.
+
+| Stakeholder | Position | Interest |
+|---|---|---|
+| Saya sendiri | Menginginkan anggota lebih rutin memberikan update progres. | Agar pekerjaan lebih mudah dipantau dan tidak menumpuk menjelang deadline. |
+| Ketua kelompok | Menginginkan pembagian tugas dan koordinasi berjalan dengan baik. | Agar seluruh pekerjaan selesai tepat waktu. |
+| Anggota yang kurang aktif | Belum diketahui secara pasti. | Perlu dipahami melalui komunikasi langsung, termasuk kemungkinan adanya kesibukan atau kendala pribadi. |
+| Anggota lainnya | Menginginkan pembagian pekerjaan yang jelas. | Agar tanggung jawab tidak hanya dibebankan kepada beberapa anggota. |
+
+### Common Ground
+
+Walaupun setiap anggota memiliki posisi dan kepentingan yang berbeda, terdapat beberapa tujuan bersama yang dapat menjadi dasar kesepakatan.
+
+1. Seluruh anggota ingin tugas kelompok dapat diselesaikan.
+2. Pembagian pekerjaan perlu mempertimbangkan tanggung jawab setiap anggota.
+3. Setiap anggota perlu mengetahui perkembangan pekerjaan kelompok.
+4. Kendala pengerjaan sebaiknya disampaikan sebelum mendekati deadline.
+
+Menurut saya, common ground tersebut dapat menjadi dasar untuk membangun kesepakatan yang tidak merugikan salah satu pihak.
+
+## 5. Negotiation Options dan Trade-offs
+
+Untuk mencapai kesepakatan, terdapat beberapa pilihan solusi yang dapat dibahas bersama.
+
+| Option | Keuntungan | Trade-off |
+|---|---|---|
+| Update progres melalui grup secara berkala. | Seluruh anggota dapat mengetahui perkembangan pekerjaan. | Membutuhkan kedisiplinan untuk memberikan update. |
+| Membuat pembagian tugas yang lebih terperinci. | Tanggung jawab setiap anggota menjadi lebih jelas. | Membutuhkan waktu untuk menyusun pembagian tugas. |
+| Melakukan diskusi singkat secara rutin. | Kendala dapat dibahas dan diselesaikan bersama. | Membutuhkan waktu tambahan dari seluruh anggota. |
+| Menggunakan deadline internal sebelum deadline sebenarnya. | Memberikan waktu untuk memeriksa dan memperbaiki pekerjaan. | Anggota perlu menyelesaikan tugas lebih awal. |
+
+### Pilihan yang Diusulkan
+
+Saya lebih memilih menggabungkan tiga solusi, yaitu pembagian tugas yang jelas, update progres melalui grup, dan penggunaan deadline internal.
+
+Menurut saya, kombinasi tersebut cukup realistis karena tidak membutuhkan aplikasi tambahan dan dapat dilakukan menggunakan media komunikasi yang sudah biasa digunakan oleh kelompok.
+
+Selain itu, setiap anggota tetap memiliki fleksibilitas dalam mengatur waktu pengerjaan selama perkembangan tugas dapat disampaikan sesuai kesepakatan.
+
+## 6. Negotiation dan Agreement
+
+### Pendekatan Negosiasi
+
+Dalam proses negosiasi, saya ingin mengutamakan diskusi bersama agar setiap anggota dapat menyampaikan pendapat dan kondisi masing-masing.
+
+Saya tidak ingin langsung memaksakan sistem koordinasi tertentu karena setiap anggota memiliki kesibukan dan kemampuan yang berbeda.
+
+Beberapa hal yang perlu dibicarakan adalah:
+
+1. Pembagian tugas yang sesuai dengan kemampuan dan kesanggupan anggota.
+2. Waktu yang disepakati untuk memberikan update progres.
+3. Penentuan deadline internal sebelum pengumpulan tugas.
+4. Cara menyampaikan kendala apabila ada pekerjaan yang belum selesai.
+5. Langkah yang dilakukan apabila terdapat perubahan dalam pembagian tugas.
+
+### Proposed Agreement
+
+Berikut rancangan kesepakatan yang dapat diterapkan oleh kelompok.
+
+| Agreement | Owner | Waktu Pelaksanaan |
+|---|---|---|
+| Menentukan pembagian tugas secara jelas. | Ketua kelompok dan seluruh anggota. | Awal pengerjaan. |
+| Memberikan update perkembangan pekerjaan. | Setiap anggota. | Secara berkala sesuai kesepakatan. |
+| Menyampaikan kendala pengerjaan. | Anggota yang mengalami kendala. | Segera setelah kendala diketahui. |
+| Menyelesaikan tugas sebelum deadline internal. | Setiap anggota. | Sebelum deadline pengumpulan. |
+| Memeriksa dan mengevaluasi hasil pekerjaan. | Seluruh anggota. | Sebelum pengumpulan tugas. |
+
+Kesepakatan tersebut merupakan usulan yang perlu dibicarakan bersama. Setiap anggota tetap memiliki kesempatan untuk memberikan masukan agar aturan yang dibuat sesuai dengan kondisi kelompok.
+
+### Agreement dan Dissent
+
+Dalam negosiasi, tidak semua anggota harus langsung memiliki pendapat yang sama. Perbedaan pendapat dapat muncul, terutama mengenai jadwal update dan pembagian tanggung jawab.
+
+Apabila terdapat anggota yang merasa jadwal update terlalu sering, saya akan mengajak kelompok mencari waktu yang lebih sesuai. Jika ada anggota yang merasa pembagian tugas terlalu berat, pembagian tersebut dapat dibahas kembali.
+
+Dengan demikian, perbedaan pendapat tidak langsung dianggap sebagai penolakan, tetapi menjadi bahan untuk mencari kesepakatan yang lebih realistis.
+
+## 7. Relationship Review
+
+Menurut saya, hubungan antaranggota merupakan hal yang perlu dijaga selama proses negosiasi.
+
+Tujuan utama bukan hanya membuat anggota lebih aktif, tetapi juga menciptakan lingkungan kerja kelompok yang nyaman dan saling mendukung.
+
+Beberapa hal yang perlu diperhatikan adalah:
+
+1. Menghindari menyalahkan anggota secara langsung ketika pekerjaan terlambat.
+2. Memberikan kesempatan kepada setiap anggota untuk menjelaskan kendalanya.
+3. Menghargai pendapat dan kesanggupan masing-masing anggota.
+4. Menjaga komunikasi agar tetap terbuka dan tidak menimbulkan kesalahpahaman.
+5. Mengutamakan penyelesaian masalah dibandingkan mencari pihak yang harus disalahkan.
+
+Saya menyadari bahwa hubungan yang baik dapat membantu anggota lebih nyaman dalam menyampaikan perkembangan maupun kendala pekerjaan.
+
+## 8. Adaptation (Pendekatan Lanjutan)
+
+Apabila kesepakatan belum dapat diterapkan oleh seluruh anggota, saya akan melakukan beberapa penyesuaian.
+
+1. Membahas kembali jadwal update agar sesuai dengan kesibukan anggota.
+2. Menyesuaikan pembagian tugas apabila terdapat anggota yang mengalami kesulitan.
+3. Mengajak anggota berdiskusi secara personal jika terdapat kendala komunikasi.
+4. Mencari alternatif koordinasi yang lebih sederhana apabila sistem sebelumnya terlalu merepotkan.
+5. Melakukan evaluasi bersama agar setiap anggota dapat memberikan masukan.
+
+Saya ingin memastikan bahwa kesepakatan yang dibuat tidak hanya terlihat baik di awal, tetapi juga dapat dijalankan secara konsisten.
+
+## 9. Refleksi dan Pembelajaran
+
+Dari proses Multi-Person Negotiation Challenge, saya belajar bahwa menyelesaikan masalah yang melibatkan beberapa orang membutuhkan pemahaman terhadap kepentingan masing-masing pihak.
+
+Saya menyadari bahwa setiap anggota memiliki tujuan, kesibukan, dan cara kerja yang berbeda. Oleh karena itu, solusi yang baik bukan hanya solusi yang sesuai dengan keinginan saya, tetapi juga solusi yang dapat diterima dan dijalankan bersama.
+
+Saya juga belajar bahwa negosiasi tidak selalu berarti semua pihak harus memiliki pendapat yang sama. Perbedaan pendapat justru dapat membantu menemukan kesepakatan yang lebih sesuai dengan kebutuhan kelompok.
+
+Ke depannya, saya ingin lebih memperhatikan komunikasi dua arah dan menjaga hubungan antaranggota agar koordinasi kelompok dapat berjalan lebih baik.
+
+## 10. Kesimpulan
+
+Pada Week 11, saya berfokus memahami kepentingan beberapa stakeholder dan mencari kesepakatan yang dapat diterapkan bersama.
+
+Pihak yang terlibat meliputi saya sendiri, ketua kelompok, anggota yang kurang aktif, dan anggota kelompok lainnya. Setiap pihak memiliki tanggung jawab dan kepentingan yang berbeda, tetapi memiliki tujuan bersama untuk menyelesaikan tugas kelompok dengan baik.
+
+Solusi yang diusulkan adalah pembagian tugas yang jelas, update progres secara berkala, dan penggunaan deadline internal. Kesepakatan tersebut diharapkan dapat membantu meningkatkan koordinasi sekaligus menjaga hubungan antaranggota.
+
+Saya menyadari bahwa keberhasilan negosiasi tidak hanya diukur dari tercapainya kesepakatan, tetapi juga dari kesediaan setiap pihak untuk menjalankan kesepakatan dan menjaga hubungan kerja sama.

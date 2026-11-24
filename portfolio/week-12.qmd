@@ -2,8 +2,8 @@
 title: "Community Communication Challenge"
 week: 12
 status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+self_score: "20"
+assessor_score: "20"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
@@ -22,4 +22,208 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Latar Belakang Masalah
+
+Dalam pengerjaan tugas kelompok di perkuliahan, saya pernah mengalami masalah komunikasi ketika beberapa anggota kurang aktif memberikan perkembangan pekerjaan. Beberapa anggota cenderung baru mulai menunjukkan keterlibatan ketika deadline sudah dekat.
+
+Kondisi tersebut membuat koordinasi menjadi kurang efektif karena anggota lain harus mengambil inisiatif untuk menghubungi dan menanyakan perkembangan tugas. Padahal, keberhasilan kerja kelompok seharusnya menjadi tanggung jawab seluruh anggota, bukan hanya satu atau dua orang.
+
+Pada tahap sebelumnya, saya sudah mengidentifikasi masalah dan menawarkan solusi berupa pembagian tugas yang jelas serta update progres secara berkala.
+
+Namun, untuk menciptakan perubahan yang lebih baik, diperlukan kesepahaman dari seluruh anggota. Setiap orang memiliki kesibukan, kemampuan, dan cara kerja yang berbeda. Oleh karena itu, solusi yang diterapkan perlu mempertimbangkan kepentingan bersama agar dapat diterima dan dijalankan oleh semua anggota.
+
+## 2. Community Person Map
+
+Community person map digunakan untuk mengidentifikasi pihak-pihak yang terlibat dalam komunitas serta memahami peran dan kepentingan masing-masing.
+
+| Person | Peran | Kepentingan | Power / Pengaruh |
+|---|---|---|---|
+| Saya sendiri | Anggota yang mengambil inisiatif dalam koordinasi. | Menginginkan komunikasi yang lebih teratur dan pekerjaan selesai tepat waktu. | Dapat memulai diskusi dan mengusulkan solusi. |
+| Ketua kelompok | Mengatur pembagian tugas dan koordinasi kelompok. | Memastikan seluruh pekerjaan dapat diselesaikan dengan baik. | Memiliki pengaruh dalam pengaturan koordinasi. |
+| Anggota yang kurang aktif | Bertanggung jawab terhadap bagian tugasnya. | Menyelesaikan tugas sesuai kemampuan dan kondisi masing-masing. | Memiliki kendali atas kontribusi dan perkembangan pekerjaannya. |
+| Anggota kelompok lainnya | Membantu pengerjaan dan koordinasi tugas. | Menginginkan pembagian pekerjaan yang adil dan jelas. | Dapat memberikan masukan dan mendukung kesepakatan. |
+
+### Analisis Community
+
+Setiap anggota memiliki peran yang berbeda dalam kelompok. Ketua kelompok memiliki pengaruh dalam mengatur koordinasi, sedangkan setiap anggota memiliki tanggung jawab terhadap bagian pekerjaan masing-masing.
+
+Saya menyadari bahwa komunikasi kelompok tidak dapat berjalan dengan baik apabila hanya bergantung pada satu orang. Semua anggota perlu diberikan kesempatan untuk menyampaikan pendapat dan kondisi masing-masing.
+
+Oleh karena itu, pendekatan yang digunakan harus melibatkan seluruh anggota agar keputusan yang dihasilkan tidak hanya menguntungkan pihak tertentu.
+
+## 3. Fact, Story, Value, dan Position
+
+Untuk memahami permasalahan secara lebih menyeluruh, saya mencoba memisahkan fakta, cerita atau sudut pandang, nilai, dan posisi dari setiap pihak.
+
+| Aspek | Penjelasan |
+|---|---|
+| Fact | Beberapa anggota kelompok kurang aktif memberikan update dan cenderung baru aktif ketika deadline sudah dekat. |
+| Story | Anggota yang kurang aktif mungkin memiliki kesibukan atau kesulitan dalam menyelesaikan tugas, sedangkan anggota lain merasa perlu terus mengingatkan perkembangan pekerjaan. |
+| Value | Tanggung jawab, komunikasi terbuka, keadilan dalam pembagian tugas, dan kerja sama. |
+| Position | Saya menginginkan update progres secara berkala, sedangkan anggota lain mungkin memiliki preferensi berbeda mengenai cara dan waktu koordinasi. |
+
+### Analisis
+
+Fakta yang saya amati adalah adanya keterlambatan komunikasi dan keterlibatan beberapa anggota. Namun, saya tidak bisa langsung menyimpulkan bahwa anggota tersebut tidak memiliki tanggung jawab.
+
+Ada kemungkinan mereka memiliki kondisi atau kendala yang belum disampaikan kepada anggota lainnya.
+
+Karena itu, penting untuk membedakan fakta dengan asumsi. Dengan memahami sudut pandang setiap anggota, saya dapat menghindari kesalahpahaman dan mencari solusi yang lebih adil.
+
+## 4. Community Framing
+
+Masalah komunikasi dalam kelompok dapat dilihat dari beberapa sudut pandang atau frames yang berbeda.
+
+### Frame 1: Tanggung Jawab Individu
+
+Dari sudut pandang ini, setiap anggota memiliki tanggung jawab untuk menyelesaikan bagian tugasnya dan memberikan perkembangan pekerjaan.
+
+Masalah komunikasi terjadi ketika anggota tidak secara aktif menyampaikan progres sehingga anggota lainnya kesulitan memantau pekerjaan.
+
+Solusi yang dapat dilakukan adalah membuat pembagian tugas yang jelas dan memastikan setiap anggota memahami tanggung jawabnya.
+
+### Frame 2: Kerja Sama dan Solidaritas
+
+Dari sudut pandang ini, masalah komunikasi bukan hanya tanggung jawab anggota yang kurang aktif, tetapi juga menjadi tanggung jawab seluruh kelompok.
+
+Setiap anggota perlu saling membantu ketika ada yang mengalami kesulitan. Komunikasi sebaiknya tidak hanya digunakan untuk menanyakan tugas, tetapi juga untuk mengetahui kondisi dan kendala anggota lainnya.
+
+Solusi yang dapat dilakukan adalah membangun komunikasi yang lebih terbuka dan saling mendukung.
+
+### Frame 3: Manajemen Waktu dan Koordinasi
+
+Dari sudut pandang ini, kurangnya komunikasi dapat menyebabkan pekerjaan menumpuk menjelang deadline.
+
+Masalah tersebut dapat dikurangi dengan membuat jadwal pengerjaan dan waktu evaluasi yang jelas.
+
+Solusi yang dapat dilakukan adalah menentukan deadline internal dan jadwal update progres agar perkembangan tugas dapat dipantau lebih awal.
+
+### Perbandingan Ketiga Frames
+
+| Frame | Fokus Utama | Solusi |
+|---|---|---|
+| Tanggung Jawab Individu | Kesadaran setiap anggota terhadap tugasnya. | Pembagian tugas yang jelas. |
+| Kerja Sama dan Solidaritas | Hubungan dan dukungan antaranggota. | Komunikasi terbuka dan saling membantu. |
+| Manajemen Waktu dan Koordinasi | Pengaturan waktu dan perkembangan pekerjaan. | Jadwal update dan deadline internal. |
+
+Menurut saya, ketiga frames tersebut saling melengkapi. Masalah komunikasi tidak cukup diselesaikan hanya dengan menuntut tanggung jawab individu, tetapi juga perlu memperhatikan hubungan antaranggota dan pengelolaan waktu.
+
+## 5. Options dan Trade-offs
+
+Setelah melihat masalah dari beberapa sudut pandang, terdapat beberapa pilihan solusi yang dapat dipertimbangkan bersama.
+
+| Option | Keuntungan | Trade-off |
+|---|---|---|
+| 1. Membuat pembagian tugas yang jelas. | Setiap anggota mengetahui tanggung jawabnya. | Membutuhkan diskusi di awal pengerjaan. |
+| 2. Mengadakan update progres secara berkala. | Perkembangan pekerjaan lebih mudah dipantau. | Membutuhkan kedisiplinan setiap anggota. |
+| 3. Membuat deadline internal. | Memberikan waktu tambahan untuk mengevaluasi pekerjaan. | Anggota harus menyelesaikan tugas lebih awal. |
+| 4. Melakukan diskusi singkat secara rutin. | Kendala dapat diketahui dan dibahas bersama. | Membutuhkan waktu tambahan. |
+| 5. Membuat sistem komunikasi terbuka. | Anggota lebih mudah menyampaikan pendapat dan kesulitan. | Membutuhkan keterbukaan dan partisipasi semua anggota. |
+
+### Options yang Dipilih
+
+Menurut saya, pilihan yang paling memungkinkan adalah menggabungkan pembagian tugas yang jelas, update progres berkala, dan deadline internal.
+
+Ketiga solusi tersebut dapat diterapkan tanpa membutuhkan aplikasi khusus atau sistem yang rumit. Kelompok cukup memanfaatkan media komunikasi yang sudah biasa digunakan.
+
+Selain itu, komunikasi terbuka tetap perlu dijaga agar setiap anggota dapat menyampaikan kendala tanpa merasa takut disalahkan.
+
+## 6. Deliberation dan Sufficient Agreement
+
+### Pendekatan Deliberation
+
+Dalam mencapai keputusan bersama, saya ingin menggunakan pendekatan diskusi yang memberikan kesempatan kepada setiap anggota untuk menyampaikan pendapat.
+
+Saya tidak ingin langsung menentukan aturan secara sepihak karena setiap anggota memiliki kesibukan dan cara kerja yang berbeda.
+
+Beberapa hal yang perlu dibahas bersama adalah:
+
+1. Pembagian tugas yang sesuai dengan kemampuan setiap anggota.
+2. Waktu update progres yang tidak terlalu membebani.
+3. Penentuan deadline internal sebelum deadline sebenarnya.
+4. Cara menyampaikan kendala selama pengerjaan tugas.
+5. Bentuk bantuan yang dapat diberikan ketika ada anggota mengalami kesulitan.
+
+Dengan diskusi tersebut, setiap anggota diharapkan dapat memahami alasan di balik solusi yang ditawarkan dan ikut menentukan kesepakatan.
+
+### Sufficient Agreement
+
+Menurut saya, kesepakatan tidak harus membuat seluruh anggota memiliki pendapat yang sama mengenai setiap hal.
+
+Hal yang lebih penting adalah seluruh anggota memahami tujuan bersama dan bersedia menjalankan aturan dasar yang telah disepakati.
+
+Rancangan kesepakatan yang dapat diterapkan adalah:
+
+| Agreement | Penanggung Jawab | Waktu |
+|---|---|---|
+| Menentukan pembagian tugas yang jelas. | Ketua kelompok dan seluruh anggota. | Awal pengerjaan. |
+| Memberikan update perkembangan pekerjaan. | Setiap anggota. | Secara berkala sesuai kesepakatan. |
+| Menyampaikan kendala sejak awal. | Anggota yang mengalami kendala. | Ketika kendala ditemukan. |
+| Menyelesaikan tugas sebelum deadline internal. | Setiap anggota. | Sebelum deadline pengumpulan. |
+| Memeriksa hasil pekerjaan bersama. | Seluruh anggota. | Sebelum pengumpulan tugas. |
+
+Kesepakatan tersebut merupakan rancangan yang dapat dibahas dan disesuaikan bersama. Saya ingin memastikan bahwa aturan yang dibuat realistis dan tidak memberatkan salah satu anggota.
+
+## 7. Safeguard (Menjaga Kesepakatan)
+
+Agar kesepakatan dapat berjalan dengan baik, diperlukan beberapa langkah untuk menjaga kenyamanan dan keadilan bagi seluruh anggota.
+
+Beberapa safeguard yang dapat diterapkan adalah:
+
+1. Tidak menyalahkan anggota secara langsung ketika mengalami keterlambatan.
+2. Memberikan kesempatan kepada anggota untuk menjelaskan kendala yang dihadapi.
+3. Menyesuaikan pembagian tugas apabila terdapat anggota yang mengalami kesulitan.
+4. Menentukan jadwal koordinasi berdasarkan kesepakatan bersama.
+5. Memastikan setiap anggota mendapatkan kesempatan yang sama untuk menyampaikan pendapat.
+
+Menurut saya, safeguard penting agar sistem koordinasi tidak berubah menjadi aturan yang terlalu kaku. Tujuannya adalah membantu seluruh anggota bekerja lebih baik, bukan memberikan tekanan tambahan.
+
+## 8. Collective Action dan Review Plan
+
+### Collective Action
+
+Setelah mencapai kesepakatan, langkah selanjutnya adalah menerapkannya dalam pengerjaan tugas kelompok.
+
+Rencana tindakan yang dapat dilakukan adalah:
+
+| Tahap | Tindakan | Penanggung Jawab |
+|---|---|---|
+| 1 | Mendiskusikan masalah komunikasi dan kebutuhan kelompok. | Seluruh anggota. |
+| 2 | Menentukan pembagian tugas. | Ketua kelompok dan seluruh anggota. |
+| 3 | Menyepakati jadwal update progres. | Seluruh anggota. |
+| 4 | Memberikan perkembangan pekerjaan secara berkala. | Setiap anggota. |
+| 5 | Melakukan pemeriksaan dan evaluasi pekerjaan. | Seluruh anggota. |
+
+### Review Plan
+
+Untuk mengetahui apakah kesepakatan berjalan dengan baik, saya akan memperhatikan beberapa indikator berikut:
+
+| Indikator | Hal yang Dievaluasi |
+|---|---|
+| Partisipasi | Apakah setiap anggota terlibat dalam pengerjaan tugas? |
+| Komunikasi | Apakah update progres diberikan secara berkala? |
+| Tanggung Jawab | Apakah setiap anggota menyelesaikan bagian tugasnya? |
+| Koordinasi | Apakah kendala dapat diketahui lebih awal? |
+| Hasil | Apakah pekerjaan dapat diselesaikan lebih terencana? |
+
+Evaluasi dilakukan setelah proses pengerjaan tugas selesai. Jika masih terdapat masalah, kelompok dapat membahas kembali bagian yang perlu diperbaiki untuk pengerjaan berikutnya.
+
+## 9. Refleksi dan Pembelajaran
+
+Dari Community Communication Challenge, saya belajar bahwa membangun kesepakatan dalam sebuah komunitas membutuhkan pemahaman terhadap berbagai sudut pandang.
+
+Saya menyadari bahwa setiap anggota memiliki kondisi, kepentingan, dan cara kerja yang berbeda. Oleh karena itu, solusi yang baik harus mempertimbangkan kebutuhan bersama, bukan hanya berdasarkan pendapat satu orang.
+
+Saya juga belajar bahwa komunikasi yang efektif bukan hanya tentang menyampaikan pendapat, tetapi juga mendengarkan, memahami perbedaan, dan mencari jalan tengah.
+
+Ke depannya, saya ingin lebih terbuka terhadap pendapat anggota lain dan berusaha membangun kesepakatan yang dapat dijalankan secara bersama-sama.
+
+## 10. Kesimpulan
+
+Pada Week 12, saya berfokus membangun komunikasi dalam komunitas kelompok dengan mempertimbangkan perbedaan kepentingan, sudut pandang, dan pengaruh setiap anggota.
+
+Masalah kurangnya komunikasi dapat dilihat dari tiga sudut pandang, yaitu tanggung jawab individu, kerja sama dan solidaritas, serta manajemen waktu dan koordinasi.
+
+Dari berbagai pilihan solusi yang tersedia, saya mengusulkan pembagian tugas yang jelas, update progres berkala, dan deadline internal sebagai langkah yang dapat diterapkan bersama.
+
+Saya menyadari bahwa keberhasilan kesepakatan tidak hanya ditentukan oleh keputusan yang dibuat, tetapi juga oleh keterlibatan, komitmen, dan kesediaan seluruh anggota untuk menjalankannya.

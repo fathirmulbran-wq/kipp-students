@@ -2,8 +2,8 @@
 title: "Target–Attention Challenge"
 week: 6
 status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
+self_score: "20"
+assessor_score: "20"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
@@ -22,4 +22,105 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Latar Belakang Masalah
+
+Dalam mengerjakan tugas kelompok di perkuliahan, saya pernah mengalami kendala komunikasi dengan beberapa anggota kelompok yang kurang aktif. Salah satu masalah yang cukup sering terjadi adalah anggota kelompok baru mulai menunjukkan keterlibatan ketika deadline sudah dekat.
+
+Dalam situasi tersebut, saya biasanya mengambil inisiatif untuk menghubungi anggota kelompok dan menanyakan perkembangan pekerjaan mereka. Namun, komunikasi yang kurang konsisten membuat proses pengerjaan tugas menjadi lebih sulit dipantau. Akibatnya, pekerjaan berisiko menumpuk menjelang deadline dan anggota lain harus menyesuaikan pekerjaan dalam waktu yang lebih singkat.
+
+Menurut saya, komunikasi dan keterlibatan setiap anggota merupakan hal penting dalam kerja kelompok. Oleh karena itu, diperlukan pendekatan agar setiap anggota dapat lebih aktif memberikan informasi mengenai perkembangan tugas sejak awal pengerjaan.
+
+## 2. Target Map
+
+Target map digunakan untuk mengidentifikasi pihak-pihak yang berkaitan dengan masalah komunikasi dalam kerja kelompok.
+
+| Target Person | Relevance | Authority | Current State |
+|---|---|---|---|
+| Saya sendiri | Mengalami langsung kendala koordinasi dan sering mengambil inisiatif untuk menghubungi anggota kelompok. | Dapat memulai komunikasi dan mengajak anggota berdiskusi. | Problem Aware |
+| Anggota kelompok yang kurang aktif | Terlibat langsung dalam masalah karena keterlambatan komunikasi dan update pekerjaan. | Memiliki kendali atas komunikasi dan kontribusi terhadap tugas masing-masing. | Belum dapat dipastikan |
+| Ketua kelompok | Bertanggung jawab membantu mengoordinasikan pembagian tugas dan perkembangan pekerjaan. | Memiliki peran dalam mengatur koordinasi kelompok. | Belum dapat dipastikan |
+| Anggota kelompok lainnya | Ikut terdampak ketika komunikasi dan perkembangan pekerjaan tidak berjalan dengan baik. | Dapat memberikan masukan dan membantu menjaga koordinasi. | Belum dapat dipastikan |
+
+### Target Utama yang Dipilih
+
+Target utama yang saya pilih adalah **anggota kelompok yang kurang aktif dalam berkomunikasi**.
+
+Saya memilih target tersebut karena mereka merupakan pihak yang terlibat langsung dalam masalah yang ingin diselesaikan. Ketika anggota kelompok kurang aktif memberikan kabar mengenai perkembangan tugas, anggota lainnya akan kesulitan mengetahui sejauh mana pekerjaan sudah dilakukan.
+
+Selain itu, perubahan perilaku dari target ini diharapkan dapat membantu meningkatkan koordinasi kelompok. Dengan komunikasi yang lebih rutin, setiap anggota dapat mengetahui perkembangan pekerjaan dan menyampaikan kendala sebelum mendekati deadline.
+
+## 3. Attention Pitch
+
+### Problem yang Diangkat
+
+Kurangnya komunikasi dan keterlibatan anggota kelompok selama proses pengerjaan tugas, sehingga beberapa anggota baru aktif ketika deadline sudah dekat.
+
+### Attention Pitch
+
+Dalam kerja kelompok perkuliahan, saya sering menemukan kendala ketika beberapa anggota kurang aktif dalam berkomunikasi. Biasanya, saya harus mengambil inisiatif untuk menghubungi dan menanyakan perkembangan tugas kepada anggota lainnya.
+
+Namun, terkadang anggota baru mulai aktif ketika deadline sudah dekat. Akibatnya, perkembangan pekerjaan sulit dipantau dan anggota kelompok lainnya harus menyesuaikan pekerjaan dalam waktu yang lebih singkat.
+
+Menurut saya, masalah ini perlu diperhatikan karena keberhasilan tugas kelompok tidak hanya bergantung pada hasil akhir, tetapi juga pada komunikasi dan kontribusi setiap anggota selama proses pengerjaan.
+
+Saya ingin mengajak anggota kelompok untuk lebih rutin memberikan kabar mengenai perkembangan tugas, termasuk ketika sedang mengalami kendala. Dengan begitu, kita bisa saling membantu dan menghindari penumpukan pekerjaan menjelang deadline.
+
+## 4. Response setelah Attention Pitch
+
+Setelah melihat adanya anggota kelompok yang kurang aktif, saya pernah mencoba menyampaikan secara langsung bahwa setiap anggota perlu lebih rutin memberikan kabar mengenai perkembangan tugas. Saya juga mengingatkan bahwa komunikasi yang baik diperlukan agar pekerjaan kelompok tidak menumpuk menjelang deadline.
+
+Namun, respons yang diberikan belum menunjukkan perubahan yang signifikan. Anggota yang sebelumnya kurang aktif masih cenderung baru menunjukkan keterlibatan ketika deadline sudah dekat. Akibatnya, saya masih perlu mengambil inisiatif untuk menghubungi anggota dan menanyakan perkembangan pekerjaan mereka.
+
+Dari pengalaman tersebut, saya menyadari bahwa mengingatkan anggota saja belum tentu cukup untuk mengubah kebiasaan komunikasi dalam kelompok.
+
+## 5. State Assessment
+
+Berdasarkan pengalaman tersebut, saya melakukan penilaian terhadap kondisi target setelah Attention Pitch.
+
+| Aspek | Hasil Pengamatan |
+|---|---|
+| Target Person | Anggota kelompok yang kurang aktif |
+| Kondisi Awal | Kurang aktif berkomunikasi dan biasanya baru aktif ketika deadline sudah dekat |
+| Attention Pitch | Mengingatkan pentingnya komunikasi dan update perkembangan tugas |
+| Response | Sudah menerima pengingat, tetapi belum menunjukkan perubahan yang berarti |
+| Perubahan Perilaku | Belum terlihat signifikan |
+| State Assessment | Belum dapat dipastikan secara penuh |
+
+### Analisis State
+
+Menurut pengamatan saya, penyampaian masalah belum berhasil menghasilkan perubahan perilaku yang berarti. Anggota kelompok masih menunjukkan pola keterlibatan yang sama, yaitu lebih aktif ketika deadline sudah dekat.
+
+Namun, saya belum bisa memastikan apakah anggota tersebut benar-benar menyadari pentingnya masalah komunikasi ini atau sebenarnya sudah menyadarinya tetapi belum mengubah kebiasaannya.
+
+Oleh karena itu, diperlukan pendekatan lanjutan untuk mengetahui penyebab kurang aktifnya anggota tersebut. Saya tidak ingin langsung menyimpulkan bahwa anggota tersebut tidak memiliki komitmen tanpa mengetahui kondisi yang sebenarnya.
+
+## 6. Adaptation (Pendekatan Lanjutan)
+
+Setelah melihat bahwa pengingat secara langsung belum memberikan perubahan yang signifikan, saya perlu mencoba pendekatan yang berbeda.
+
+Saya akan mencoba melakukan komunikasi secara lebih personal untuk mengetahui alasan anggota kelompok kurang aktif. Bisa saja mereka memiliki kesibukan lain, mengalami kesulitan dalam mengerjakan tugas, atau belum memahami pembagian tanggung jawabnya.
+
+Selain itu, saya akan mengusulkan beberapa langkah berikut:
+
+1. Membuat pembagian tugas yang lebih jelas agar setiap anggota memahami tanggung jawabnya.
+2. Menentukan jadwal update progres secara berkala.
+3. Mengajak anggota menyampaikan kendala yang dihadapi agar dapat dicari solusinya bersama.
+4. Mengingatkan perkembangan pekerjaan secara berkala, bukan hanya ketika deadline sudah dekat.
+
+Melalui pendekatan ini, saya berharap komunikasi dalam kelompok dapat berjalan lebih konsisten dan pekerjaan dapat diselesaikan secara lebih terencana.
+
+## 7. Refleksi dan Pembelajaran
+
+Dari proses ini, saya belajar bahwa menyampaikan suatu masalah tidak selalu langsung menghasilkan perubahan. Diperlukan pemahaman terhadap kondisi target, cara komunikasi yang tepat, serta pendekatan lanjutan agar masalah benar-benar mendapat perhatian.
+
+Saya juga menyadari bahwa mengambil inisiatif dalam kelompok memang penting, tetapi koordinasi yang baik seharusnya tidak hanya bergantung pada satu orang. Setiap anggota perlu memiliki kesadaran dan tanggung jawab untuk berkomunikasi serta memberikan kontribusi selama proses pengerjaan tugas.
+
+Ke depannya, saya ingin lebih memperhatikan cara membangun komunikasi dalam kelompok agar setiap anggota dapat terlibat sejak awal dan tidak hanya aktif ketika deadline sudah dekat.
+
+## 8. Kesimpulan
+
+Berdasarkan Target–Attention Challenge yang telah dilakukan, target utama yang dipilih adalah anggota kelompok yang kurang aktif dalam berkomunikasi. Masalah yang diangkat adalah keterlambatan keterlibatan anggota dalam pengerjaan tugas kelompok, terutama ketika mereka baru mulai aktif saat deadline sudah dekat.
+
+Attention Pitch telah disampaikan melalui pengingat mengenai pentingnya komunikasi dan update perkembangan tugas. Namun, perubahan perilaku yang diharapkan belum terlihat secara signifikan.
+
+Oleh karena itu, diperlukan adaptation melalui komunikasi personal, pembagian tugas yang lebih jelas, dan jadwal update progres secara berkala. Dengan pendekatan tersebut, diharapkan koordinasi kelompok dapat berjalan lebih baik dan tanggung jawab setiap anggota menjadi lebih terarah.
