@@ -1,126 +1,187 @@
+
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
-## Kompetensi target
+# Target–Attention Challenge
 
-Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
+## 1. Latar Belakang
 
-## Evidence wajib
+Dalam pengerjaan tugas kelompok, komunikasi dan koordinasi merupakan hal yang penting agar setiap anggota dapat menyelesaikan tanggung jawabnya dengan baik. Setiap anggota perlu memberikan informasi mengenai perkembangan tugas, kendala yang dihadapi, dan bagian pekerjaan yang sudah diselesaikan.
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+Namun, selama bekerja dalam kelompok, saya menemukan adanya masalah dalam komunikasi dan pembagian tanggung jawab. Beberapa anggota kelompok cukup sulit dihubungi ketika sedang dilakukan koordinasi. Mereka juga cenderung memberikan perkembangan pekerjaan ketika sudah mendekati deadline.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Kondisi tersebut membuat saya kesulitan mengetahui sejauh mana pekerjaan setiap anggota sudah berjalan. Selain itu, ketika tidak ada perkembangan yang jelas, saya menjadi khawatir karena tugas kelompok harus diselesaikan bersama-sama. Jika ada anggota yang terlambat mengerjakan bagiannya, anggota lain juga dapat terkena dampaknya.
 
-## 1. Latar Belakang Masalah
+Awalnya, saya mencoba mengatasi masalah tersebut dengan menghubungi anggota yang bersangkutan dan menanyakan perkembangan pekerjaannya. Akan tetapi, cara tersebut belum memberikan perubahan yang berarti. Masalah yang sama masih sering terjadi pada pengerjaan tugas berikutnya.
 
-Dalam mengerjakan tugas kelompok di perkuliahan, saya pernah mengalami kendala komunikasi dengan beberapa anggota kelompok yang kurang aktif. Salah satu masalah yang cukup sering terjadi adalah anggota kelompok baru mulai menunjukkan keterlibatan ketika deadline sudah dekat.
+Dari pengalaman tersebut, saya menyadari bahwa masalahnya bukan hanya tentang anggota yang terlambat mengerjakan tugas, tetapi juga kurangnya komunikasi dan kesadaran mengenai dampak keterlambatan terhadap anggota kelompok lainnya.
 
-Dalam situasi tersebut, saya biasanya mengambil inisiatif untuk menghubungi anggota kelompok dan menanyakan perkembangan pekerjaan mereka. Namun, komunikasi yang kurang konsisten membuat proses pengerjaan tugas menjadi lebih sulit dipantau. Akibatnya, pekerjaan berisiko menumpuk menjelang deadline dan anggota lain harus menyesuaikan pekerjaan dalam waktu yang lebih singkat.
+## 2. Identifikasi Masalah
 
-Menurut saya, komunikasi dan keterlibatan setiap anggota merupakan hal penting dalam kerja kelompok. Oleh karena itu, diperlukan pendekatan agar setiap anggota dapat lebih aktif memberikan informasi mengenai perkembangan tugas sejak awal pengerjaan.
+Masalah utama yang saya temukan adalah kurang konsistennya komunikasi dan pemberian perkembangan tugas dari beberapa anggota kelompok.
 
-## 2. Target Map
+Beberapa kondisi yang sering terjadi antara lain:
 
-Target map digunakan untuk mengidentifikasi pihak-pihak yang berkaitan dengan masalah komunikasi dalam kerja kelompok.
+1. Anggota kelompok sulit dihubungi ketika sedang dilakukan koordinasi.
+2. Perkembangan pekerjaan tidak disampaikan secara rutin.
+3. Anggota kelompok baru mulai aktif ketika deadline sudah dekat.
+4. Ketika ditanyakan mengenai perkembangan tugas, mereka biasanya menjelaskan bahwa sedang memiliki kesibukan atau tugas lain.
+5. Pekerjaan yang belum selesai terkadang membuat anggota lain harus ikut membantu agar tugas kelompok dapat dikumpulkan tepat waktu.
 
-| Target Person | Relevance | Authority | Current State |
-|---|---|---|---|
-| Saya sendiri | Mengalami langsung kendala koordinasi dan sering mengambil inisiatif untuk menghubungi anggota kelompok. | Dapat memulai komunikasi dan mengajak anggota berdiskusi. | Problem Aware |
-| Anggota kelompok yang kurang aktif | Terlibat langsung dalam masalah karena keterlambatan komunikasi dan update pekerjaan. | Memiliki kendali atas komunikasi dan kontribusi terhadap tugas masing-masing. | Belum dapat dipastikan |
-| Ketua kelompok | Bertanggung jawab membantu mengoordinasikan pembagian tugas dan perkembangan pekerjaan. | Memiliki peran dalam mengatur koordinasi kelompok. | Belum dapat dipastikan |
-| Anggota kelompok lainnya | Ikut terdampak ketika komunikasi dan perkembangan pekerjaan tidak berjalan dengan baik. | Dapat memberikan masukan dan membantu menjaga koordinasi. | Belum dapat dipastikan |
+Masalah ini cukup mengganggu karena pengerjaan tugas kelompok membutuhkan kontribusi dari semua anggota. Jika satu orang tidak memberikan perkembangan, anggota lain akan kesulitan menyesuaikan pekerjaan dan memperkirakan apakah tugas dapat selesai sesuai jadwal.
 
-### Target Utama yang Dipilih
+Saya juga menyadari bahwa hanya mengingatkan anggota untuk segera mengerjakan tugas belum tentu cukup. Perlu ada komunikasi yang lebih jelas agar setiap anggota memahami tanggung jawabnya dan mengetahui kapan harus memberikan perkembangan pekerjaan.
 
-Target utama yang saya pilih adalah **anggota kelompok yang kurang aktif dalam berkomunikasi**.
+## 3. Target Mapping
 
-Saya memilih target tersebut karena mereka merupakan pihak yang terlibat langsung dalam masalah yang ingin diselesaikan. Ketika anggota kelompok kurang aktif memberikan kabar mengenai perkembangan tugas, anggota lainnya akan kesulitan mengetahui sejauh mana pekerjaan sudah dilakukan.
+Sebelum menentukan target utama, saya mencoba mengidentifikasi beberapa pihak yang berkaitan dengan masalah tersebut.
 
-Selain itu, perubahan perilaku dari target ini diharapkan dapat membantu meningkatkan koordinasi kelompok. Dengan komunikasi yang lebih rutin, setiap anggota dapat mengetahui perkembangan pekerjaan dan menyampaikan kendala sebelum mendekati deadline.
+| Target | Hubungan dengan Masalah | Alasan |
+|---|---|---|
+| Diri sendiri | Salah satu anggota kelompok yang terdampak | Saya perlu memastikan pekerjaan saya sendiri berjalan dan ikut menjaga koordinasi kelompok. |
+| Anggota yang sulit dihubungi | Pihak yang mengalami masalah komunikasi dan keterlambatan pengerjaan | Perkembangan pekerjaannya sering tidak diketahui dan cenderung baru terlihat mendekati deadline. |
+| Ketua kelompok | Pihak yang membantu mengatur koordinasi | Ketua kelompok memiliki peran dalam pembagian tugas dan pemantauan perkembangan pekerjaan. |
+| Anggota kelompok lainnya | Pihak yang ikut terdampak | Keterlambatan satu anggota dapat memengaruhi pembagian pekerjaan dan beban anggota lainnya. |
 
-## 3. Attention Pitch
+Berdasarkan pemetaan tersebut, saya memilih anggota kelompok yang sulit dihubungi dan sering mengerjakan tugas mendekati deadline sebagai target utama.
 
-### Problem yang Diangkat
+Saya memilih target tersebut karena masalah yang ingin saya selesaikan berkaitan langsung dengan kebiasaan mereka dalam berkomunikasi dan menyelesaikan tanggung jawab kelompok.
 
-Kurangnya komunikasi dan keterlibatan anggota kelompok selama proses pengerjaan tugas, sehingga beberapa anggota baru aktif ketika deadline sudah dekat.
+Menurut saya, akan lebih efektif jika saya mencoba berkomunikasi langsung dengan pihak yang mengalami masalah tersebut daripada hanya membicarakannya dengan anggota kelompok lainnya.
 
-### Attention Pitch
+## 4. Attention Pitch
 
-Dalam kerja kelompok perkuliahan, saya sering menemukan kendala ketika beberapa anggota kurang aktif dalam berkomunikasi. Biasanya, saya harus mengambil inisiatif untuk menghubungi dan menanyakan perkembangan tugas kepada anggota lainnya.
+Setelah menentukan target, saya mencoba mengajak anggota kelompok yang bersangkutan untuk lebih memperhatikan masalah komunikasi dan keterlambatan pengerjaan tugas.
 
-Namun, terkadang anggota baru mulai aktif ketika deadline sudah dekat. Akibatnya, perkembangan pekerjaan sulit dipantau dan anggota kelompok lainnya harus menyesuaikan pekerjaan dalam waktu yang lebih singkat.
+Saya menyampaikan bahwa ketika mereka tidak memberikan perkembangan pekerjaan, anggota kelompok lain menjadi kesulitan mengetahui kondisi tugas secara keseluruhan. Kami juga tidak dapat memastikan apakah pekerjaan mereka sudah berjalan atau masih mengalami kendala.
 
-Menurut saya, masalah ini perlu diperhatikan karena keberhasilan tugas kelompok tidak hanya bergantung pada hasil akhir, tetapi juga pada komunikasi dan kontribusi setiap anggota selama proses pengerjaan.
+Saya tidak hanya meminta mereka untuk segera menyelesaikan tugas, tetapi juga menjelaskan pentingnya memberikan kabar secara rutin. Menurut saya, memberikan informasi singkat mengenai perkembangan pekerjaan jauh lebih baik daripada tidak memberikan kabar sama sekali.
 
-Saya ingin mengajak anggota kelompok untuk lebih rutin memberikan kabar mengenai perkembangan tugas, termasuk ketika sedang mengalami kendala. Dengan begitu, kita bisa saling membantu dan menghindari penumpukan pekerjaan menjelang deadline.
+Saya juga mengusulkan dua hal sebagai solusi:
 
-## 4. Response setelah Attention Pitch
+1. **Pembagian tugas yang lebih jelas.** Setiap anggota perlu mengetahui bagian pekerjaan yang menjadi tanggung jawabnya sehingga tidak terjadi kebingungan mengenai siapa yang harus mengerjakan suatu bagian.
+2. **Jadwal update perkembangan tugas.** Setiap anggota diharapkan memberikan informasi mengenai progres pekerjaannya secara berkala, sehingga anggota lain dapat mengetahui apakah pekerjaan berjalan sesuai rencana atau mengalami kendala.
 
-Setelah melihat adanya anggota kelompok yang kurang aktif, saya pernah mencoba menyampaikan secara langsung bahwa setiap anggota perlu lebih rutin memberikan kabar mengenai perkembangan tugas. Saya juga mengingatkan bahwa komunikasi yang baik diperlukan agar pekerjaan kelompok tidak menumpuk menjelang deadline.
+Dengan cara tersebut, saya berharap anggota kelompok dapat memahami bahwa komunikasi bukan hanya diperlukan ketika tugas sudah hampir selesai, tetapi juga selama proses pengerjaan berlangsung.
 
-Namun, respons yang diberikan belum menunjukkan perubahan yang signifikan. Anggota yang sebelumnya kurang aktif masih cenderung baru menunjukkan keterlibatan ketika deadline sudah dekat. Akibatnya, saya masih perlu mengambil inisiatif untuk menghubungi anggota dan menanyakan perkembangan pekerjaan mereka.
+## 5. Respons Target
 
-Dari pengalaman tersebut, saya menyadari bahwa mengingatkan anggota saja belum tentu cukup untuk mengubah kebiasaan komunikasi dalam kelompok.
+Ketika saya menanyakan perkembangan pekerjaan, beberapa anggota yang bersangkutan biasanya mengakui bahwa mereka memang belum memberikan update. Mereka juga menjelaskan bahwa terkadang sedang memiliki tugas lain atau kesibukan sehingga belum sempat mengerjakan bagian tugas kelompok.
 
-## 5. State Assessment
+Dari respons tersebut, saya mengetahui bahwa mereka bukan sepenuhnya tidak menyadari adanya keterlambatan. Mereka mengetahui bahwa belum memberikan perkembangan pekerjaan, tetapi kesibukan lain menjadi salah satu alasan yang mereka sampaikan.
 
-Berdasarkan pengalaman tersebut, saya melakukan penilaian terhadap kondisi target setelah Attention Pitch.
+Ketika saya mengusulkan pembagian tugas yang lebih jelas dan jadwal update, mereka biasanya memberikan respons seperti "oke". Respons tersebut menunjukkan bahwa mereka menerima usulan yang saya sampaikan.
 
-| Aspek | Hasil Pengamatan |
-|---|---|
-| Target Person | Anggota kelompok yang kurang aktif |
-| Kondisi Awal | Kurang aktif berkomunikasi dan biasanya baru aktif ketika deadline sudah dekat |
-| Attention Pitch | Mengingatkan pentingnya komunikasi dan update perkembangan tugas |
-| Response | Sudah menerima pengingat, tetapi belum menunjukkan perubahan yang berarti |
-| Perubahan Perilaku | Belum terlihat signifikan |
-| State Assessment | Belum dapat dipastikan secara penuh |
+Namun, saya menyadari bahwa persetujuan secara lisan belum tentu berarti solusi tersebut benar-benar diterapkan. Dalam praktiknya, setelah menyetujui usulan tersebut, beberapa anggota masih belum konsisten memberikan perkembangan pekerjaan.
 
-### Analisis State
+Mereka tetap cenderung baru aktif ketika deadline sudah dekat. Akibatnya, saya masih harus menghubungi dan mengingatkan mereka agar segera menyelesaikan bagian tugas masing-masing.
 
-Menurut pengamatan saya, penyampaian masalah belum berhasil menghasilkan perubahan perilaku yang berarti. Anggota kelompok masih menunjukkan pola keterlibatan yang sama, yaitu lebih aktif ketika deadline sudah dekat.
+## 6. State Assessment
 
-Namun, saya belum bisa memastikan apakah anggota tersebut benar-benar menyadari pentingnya masalah komunikasi ini atau sebenarnya sudah menyadarinya tetapi belum mengubah kebiasaannya.
+Berdasarkan respons yang saya terima, saya mencoba menilai apakah target sudah mulai menyadari pentingnya masalah yang saya sampaikan.
 
-Oleh karena itu, diperlukan pendekatan lanjutan untuk mengetahui penyebab kurang aktifnya anggota tersebut. Saya tidak ingin langsung menyimpulkan bahwa anggota tersebut tidak memiliki komitmen tanpa mengetahui kondisi yang sebenarnya.
+Ada beberapa hal yang dapat saya amati:
 
-## 6. Adaptation (Pendekatan Lanjutan)
+- Target mengakui bahwa mereka belum memberikan perkembangan pekerjaan.
+- Target menjelaskan alasan keterlambatan, seperti adanya tugas lain atau kesibukan.
+- Target memberikan respons positif ketika saya mengusulkan pembagian tugas dan jadwal update.
+- Namun, kebiasaan memberikan perkembangan pekerjaan secara rutin belum berubah secara konsisten.
 
-Setelah melihat bahwa pengingat secara langsung belum memberikan perubahan yang signifikan, saya perlu mencoba pendekatan yang berbeda.
+Dari hal tersebut, saya menilai bahwa target sudah menunjukkan respons terhadap masalah yang saya sampaikan. Mereka mengetahui bahwa kurangnya update menjadi salah satu masalah dalam koordinasi kelompok.
 
-Saya akan mencoba melakukan komunikasi secara lebih personal untuk mengetahui alasan anggota kelompok kurang aktif. Bisa saja mereka memiliki kesibukan lain, mengalami kesulitan dalam mengerjakan tugas, atau belum memahami pembagian tanggung jawabnya.
+Akan tetapi, saya belum dapat menyimpulkan bahwa mereka benar-benar memahami dampak masalah tersebut atau sudah memiliki komitmen yang kuat untuk mengubah kebiasaannya.
 
-Selain itu, saya akan mengusulkan beberapa langkah berikut:
+Hal ini terlihat dari perilaku mereka setelah menyetujui usulan saya. Walaupun sudah mengatakan "oke", mereka masih sering mengerjakan tugas mendekati deadline.
 
-1. Membuat pembagian tugas yang lebih jelas agar setiap anggota memahami tanggung jawabnya.
-2. Menentukan jadwal update progres secara berkala.
-3. Mengajak anggota menyampaikan kendala yang dihadapi agar dapat dicari solusinya bersama.
-4. Mengingatkan perkembangan pekerjaan secara berkala, bukan hanya ketika deadline sudah dekat.
+Dengan demikian, terdapat perbedaan antara respons yang diberikan secara lisan dengan tindakan yang dilakukan setelahnya. Bagi saya, hal ini menjadi pengingat bahwa keberhasilan komunikasi tidak cukup dinilai dari apakah seseorang menyetujui suatu usulan, tetapi juga perlu dilihat dari perubahan perilakunya.
 
-Melalui pendekatan ini, saya berharap komunikasi dalam kelompok dapat berjalan lebih konsisten dan pekerjaan dapat diselesaikan secara lebih terencana.
+## 7. Adaptation
 
-## 7. Refleksi dan Pembelajaran
+### 7.1 Menyesuaikan Cara Koordinasi
 
-Dari proses ini, saya belajar bahwa menyampaikan suatu masalah tidak selalu langsung menghasilkan perubahan. Diperlukan pemahaman terhadap kondisi target, cara komunikasi yang tepat, serta pendekatan lanjutan agar masalah benar-benar mendapat perhatian.
+Ketika saya melihat bahwa usulan awal belum berjalan dengan baik, saya mencoba menyesuaikan cara koordinasi.
 
-Saya juga menyadari bahwa mengambil inisiatif dalam kelompok memang penting, tetapi koordinasi yang baik seharusnya tidak hanya bergantung pada satu orang. Setiap anggota perlu memiliki kesadaran dan tanggung jawab untuk berkomunikasi serta memberikan kontribusi selama proses pengerjaan tugas.
+Saya tidak hanya menunggu anggota kelompok memberikan perkembangan pekerjaan, tetapi juga mulai lebih aktif menghubungi mereka melalui grup chat. Saya menandai anggota yang belum memberikan update agar mereka mengetahui bahwa bagian pekerjaannya masih perlu diselesaikan.
 
-Ke depannya, saya ingin lebih memperhatikan cara membangun komunikasi dalam kelompok agar setiap anggota dapat terlibat sejak awal dan tidak hanya aktif ketika deadline sudah dekat.
+Saya juga kembali mengingatkan agar pekerjaan tidak ditunda sampai mendekati deadline. Menurut saya, menyelesaikan pekerjaan lebih awal akan memberikan waktu bagi anggota lain untuk memeriksa hasilnya dan memperbaiki bagian yang masih kurang.
 
-## 8. Kesimpulan
+### 7.2 Mengingatkan Secara Langsung
 
-Berdasarkan Target–Attention Challenge yang telah dilakukan, target utama yang dipilih adalah anggota kelompok yang kurang aktif dalam berkomunikasi. Masalah yang diangkat adalah keterlambatan keterlibatan anggota dalam pengerjaan tugas kelompok, terutama ketika mereka baru mulai aktif saat deadline sudah dekat.
+Ketika anggota kelompok masih belum menunjukkan perkembangan, saya mencoba mengingatkan mereka secara langsung melalui grup chat.
 
-Attention Pitch telah disampaikan melalui pengingat mengenai pentingnya komunikasi dan update perkembangan tugas. Namun, perubahan perilaku yang diharapkan belum terlihat secara signifikan.
+Saya melakukan hal tersebut karena jika hanya menunggu, ada kemungkinan pekerjaan baru diselesaikan ketika waktu pengumpulan sudah semakin dekat.
 
-Oleh karena itu, diperlukan adaptation melalui komunikasi personal, pembagian tugas yang lebih jelas, dan jadwal update progres secara berkala. Dengan pendekatan tersebut, diharapkan koordinasi kelompok dapat berjalan lebih baik dan tanggung jawab setiap anggota menjadi lebih terarah.
+Meskipun begitu, saya berusaha agar pengingat yang diberikan tetap berfokus pada penyelesaian tugas dan tanggung jawab masing-masing anggota, bukan sekadar menyalahkan mereka.
+
+### 7.3 Membantu Penyelesaian Pekerjaan
+
+Dalam beberapa kondisi, anggota kelompok tetap belum menyelesaikan pekerjaannya sampai mendekati deadline. Akhirnya, saya ikut membantu menyelesaikan bagian yang belum selesai agar tugas kelompok tetap dapat dikumpulkan.
+
+Saya melakukan hal tersebut karena hasil akhir tugas merupakan tanggung jawab kelompok. Jika pekerjaan tidak selesai, seluruh anggota dapat terkena dampaknya.
+
+Namun, saya juga menyadari bahwa tindakan tersebut bukan solusi jangka panjang. Jika saya terus mengambil alih pekerjaan anggota lain, masalah pembagian tanggung jawab dan keterlambatan tidak akan benar-benar terselesaikan.
+
+### 7.4 Evaluasi melalui Peer Evaluation
+
+Pada akhir kegiatan, asdos/aslab memberikan form peer evaluation yang harus diisi oleh masing-masing anggota kelompok untuk menilai kontribusi anggota lainnya.
+
+Setiap anggota mengisi penilaiannya sendiri-sendiri. Hasil penilaian tersebut tidak dibagikan oleh asdos/aslab kepada anggota kelompok.
+
+Berdasarkan pengalaman saya selama bekerja dalam kelompok, saya memberikan penilaian 2 dari 5 kepada anggota yang kontribusinya kurang memuaskan. Penilaian tersebut saya berikan karena anggota yang bersangkutan kurang konsisten dalam memberikan perkembangan pekerjaan dan cenderung menyelesaikan tanggung jawabnya mendekati deadline.
+
+Penilaian ini merupakan evaluasi pribadi saya berdasarkan pengalaman selama proses pengerjaan tugas kelompok. Saya tidak menganggapnya sebagai satu-satunya ukuran kinerja seseorang, tetapi sebagai bentuk penilaian terhadap kontribusi yang saya amati selama bekerja bersama.
+
+## 8. Hasil dan Dampak
+
+Setelah mencoba beberapa cara tersebut, saya melihat bahwa masalah koordinasi belum sepenuhnya terselesaikan.
+
+Anggota yang bersangkutan memang memberikan respons ketika dihubungi dan biasanya menyetujui usulan pembagian tugas serta jadwal update. Namun, dalam pelaksanaannya, mereka masih sering kembali pada kebiasaan lama, yaitu baru aktif ketika deadline sudah dekat.
+
+Akibatnya, saya masih perlu menandai mereka di grup chat, memberikan pengingat, dan terkadang membantu menyelesaikan pekerjaan yang belum selesai.
+
+Dari sisi pengerjaan tugas, bantuan tersebut membuat pekerjaan kelompok tetap dapat diselesaikan. Namun, dari sisi pembagian tanggung jawab, kondisi tersebut belum ideal karena beban pekerjaan menjadi kurang seimbang.
+
+Saya menyadari bahwa perubahan perilaku anggota kelompok tidak dapat terjadi hanya melalui satu kali percakapan. Dibutuhkan komunikasi yang konsisten dan kesediaan setiap anggota untuk menjalankan kesepakatan yang sudah dibuat.
+
+## 9. Refleksi Pribadi
+
+Dari pengalaman ini, saya belajar bahwa menyampaikan masalah kepada orang lain membutuhkan cara komunikasi yang tepat. Saya tidak bisa hanya mengatakan bahwa seseorang kurang aktif atau terlambat mengerjakan tugas tanpa menjelaskan dampaknya terhadap pekerjaan kelompok.
+
+Saya juga belajar bahwa solusi yang disepakati secara lisan belum tentu langsung diterapkan. Ketika anggota kelompok mengatakan "oke", saya sempat berharap bahwa mereka akan mulai memberikan perkembangan pekerjaan secara rutin. Namun, kenyataannya kebiasaan tersebut masih sering terulang.
+
+Hal ini membuat saya memahami bahwa dalam proses komunikasi, saya perlu memperhatikan respons dan tindakan target setelah percakapan berlangsung. Persetujuan saja belum cukup untuk menunjukkan bahwa masalah sudah benar-benar dipahami dan diselesaikan.
+
+Selain itu, saya menyadari bahwa terlalu sering membantu menyelesaikan pekerjaan anggota lain juga dapat menjadi kebiasaan yang kurang baik. Walaupun tujuan saya adalah memastikan tugas kelompok selesai, saya tetap perlu menjaga agar setiap anggota bertanggung jawab terhadap bagian pekerjaannya sendiri.
+
+Ke depannya, saya ingin melakukan koordinasi sejak awal pengerjaan tugas, menetapkan pembagian pekerjaan dan tenggat internal yang lebih jelas, serta meminta setiap anggota memberikan update secara berkala. Saya juga perlu lebih tegas dalam mengingatkan tanggung jawab masing-masing anggota tanpa harus selalu mengambil alih pekerjaan mereka.
+
+Menurut saya, pengalaman ini mengajarkan bahwa komunikasi kelompok bukan hanya tentang menyampaikan informasi, tetapi juga memastikan bahwa setiap anggota memahami tanggung jawabnya dan menjalankan kesepakatan yang telah dibuat.
+
+## 10. Self Evaluation
+
+Melalui kegiatan ini, saya menilai bahwa saya sudah berusaha mengidentifikasi pihak yang paling berkaitan dengan masalah, menyampaikan alasan mengapa masalah tersebut penting, dan menawarkan solusi yang dapat membantu koordinasi kelompok.
+
+Saya juga berusaha menyesuaikan pendekatan ketika solusi awal belum memberikan perubahan. Saya mencoba menghubungi anggota secara langsung, memberikan pengingat melalui grup chat, dan membantu pekerjaan ketika kondisi sudah mendekati deadline.
+
+Namun, saya masih perlu meningkatkan kemampuan dalam memastikan bahwa pesan yang saya sampaikan benar-benar dipahami dan diikuti dengan tindakan. Saya juga perlu belajar menetapkan batas tanggung jawab agar tidak terus-menerus mengambil alih pekerjaan anggota lain.
+
+Secara keseluruhan, pengalaman ini membuat saya lebih memahami bahwa membangun kesadaran seseorang terhadap suatu masalah membutuhkan komunikasi yang jelas, respons yang diperhatikan, dan tindak lanjut yang konsisten.
+
+## 11. Kesimpulan
+
+Dalam pengalaman pengerjaan tugas kelompok ini, saya menghadapi masalah berupa kurangnya komunikasi dan keterlambatan beberapa anggota dalam menyelesaikan tanggung jawabnya.
+
+Saya memilih anggota yang sulit dihubungi sebagai target utama karena perilaku mereka berpengaruh langsung terhadap koordinasi kelompok. Saya mencoba menjelaskan dampak kurangnya update dan mengusulkan pembagian tugas serta jadwal perkembangan pekerjaan yang lebih jelas.
+
+Target memberikan respons positif dan mengakui bahwa mereka belum rutin memberikan update. Namun, perubahan perilaku belum berjalan sesuai harapan karena mereka masih sering mengerjakan tugas mendekati deadline.
+
+Saya kemudian menyesuaikan pendekatan dengan memberikan pengingat secara langsung melalui grup chat dan membantu penyelesaian pekerjaan ketika diperlukan. Dari pengalaman tersebut, saya belajar bahwa membuat seseorang menyadari suatu masalah tidak selalu langsung menghasilkan perubahan perilaku.
+
+Ke depannya, saya perlu mengembangkan cara komunikasi yang lebih konsisten, memastikan kesepakatan benar-benar dijalankan, dan tetap menjaga tanggung jawab setiap anggota kelompok.

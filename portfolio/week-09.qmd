@@ -1,53 +1,49 @@
+
 ---
 title: "Desire-State Communication"
-week: 9
-status: "Belum dimulai"
+week: 8
+status: "Siap dinilai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
-## Kompetensi target
+# Desire-State Communication
+
+## Kompetensi Target
 
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
-
-## Evidence wajib
-
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
 
 ## 1. Current State
 
 Current state merupakan kondisi yang sedang dialami oleh target saat ini.
 
-Dalam kasus ini, target yang saya pilih adalah anggota kelompok yang kurang aktif dalam berkomunikasi dan biasanya baru menunjukkan keterlibatan ketika deadline sudah dekat.
+Dalam kasus ini, saya menggunakan pengalaman ketika mengerjakan tugas besar OOP bersama tiga anggota kelompok lainnya, yaitu Akmal, Davin, dan Fawaz.
 
-Berdasarkan pengalaman saya, kondisi tersebut membuat perkembangan pekerjaan sulit dipantau. Saya sering harus mengambil inisiatif untuk menghubungi anggota kelompok dan menanyakan sejauh mana tugas yang menjadi tanggung jawab mereka.
+Selama pengerjaan tugas, saya menemukan bahwa tingkat keterlibatan setiap anggota berbeda. Akmal cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas. Fawaz masih berinteraksi di grup dan terkadang mengajukan pertanyaan, tetapi pengerjaan revisinya cenderung dilakukan mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi di grup dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
-Saya juga pernah mengingatkan secara langsung mengenai pentingnya komunikasi dan update progres. Namun, perubahan perilaku yang terlihat belum terlalu signifikan.
+Kondisi tersebut membuat koordinasi kelompok menjadi kurang seimbang. Saya sering harus mengambil inisiatif untuk menghubungi anggota dan menanyakan perkembangan pekerjaan mereka. Ketika tidak ada update, saya menjadi kesulitan mengetahui apakah tugas sudah dikerjakan atau masih mengalami kendala.
+
+Saya juga menyadari bahwa keterlambatan satu anggota dapat memengaruhi anggota lainnya. Ketika pekerjaan baru diselesaikan menjelang deadline, waktu untuk memeriksa hasil dan melakukan revisi menjadi lebih terbatas.
 
 Beberapa kondisi yang menggambarkan current state tersebut adalah:
 
-1. Anggota belum rutin memberikan informasi mengenai perkembangan tugas.
-2. Komunikasi biasanya meningkat ketika deadline sudah dekat.
-3. Anggota lain harus berinisiatif untuk menanyakan perkembangan pekerjaan.
-4. Kendala dalam pengerjaan tugas berpotensi terlambat diketahui.
+1. Tidak semua anggota rutin memberikan informasi mengenai perkembangan tugas.
+2. Tingkat interaksi setiap anggota dalam grup berbeda.
+3. Ada anggota yang baru mulai mengerjakan tugas ketika deadline sudah sangat dekat.
+4. Anggota lain harus berinisiatif untuk menanyakan perkembangan pekerjaan.
+5. Pekerjaan yang belum selesai terkadang membuat saya harus ikut membantu agar tugas kelompok dapat dikumpulkan tepat waktu.
 
-Dari kondisi tersebut, saya melihat bahwa koordinasi kelompok masih belum berjalan secara konsisten.
+Dari kondisi tersebut, saya melihat bahwa koordinasi kelompok masih belum berjalan secara konsisten dan belum semua anggota menunjukkan tingkat keterlibatan yang sama.
 
 ## 2. Desired State
 
 Desired state merupakan kondisi yang ingin dicapai setelah masalah berhasil diatasi.
 
-Kondisi yang saya harapkan adalah setiap anggota kelompok dapat lebih aktif berkomunikasi dan bertanggung jawab terhadap tugas masing-masing sejak awal pengerjaan.
+Kondisi yang saya harapkan adalah seluruh anggota kelompok dapat lebih aktif berkomunikasi dan bertanggung jawab terhadap tugas masing-masing sejak awal pengerjaan.
 
-Saya ingin membangun kebiasaan koordinasi yang lebih teratur, sehingga setiap anggota tidak perlu menunggu ditanya terlebih dahulu untuk memberikan perkembangan pekerjaannya.
+Saya ingin membangun kebiasaan koordinasi yang lebih teratur. Dengan begitu, setiap anggota tidak perlu menunggu ditanya terlebih dahulu untuk memberikan perkembangan pekerjaannya.
 
 Beberapa kondisi yang ingin dicapai adalah:
 
@@ -56,8 +52,9 @@ Beberapa kondisi yang ingin dicapai adalah:
 3. Kendala dapat disampaikan lebih awal sebelum mendekati deadline.
 4. Setiap anggota dapat saling membantu ketika mengalami kesulitan.
 5. Pekerjaan kelompok dapat diselesaikan secara lebih terencana.
+6. Koordinasi tidak hanya bergantung pada satu orang yang terus-menerus mengingatkan anggota lainnya.
 
-Dengan kondisi tersebut, saya berharap proses pengerjaan tugas kelompok menjadi lebih nyaman dan tidak hanya bergantung pada satu orang yang terus mengingatkan anggota lainnya.
+Menurut saya, kondisi tersebut akan membuat pengerjaan tugas kelompok menjadi lebih nyaman. Setiap anggota dapat mengetahui perkembangan pekerjaan dan memiliki waktu yang cukup untuk memperbaiki bagian yang masih kurang.
 
 ### Perbandingan Current State dan Desired State
 
@@ -90,21 +87,37 @@ Setiap anggota diharapkan memiliki kesadaran bahwa komunikasi merupakan bagian p
 
 Solusi ini juga tidak membutuhkan aplikasi khusus karena dapat diterapkan menggunakan grup komunikasi yang sudah biasa digunakan oleh anggota kelompok.
 
+Bagi saya, nilai yang paling penting adalah setiap anggota bisa mengetahui kondisi pekerjaan kelompok tanpa harus terus-menerus menanyakan perkembangan kepada anggota lainnya.
+
 ## 4. Desire-State Communication
 
 ### Pesan yang Ingin Disampaikan
 
 Saya ingin mengajak anggota kelompok untuk membangun pola kerja yang lebih teratur, sehingga setiap orang dapat mengetahui perkembangan tugas tanpa harus terus-menerus diingatkan.
 
+Saya juga ingin agar setiap anggota memahami bahwa keterlambatan dalam menyelesaikan satu bagian pekerjaan dapat memengaruhi pekerjaan anggota lainnya.
+
 ### Desire Pitch
 
-Menurut saya, kerja kelompok akan terasa lebih mudah apabila setiap anggota mengetahui tanggung jawabnya dan rutin memberikan kabar mengenai perkembangan pekerjaan.
+Menurut saya, pengerjaan tugas besar OOP akan terasa lebih mudah apabila setiap anggota mengetahui tanggung jawabnya dan rutin memberikan kabar mengenai perkembangan pekerjaan.
 
 Saya tidak ingin koordinasi hanya berjalan ketika deadline sudah dekat. Akan lebih baik jika sejak awal kita sudah memiliki pembagian tugas yang jelas dan waktu untuk memberikan update progres.
 
 Dengan cara tersebut, kita bisa mengetahui apabila ada pekerjaan yang belum selesai atau anggota yang sedang mengalami kesulitan. Jadi, kita dapat saling membantu lebih awal tanpa harus terburu-buru ketika deadline semakin dekat.
 
 Saya berharap melalui kebiasaan sederhana ini, setiap anggota bisa merasa lebih bertanggung jawab dan proses pengerjaan tugas menjadi lebih nyaman bagi semua orang.
+
+### Respons Anggota Kelompok
+
+Setelah menyampaikan usulan mengenai kondisi kelompok yang ingin dicapai, saya mendapatkan respons dari ketiga anggota lainnya, yaitu Akmal, Davin, dan Fawaz.
+
+Ketiganya memberikan respons dengan mengatakan "oke". Tidak ada anggota yang menyampaikan keberatan atau menolak usulan tersebut.
+
+Namun, mereka juga tidak memberikan tanggapan lebih lanjut mengenai kondisi ideal yang saya sampaikan. Mereka tidak menjelaskan apakah sistem tersebut memang sesuai dengan kebutuhan mereka atau memberikan usulan lain untuk memperbaiki cara koordinasi kelompok.
+
+Dari respons tersebut, saya melihat bahwa mereka menerima usulan yang disampaikan secara lisan. Akan tetapi, saya belum dapat memastikan apakah mereka benar-benar menginginkan perubahan kondisi tersebut atau hanya menyetujui usulan agar diskusi dapat dilanjutkan.
+
+Hal ini membuat saya menyadari bahwa membangun desired state bersama tidak cukup hanya dengan menyampaikan kondisi ideal dan mendapatkan persetujuan singkat. Saya juga perlu menggali pendapat setiap anggota agar kondisi yang ingin dicapai benar-benar sesuai dengan kebutuhan mereka.
 
 ## 5. Risk dan Mitigation
 
@@ -117,8 +130,11 @@ Dalam menerapkan solusi tersebut, terdapat beberapa risiko yang mungkin muncul.
 | Anggota tetap kurang aktif. | Koordinasi masih bergantung pada beberapa orang. | Melakukan komunikasi personal untuk mengetahui kendalanya. |
 | Pembagian tugas tidak sesuai kemampuan. | Pekerjaan dapat mengalami keterlambatan. | Membahas ulang pembagian tugas bersama anggota. |
 | Komunikasi hanya berjalan pada awal pengerjaan. | Kebiasaan koordinasi tidak bertahan lama. | Melakukan evaluasi singkat secara berkala. |
+| Anggota hanya menyetujui usulan tanpa menjalankannya. | Perubahan yang diharapkan tidak terjadi. | Memastikan kesepakatan melalui tindakan dan perkembangan pekerjaan. |
 
 Saya menyadari bahwa setiap anggota memiliki kesibukan dan cara kerja yang berbeda. Oleh karena itu, solusi yang ditawarkan perlu disesuaikan dengan kondisi kelompok dan tidak boleh membuat anggota merasa terbebani.
+
+Selain itu, saya juga perlu memperhatikan apakah anggota benar-benar menjalankan kesepakatan yang telah dibuat, bukan hanya melihat respons mereka ketika diajak berdiskusi.
 
 ## 6. Evidence Threshold
 
@@ -131,49 +147,79 @@ Beberapa indikator yang dapat digunakan adalah:
 3. Kendala pengerjaan dapat disampaikan sebelum mendekati deadline.
 4. Perkembangan tugas dapat diketahui melalui komunikasi kelompok.
 5. Koordinasi tidak hanya bergantung pada satu orang.
+6. Anggota menunjukkan keterlibatan yang lebih konsisten selama pengerjaan tugas.
 
 Menurut saya, solusi dapat dikatakan mulai berhasil apabila anggota sudah menunjukkan keterlibatan yang lebih konsisten dan perkembangan pekerjaan dapat dipantau dengan lebih mudah.
 
 Namun, indikator tersebut masih menjadi target yang perlu diuji melalui penerapan secara langsung. Saya tidak ingin menganggap solusi berhasil sebelum terlihat adanya perubahan perilaku.
 
+Saya juga perlu membedakan antara persetujuan secara lisan dan bukti bahwa anggota benar-benar menjalankan kesepakatan. Respons "oke" belum cukup untuk membuktikan bahwa desired state sudah tercapai.
+
 ## 7. Response dan State Assessment
 
-Berdasarkan pengalaman sebelumnya, saya pernah mengingatkan anggota kelompok mengenai pentingnya komunikasi dan update perkembangan tugas. Namun, perubahan perilaku yang terlihat belum terlalu signifikan karena anggota masih cenderung aktif ketika deadline sudah dekat.
+Berdasarkan komunikasi yang saya lakukan, Akmal, Davin, dan Fawaz sama-sama memberikan respons positif terhadap kondisi yang saya tawarkan. Mereka menyetujui usulan tersebut dengan menjawab "oke" dan tidak menyampaikan keberatan.
 
-Pada tahap ini, saya mencoba mengembangkan pendekatan dengan tidak hanya mengingatkan anggota, tetapi juga menjelaskan kondisi kelompok yang ingin dicapai dan manfaat dari sistem koordinasi yang ditawarkan.
+Namun, tidak ada tanggapan lebih lanjut yang menunjukkan bahwa mereka secara pribadi menginginkan perubahan tersebut atau memiliki usulan mengenai cara mencapai kondisi ideal.
 
-Saya berharap anggota dapat memahami bahwa update progres bukan sekadar kewajiban tambahan, melainkan cara untuk membantu seluruh anggota menyelesaikan pekerjaan dengan lebih teratur.
+Jika dibandingkan dengan keterlibatan mereka selama pengerjaan tugas besar OOP, terdapat perbedaan perilaku yang cukup terlihat.
+
+Akmal cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas. Fawaz masih berinteraksi dan bertanya di grup, tetapi pengerjaan revisinya cenderung mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
+
+Hal tersebut menunjukkan bahwa persetujuan terhadap solusi belum tentu langsung diikuti dengan perubahan perilaku.
 
 ### State Assessment
 
 | Aspek | Hasil Penilaian |
 |---|---|
-| Current State | Komunikasi belum konsisten dan anggota cenderung aktif ketika deadline dekat. |
-| Desired State | Anggota lebih aktif memberikan update dan bertanggung jawab terhadap tugasnya. |
+| Current State | Komunikasi belum konsisten dan keterlibatan anggota berbeda-beda. |
+| Desired State | Seluruh anggota lebih aktif berkomunikasi dan bertanggung jawab terhadap tugasnya. |
 | Solution | Pembagian tugas yang jelas dan update progres berkala. |
 | Value | Koordinasi lebih teratur dan tanggung jawab bersama meningkat. |
-| Response | Belum ada tanggapan khusus yang dapat memastikan penerimaan desired state. |
-| State Assessment | Belum dapat dipastikan bahwa target sudah menerima atau menginginkan perubahan tersebut. |
+| Response | Akmal, Davin, dan Fawaz menyetujui usulan dengan menjawab "oke", tanpa tanggapan lebih lanjut. |
+| Evidence | Persetujuan secara lisan, tetapi belum ada pernyataan lebih lanjut mengenai keinginan mereka terhadap desired state. |
+| State Assessment | Penerimaan awal terlihat, tetapi belum dapat dipastikan bahwa desired state benar-benar menjadi keinginan bersama. |
 
 ### Analisis State
 
-Menurut saya, solusi yang ditawarkan sudah memiliki hubungan dengan masalah yang dialami. Namun, membangun desired state tidak cukup hanya dengan menjelaskan kondisi ideal dari sudut pandang saya.
+Menurut saya, solusi yang ditawarkan sudah memiliki hubungan dengan masalah yang dialami kelompok. Pembagian tugas yang jelas dan update progres berkala dapat membantu mengurangi kesulitan dalam memantau pekerjaan.
 
-Saya juga perlu memahami apakah kondisi yang diharapkan tersebut sesuai dengan kebutuhan anggota kelompok. Setiap anggota mungkin memiliki pertimbangan dan kesibukan yang berbeda.
+Namun, saya menyadari bahwa desired state yang saya sampaikan masih lebih banyak berasal dari sudut pandang saya sendiri. Walaupun ketiga anggota sudah menyetujui usulan tersebut, mereka belum menyampaikan pendapat lebih lanjut mengenai kondisi yang ingin dicapai.
 
-Oleh karena itu, komunikasi dua arah tetap diperlukan agar desired state yang ingin dicapai bukan hanya menjadi keinginan saya, tetapi juga dapat disepakati bersama oleh anggota kelompok.
+Karena itu, saya belum dapat menyimpulkan bahwa seluruh anggota sudah benar-benar menginginkan perubahan yang sama.
+
+Saya belajar bahwa membangun desired state bersama membutuhkan komunikasi dua arah. Saya tidak cukup hanya menjelaskan kondisi ideal menurut saya, tetapi juga perlu mendengarkan pendapat dan kebutuhan setiap anggota.
 
 ## 8. Adaptation (Pendekatan Lanjutan)
 
-Agar desired state dapat dicapai, saya akan menyesuaikan pendekatan berdasarkan kondisi dan kebutuhan anggota kelompok.
+Berdasarkan respons yang saya terima, saya menyadari bahwa pendekatan selanjutnya perlu lebih berfokus pada menggali pendapat anggota, bukan hanya menyampaikan usulan.
 
-Beberapa langkah yang dapat dilakukan adalah:
+Beberapa langkah yang dapat saya lakukan adalah:
 
-1. Mengajak anggota berdiskusi mengenai sistem koordinasi yang paling nyaman bagi semua orang.
-2. Menyepakati pembagian tugas dan jadwal update sejak awal pengerjaan.
-3. Menggunakan media komunikasi yang sudah biasa digunakan oleh anggota kelompok.
-4. Memberikan kesempatan kepada setiap anggota untuk menyampaikan kendala.
-5. Mengevaluasi sistem koordinasi apabila masih terdapat anggota yang kesulitan mengikuti kesepakatan.
+### 8.1 Menggali Pendapat Anggota
+
+Saya perlu mengajak setiap anggota berdiskusi mengenai kondisi kerja kelompok yang menurut mereka paling nyaman.
+
+Misalnya, saya dapat menanyakan apakah jadwal update progres tertentu terasa terlalu sering atau apakah pembagian tugas yang sudah dibuat sesuai dengan kemampuan masing-masing.
+
+Dengan cara tersebut, anggota memiliki kesempatan untuk menyampaikan pendapat dan ikut menentukan kondisi yang ingin dicapai.
+
+### 8.2 Menyesuaikan Sistem Koordinasi
+
+Apabila terdapat anggota yang merasa jadwal update terlalu merepotkan, saya dapat menyesuaikannya agar tetap sederhana dan mudah dilakukan.
+
+Tujuannya bukan membuat anggota terus-menerus mengirim pesan, tetapi memastikan perkembangan pekerjaan tetap dapat diketahui oleh seluruh kelompok.
+
+### 8.3 Melakukan Follow-up Lebih Awal
+
+Untuk anggota yang jarang memberikan respons, saya perlu melakukan follow-up lebih awal dan tidak hanya menunggu sampai mendekati deadline.
+
+Saya juga perlu memastikan apakah pembagian tugas sudah dipahami dan apakah terdapat kendala yang membuat pekerjaan belum dimulai.
+
+### 8.4 Memastikan Kesepakatan Dijalankan
+
+Setelah anggota menyetujui sistem koordinasi, saya perlu memperhatikan apakah kesepakatan tersebut benar-benar diterapkan.
+
+Jika masih ada anggota yang belum memberikan update, saya dapat mengingatkan dan menanyakan kendala yang dihadapi. Dengan begitu, saya tidak hanya berfokus pada persetujuan awal, tetapi juga pada tindakan nyata setelahnya.
 
 Saya juga perlu lebih terbuka terhadap masukan anggota kelompok. Apabila solusi yang saya tawarkan dianggap kurang sesuai, saya akan mencoba menyesuaikannya agar tetap dapat membantu kelompok mencapai tujuan bersama.
 
@@ -181,16 +227,34 @@ Saya juga perlu lebih terbuka terhadap masukan anggota kelompok. Apabila solusi 
 
 Dari proses Desire-State Communication, saya belajar bahwa menawarkan solusi saja belum cukup. Saya juga perlu memahami kondisi yang ingin dicapai oleh orang lain dan memastikan bahwa solusi tersebut benar-benar sesuai dengan kebutuhan mereka.
 
-Saya menyadari bahwa setiap anggota memiliki cara kerja dan kesibukan yang berbeda. Karena itu, komunikasi yang baik harus dibangun melalui kesepakatan bersama, bukan hanya melalui instruksi atau pengingat dari satu orang.
+Dalam pengalaman tugas besar OOP, ketiga anggota kelompok memberikan persetujuan terhadap usulan yang saya sampaikan. Namun, mereka tidak memberikan tanggapan lebih lanjut mengenai kondisi ideal yang ingin dicapai.
 
-Saya juga belajar bahwa keberhasilan suatu solusi perlu dilihat dari perubahan yang dapat diamati. Tidak cukup hanya merasa bahwa solusi tersebut sudah baik, tetapi perlu ada indikator yang menunjukkan bahwa kondisi kelompok benar-benar mengalami perbaikan.
+Hal tersebut membuat saya menyadari bahwa persetujuan singkat tidak selalu menunjukkan bahwa seseorang benar-benar memiliki keinginan yang sama terhadap perubahan tersebut.
+
+Saya juga belajar bahwa setiap anggota memiliki cara kerja dan kesibukan yang berbeda. Karena itu, komunikasi yang baik harus dibangun melalui kesepakatan bersama, bukan hanya melalui instruksi atau pengingat dari satu orang.
+
+Selain itu, saya memahami bahwa keberhasilan suatu solusi perlu dilihat dari perubahan yang dapat diamati. Tidak cukup hanya merasa bahwa solusi tersebut sudah baik, tetapi perlu ada indikator yang menunjukkan bahwa kondisi kelompok benar-benar mengalami perbaikan.
+
+Ke depannya, saya ingin lebih aktif menggali pendapat anggota, mendengarkan kebutuhan mereka, dan memastikan bahwa kondisi yang ingin dicapai memang disepakati bersama.
 
 ## 10. Kesimpulan
 
-Pada Week 9, saya berfokus membangun hubungan antara kondisi kelompok saat ini dengan kondisi yang ingin dicapai.
+Pada Week 8, saya berfokus membangun hubungan antara kondisi kelompok saat ini dengan kondisi yang ingin dicapai.
 
-Current state yang ditemukan adalah kurangnya komunikasi dan keterlibatan anggota selama pengerjaan tugas kelompok. Sementara itu, desired state yang ingin dicapai adalah terbentuknya koordinasi yang lebih teratur, pembagian tugas yang jelas, dan keterlibatan setiap anggota sejak awal pengerjaan.
+Current state yang ditemukan adalah kurangnya komunikasi dan perbedaan tingkat keterlibatan anggota selama pengerjaan tugas besar OOP. Sementara itu, desired state yang ingin dicapai adalah terbentuknya koordinasi yang lebih teratur, pembagian tugas yang jelas, dan keterlibatan setiap anggota sejak awal pengerjaan.
 
 Untuk mencapai kondisi tersebut, saya menawarkan sistem koordinasi sederhana melalui pembagian tugas, update progres berkala, dan penyampaian kendala sejak awal.
 
-Saya menyadari bahwa solusi ini perlu disesuaikan dengan kebutuhan anggota dan diuji melalui penerapan langsung. Dengan demikian, perubahan yang diharapkan dapat dibangun melalui kesepakatan dan tanggung jawab bersama, bukan hanya bergantung pada inisiatif satu orang.
+Akmal, Davin, dan Fawaz memberikan respons positif dengan menyetujui usulan tersebut. Namun, mereka tidak memberikan pendapat lebih lanjut mengenai kondisi ideal yang saya sampaikan.
+
+Dari pengalaman tersebut, saya belajar bahwa membangun desired state bersama tidak cukup hanya dengan mendapatkan persetujuan secara lisan. Saya perlu menggali kebutuhan dan pendapat anggota agar kondisi yang ingin dicapai benar-benar menjadi kesepakatan bersama.
+
+Dengan demikian, solusi yang ditawarkan dapat lebih sesuai dengan kondisi kelompok dan memiliki peluang lebih besar untuk diterapkan secara konsisten.
+
+---
+
+[UTS Performance Evidence Package](http://localhost:6931/portfolio/week-08.html)
+
+[Action & Agreement Challenge](http://localhost:6931/portfolio/week-10.html)
+
+Portfolio KIPP-2 · Fathir Mulya Gibran

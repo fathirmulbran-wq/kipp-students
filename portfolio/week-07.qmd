@@ -1,36 +1,39 @@
+
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "20"
 assessor_score: "20"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
-## Kompetensi target
+# Problem–Solution Interest Pitch
+
+## Kompetensi Target
 
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
 
-## Evidence wajib
+## Evidence Wajib
 
 - Attention evidence dan problem–solution link.
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 ## 1. Attention Evidence dan Problem–Solution Link
 
 ### Masalah yang Dihadapi
 
-Masalah yang ingin saya selesaikan adalah kurangnya komunikasi dan keterlibatan anggota dalam pengerjaan tugas kelompok. Berdasarkan pengalaman sebelumnya, beberapa anggota kelompok cenderung baru aktif ketika deadline sudah dekat.
+Masalah yang ingin saya selesaikan adalah kurangnya komunikasi dan keterlibatan anggota dalam pengerjaan tugas kelompok. Pengalaman ini saya alami ketika mengerjakan tugas besar OOP bersama tiga anggota lainnya, yaitu Akmal, Davin, dan Fawaz.
 
-Saya sendiri biasanya mengambil inisiatif untuk menghubungi anggota kelompok dan menanyakan perkembangan pekerjaan mereka. Namun, meskipun sudah pernah diingatkan secara langsung mengenai pentingnya komunikasi, perubahan yang terjadi belum terlalu terlihat.
+Selama pengerjaan tugas, saya melihat bahwa tingkat keterlibatan setiap anggota berbeda. Akmal cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas. Fawaz masih berinteraksi di grup dan terkadang mengajukan pertanyaan, tetapi pengerjaan revisinya cenderung dilakukan mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi di grup dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
-Kondisi tersebut menunjukkan bahwa pengingat saja belum cukup untuk membuat koordinasi kelompok berjalan dengan baik. Dibutuhkan cara yang lebih terstruktur agar setiap anggota dapat mengetahui tanggung jawabnya dan memberikan perkembangan pekerjaan secara berkala.
+Kondisi tersebut membuat koordinasi menjadi kurang seimbang. Saya kesulitan mengetahui perkembangan pekerjaan setiap anggota, terutama ketika ada anggota yang tidak memberikan kabar. Jika pekerjaan baru diselesaikan menjelang deadline, waktu untuk memeriksa dan memperbaiki hasilnya juga menjadi lebih terbatas.
+
+Sebelumnya, saya sudah mencoba mengingatkan anggota kelompok mengenai pentingnya komunikasi dan memberikan update perkembangan pekerjaan. Namun, pengingat saja belum cukup untuk membuat semua anggota lebih konsisten.
+
+Dari pengalaman tersebut, saya menyadari bahwa kelompok membutuhkan sistem koordinasi yang lebih terstruktur. Bukan hanya mengingatkan anggota ketika deadline sudah dekat, tetapi juga membangun kebiasaan untuk memberikan perkembangan pekerjaan sejak awal.
 
 ### Hubungan Masalah dengan Solusi
 
@@ -54,13 +57,15 @@ Solusi ini diharapkan dapat membantu anggota kelompok lebih terlibat sejak awal 
 
 ### Solution yang Ditawarkan
 
-Solusi yang saya tawarkan adalah menerapkan sistem koordinasi sederhana dalam kerja kelompok melalui pembagian tugas yang jelas dan update progres secara berkala.
+Solusi yang saya tawarkan adalah menerapkan sistem koordinasi sederhana dalam pengerjaan tugas besar OOP melalui pembagian tugas yang jelas dan update progres secara berkala.
 
-Sistem ini tidak membutuhkan aplikasi khusus atau proses yang rumit. Kelompok dapat menggunakan grup WhatsApp atau platform yang sudah biasa digunakan untuk menyampaikan perkembangan pekerjaan.
+Sistem ini tidak membutuhkan aplikasi khusus atau proses yang rumit. Kelompok dapat menggunakan grup WhatsApp yang memang sudah biasa digunakan untuk berkomunikasi.
+
+Menurut saya, solusi ini cukup realistis karena setiap anggota hanya perlu mengetahui tanggung jawabnya, memberikan kabar mengenai perkembangan pekerjaan, dan menyampaikan kendala jika mengalami kesulitan.
 
 ### Interest Pitch
 
-Saya menyadari bahwa salah satu kendala dalam kerja kelompok adalah sulitnya mengetahui perkembangan pekerjaan setiap anggota. Terkadang, kita baru mengetahui bahwa ada tugas yang belum selesai ketika deadline sudah dekat.
+Saya menyadari bahwa salah satu kendala dalam pengerjaan tugas besar OOP adalah sulitnya mengetahui perkembangan pekerjaan setiap anggota. Terkadang, kita baru mengetahui bahwa ada bagian yang belum selesai ketika deadline sudah dekat.
 
 Menurut saya, hal ini bisa diatasi dengan membuat sistem koordinasi yang lebih teratur. Misalnya, sejak awal kita menentukan pembagian tugas yang jelas dan menyepakati waktu untuk memberikan update perkembangan pekerjaan.
 
@@ -70,7 +75,7 @@ Solusi ini cukup sederhana untuk diterapkan karena tidak membutuhkan aplikasi ta
 
 ### Demonstrasi Solusi
 
-Contoh penerapan sistem koordinasi yang ditawarkan:
+Berikut contoh penerapan sistem koordinasi yang saya tawarkan dalam pengerjaan tugas besar OOP:
 
 | Waktu | Aktivitas |
 |---|---|
@@ -83,48 +88,83 @@ Dengan alur tersebut, perkembangan tugas dapat diketahui secara bertahap tanpa h
 
 ## 3. Response setelah Interest Pitch
 
-Berdasarkan pengalaman sebelumnya, saya pernah mengingatkan anggota kelompok secara langsung mengenai pentingnya komunikasi dan memberikan update perkembangan tugas. Namun, setelah diingatkan, perubahan yang terjadi belum terlalu terlihat karena anggota tersebut masih cenderung aktif ketika deadline sudah dekat.
+Ketika saya menyampaikan usulan pembagian tugas yang lebih jelas dan jadwal update progres kepada anggota kelompok, ketiga anggota lainnya memberikan respons positif. Akmal, Davin, dan Fawaz sama-sama menjawab "oke" dan tidak ada yang menyampaikan keberatan terhadap usulan tersebut.
 
-Hal tersebut menjadi pertimbangan saya untuk menawarkan solusi yang lebih terstruktur, bukan hanya memberikan pengingat. Saya ingin mengajak anggota kelompok untuk menyepakati pembagian tugas dan jadwal update progres agar setiap orang memiliki tanggung jawab yang lebih jelas.
+Dari respons tersebut, saya melihat bahwa secara lisan seluruh anggota menerima solusi yang saya tawarkan. Mereka tidak menunjukkan penolakan terhadap sistem koordinasi yang diusulkan.
 
-Sampai tahap ini, belum ada respons khusus yang dapat dijadikan dasar untuk menyimpulkan bahwa anggota kelompok sudah tertarik atau bersedia menerapkan solusi tersebut. Oleh karena itu, penerimaan terhadap solusi masih perlu dilihat melalui komunikasi dan penerapan secara langsung.
+Namun, ketika pengerjaan tugas berlangsung, tingkat keterlibatan setiap anggota ternyata berbeda.
+
+Akmal merupakan anggota yang cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas. Fawaz juga masih berinteraksi di grup dan terkadang mengajukan pertanyaan ketika mengalami kesulitan. Akan tetapi, pengerjaan revisinya masih cenderung dilakukan mendekati deadline.
+
+Sementara itu, Davin memiliki tingkat interaksi yang paling rendah. Ia jarang memberikan respons di grup dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
+
+Dari pengalaman tersebut, saya melihat bahwa meskipun semua anggota sudah menyetujui usulan koordinasi, pelaksanaannya belum berjalan secara konsisten. Persetujuan secara lisan belum tentu menunjukkan bahwa setiap anggota memiliki ketertarikan dan komitmen yang sama untuk menerapkan solusi tersebut.
 
 ## 4. State Assessment
 
-Berdasarkan kondisi yang sudah diamati, penilaian terhadap target dapat dijelaskan sebagai berikut.
+Berdasarkan respons dan perilaku anggota kelompok selama pengerjaan tugas besar OOP, saya mencoba menilai tingkat ketertarikan mereka terhadap solusi yang ditawarkan.
 
 | Aspek | Hasil Penilaian |
 |---|---|
-| Target Person | Anggota kelompok yang kurang aktif. |
+| Target Person | Akmal, Davin, dan Fawaz sebagai anggota kelompok. |
 | Problem | Kurangnya komunikasi dan keterlibatan selama pengerjaan tugas. |
 | Solution | Pembagian tugas yang jelas dan update progres secara berkala. |
 | Benefit | Perkembangan pekerjaan lebih mudah dipantau dan kendala dapat diketahui lebih awal. |
-| Response Sebelumnya | Sudah pernah diingatkan, tetapi perubahan perilaku belum terlihat signifikan. |
-| Response terhadap Solusi | Belum diketahui karena solusi khusus belum mendapatkan tanggapan langsung. |
-| State Assessment | Belum dapat dipastikan sudah mencapai Interest. |
+| Respons terhadap Solusi | Ketiga anggota menyetujui usulan dengan menjawab "oke" dan tidak menyampaikan keberatan. |
+| Keterlibatan Akmal | Aktif menjawab dan ikut mengerjakan tugas. |
+| Keterlibatan Fawaz | Masih berinteraksi dan bertanya, tetapi revisi cenderung mendekati deadline. |
+| Keterlibatan Davin | Sangat jarang berinteraksi dan baru mulai mengerjakan sekitar dua jam sebelum deadline. |
+| State Assessment | Terdapat respons positif terhadap solusi, tetapi tingkat ketertarikan dan penerapannya berbeda pada setiap anggota. |
 
 ### Analisis State
 
-Menurut pengamatan saya, anggota kelompok sebelumnya sudah pernah menerima pengingat mengenai pentingnya komunikasi. Namun, perilakunya belum menunjukkan perubahan yang berarti.
+Menurut pengamatan saya, ketiga anggota kelompok sudah menunjukkan respons awal yang positif terhadap solusi yang ditawarkan. Mereka menyetujui usulan pembagian tugas dan jadwal update progres tanpa menyampaikan keberatan.
 
-Pada tahap Interest, saya mencoba mengembangkan pendekatan dengan menawarkan solusi yang lebih jelas dan memiliki manfaat langsung bagi kelompok. Solusi tersebut diharapkan dapat mengurangi kesulitan dalam memantau perkembangan pekerjaan dan membantu setiap anggota menjalankan tanggung jawabnya.
+Namun, saya tidak bisa langsung menyimpulkan bahwa seluruh anggota sudah mencapai tingkat Interest yang sama. Hal ini karena respons dan tindakan mereka selama pengerjaan tugas menunjukkan perbedaan.
 
-Meskipun demikian, saya belum dapat menyimpulkan bahwa target sudah tertarik terhadap solusi tersebut. Ketertarikan perlu dilihat dari respons, pertanyaan, atau kesediaan target untuk mencoba sistem koordinasi yang ditawarkan.
+Akmal menunjukkan keterlibatan yang lebih jelas karena aktif menjawab dan ikut mengerjakan tugas. Fawaz masih menunjukkan ketertarikan melalui interaksi dan pertanyaan di grup, meskipun penyelesaian revisinya belum konsisten. Sementara itu, Davin belum menunjukkan keterlibatan yang cukup terlihat karena jarang berinteraksi dan baru mulai mengerjakan mendekati deadline.
+
+Dari sini saya belajar bahwa respons positif seperti mengatakan "oke" merupakan tanda awal penerimaan, tetapi belum cukup untuk memastikan bahwa solusi benar-benar menarik bagi setiap anggota dan akan diterapkan.
 
 ## 5. Hidden Concern
 
-Dalam menawarkan solusi, terdapat beberapa hal yang mungkin menjadi pertimbangan anggota kelompok ketika menerapkan solusi ini.
+Dalam menawarkan solusi, terdapat beberapa hal yang mungkin menjadi pertimbangan anggota kelompok ketika menerapkan sistem koordinasi tersebut.
 
-1. **Kesibukan masing-masing anggota.** Tidak semua anggota memiliki waktu luang yang sama sehingga jadwal update perlu disepakati bersama.
-2. **Merasa terbebani dengan terlalu banyak koordinasi.** Sebagian anggota mungkin menganggap update progres sebagai pekerjaan tambahan.
+1. **Kesibukan masing-masing anggota.** Setiap anggota memiliki tugas dan kegiatan lain sehingga mungkin kesulitan mengikuti jadwal update yang sudah disepakati.
+2. **Merasa terbebani dengan terlalu banyak koordinasi.** Sebagian anggota mungkin menganggap update progres sebagai pekerjaan tambahan di luar tugas utama.
 3. **Kurangnya kebiasaan berkomunikasi.** Anggota yang sebelumnya jarang memberikan kabar mungkin membutuhkan waktu untuk menyesuaikan diri.
-4. **Pembagian tugas yang kurang sesuai.** Ada kemungkinan anggota mengalami kesulitan karena tugas yang diberikan tidak sesuai dengan kemampuan atau kondisi mereka.
+4. **Kesulitan memahami bagian tugas.** Ada kemungkinan anggota membutuhkan waktu lebih lama untuk memahami tugas yang diberikan sehingga pengerjaannya menjadi lebih lambat.
+5. **Manajemen waktu yang kurang baik.** Anggota mungkin belum terbiasa mengatur waktu pengerjaan sehingga pekerjaan cenderung dilakukan mendekati deadline.
 
-Hal-hal tersebut merupakan kemungkinan yang perlu diperhatikan, bukan kesimpulan mengenai alasan sebenarnya dari anggota kelompok. Karena itu, saya perlu membuka komunikasi agar dapat mengetahui kebutuhan dan kendala mereka.
+Hal-hal tersebut merupakan kemungkinan yang perlu diperhatikan, bukan kesimpulan mengenai alasan sebenarnya dari masing-masing anggota. Saya belum bisa memastikan apakah semua hal tersebut memang menjadi kendala mereka karena tidak semuanya pernah disampaikan secara langsung.
+
+Karena itu, saya perlu membuka komunikasi agar dapat mengetahui kebutuhan dan kendala setiap anggota sebelum menentukan pendekatan yang paling sesuai.
 
 ## 6. Adaptation (Pendekatan Lanjutan)
 
-Agar solusi dapat diterapkan dengan lebih mudah, saya akan menyesuaikan sistem koordinasi dengan kondisi anggota kelompok.
+Berdasarkan perbedaan respons dan keterlibatan anggota kelompok, saya menyadari bahwa pendekatan yang sama belum tentu efektif untuk semua orang.
+
+### 6.1 Mempertahankan Komunikasi dengan Anggota yang Aktif
+
+Untuk anggota seperti Akmal yang cukup aktif dalam berkomunikasi dan mengerjakan tugas, saya akan tetap menjaga koordinasi agar perkembangan pekerjaan dapat diketahui bersama.
+
+Anggota yang aktif juga dapat membantu kelompok dalam memastikan pekerjaan berjalan sesuai rencana.
+
+### 6.2 Memberikan Ruang Bertanya kepada Anggota
+
+Untuk anggota seperti Fawaz yang masih berinteraksi dan mengajukan pertanyaan di grup, saya perlu tetap membuka komunikasi agar ia dapat menyampaikan kesulitan yang dihadapi.
+
+Dengan begitu, kendala dapat diketahui lebih awal dan tidak harus menunggu sampai mendekati deadline untuk diselesaikan.
+
+### 6.3 Melakukan Follow-up Lebih Awal
+
+Untuk anggota seperti Davin yang sangat jarang berinteraksi, saya perlu melakukan follow-up lebih awal dan tidak hanya menunggu sampai mendekati deadline.
+
+Saya juga perlu memastikan apakah pembagian tugas sudah dipahami dan apakah terdapat kendala yang membuat pekerjaan belum dimulai.
+
+### 6.4 Menyesuaikan Sistem Koordinasi
+
+Agar solusi dapat diterapkan dengan lebih mudah, saya ingin menyesuaikan sistem koordinasi dengan kondisi anggota kelompok.
 
 Beberapa langkah yang dapat dilakukan adalah:
 
@@ -140,14 +180,20 @@ Dengan pendekatan tersebut, saya berharap setiap anggota dapat merasa lebih nyam
 
 Dari proses Problem–Solution Interest Pitch, saya belajar bahwa menawarkan solusi tidak cukup hanya dengan menjelaskan bahwa suatu masalah perlu diperbaiki. Solusi juga harus memiliki hubungan yang jelas dengan masalah dan memberikan manfaat yang dapat dirasakan oleh target.
 
-Saya menyadari bahwa sistem koordinasi yang sederhana dapat membantu mengurangi kesalahpahaman dan membuat perkembangan pekerjaan lebih mudah dipantau.
+Saya juga menyadari bahwa setiap anggota kelompok memiliki tingkat keterlibatan yang berbeda. Dalam kasus tugas besar OOP, Akmal, Davin, dan Fawaz sama-sama menyetujui solusi yang ditawarkan, tetapi tindakan mereka selama pengerjaan tidak sepenuhnya sama.
 
-Selain itu, saya juga belajar bahwa solusi perlu mempertimbangkan kondisi dan kesanggupan setiap anggota. Pendekatan yang terlalu memaksa justru dapat membuat anggota merasa terbebani.
+Hal tersebut membuat saya memahami bahwa respons positif secara lisan belum tentu menunjukkan tingkat ketertarikan dan komitmen yang sama. Saya perlu memperhatikan tindakan anggota setelah solusi disampaikan, bukan hanya melihat apakah mereka menyetujuinya.
+
+Selain itu, saya belajar bahwa solusi perlu mempertimbangkan kondisi dan kesanggupan setiap anggota. Pendekatan yang terlalu memaksa justru dapat membuat anggota merasa terbebani.
+
+Ke depannya, saya ingin lebih aktif memastikan bahwa setiap anggota memahami tanggung jawabnya, memberikan update secara berkala, dan menyampaikan kendala sebelum pekerjaan menumpuk menjelang deadline.
 
 ## 8. Kesimpulan
 
-Pada Week 7, saya mengembangkan solusi untuk mengatasi masalah kurangnya komunikasi dan keterlibatan anggota dalam kerja kelompok.
+Pada Week 7, saya mengembangkan solusi untuk mengatasi masalah kurangnya komunikasi dan keterlibatan anggota dalam pengerjaan tugas besar OOP.
 
-Solusi yang ditawarkan adalah pembagian tugas yang jelas, update progres secara berkala, dan penyampaian kendala sejak awal. Solusi ini diharapkan dapat membantu kelompok menjaga koordinasi dan menghindari penumpukan pekerjaan menjelang deadline.
+Solusi yang ditawarkan adalah pembagian tugas yang jelas, update progres secara berkala, dan penyampaian kendala sejak awal. Ketiga anggota kelompok, yaitu Akmal, Davin, dan Fawaz, memberikan respons positif dengan menyetujui usulan tersebut.
 
-Namun, ketertarikan anggota terhadap solusi tersebut masih perlu dikonfirmasi melalui respons dan penerapan secara langsung. Oleh karena itu, saya perlu memperhatikan kebutuhan anggota serta melakukan penyesuaian berdasarkan tanggapan mereka.
+Namun, penerapan solusi belum berjalan secara konsisten. Akmal menunjukkan keterlibatan yang lebih aktif, Fawaz masih berinteraksi meskipun revisinya cenderung mendekati deadline, sedangkan Davin sangat jarang berinteraksi dan baru mulai mengerjakan sekitar dua jam sebelum deadline.
+
+Dari pengalaman tersebut, saya belajar bahwa persetujuan terhadap suatu solusi belum tentu menunjukkan tingkat ketertarikan dan komitmen yang sama. Oleh karena itu, saya perlu memperhatikan respons dan tindakan setiap anggota serta menyesuaikan pendekatan berdasarkan kondisi mereka.
