@@ -1,0 +1,15 @@
+---
+title: "Portfolio UAS — Fathir Mulya Gibran"
+sidebar: portfolio
+---
+
+**Nama/NIM:** Fathir Mulya Gibran / 18225019 · **Tim:** 04 · **Tema:** 02 AI for Literature Research · **Tipe:** Skills (S)
+**Repo resmi:** [kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) · **Periode:** UAS 2026
+
+**Artefak:** S-R02 — Matriks literatur dan identifikasi research gap (kode 02.02.02), berkas `topics/02-literature-research/02-skills/02-02-02-s-r02.qmd`
+**Pull Request:** [BUTUH DATA: tautan PR]
+
+## Laporan artefak
+
+- [Paper TAIDA — S-R02](paper-taida-s-r02.qmd)
+- [Slides presentasi 5 menit — S-R02](slides-s-r02.qmd)

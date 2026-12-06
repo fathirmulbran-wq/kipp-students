@@ -1,0 +1,123 @@
+---
+title: "Dari Tumpukan Paper ke Celah Penelitian"
+subtitle: "Artefak S-R02 — Matriks Literatur & Research Gap"
+author: "Fathir Mulya Gibran (18225019) · Tim 04"
+date: "2026-12-06"
+lang: id
+format:
+  revealjs:
+    slide-number: true
+    transition: slide
+    width: 1280
+    height: 720
+---
+
+## 1 · Sudah baca 10 paper, celahnya di mana?
+
+```{mermaid}
+flowchart LR
+  A["10 paper terkumpul"] --> B["10 ringkasan terpisah"]
+  B --> C{"Celahnya di mana?"}
+  C -.-> D["Gap berbasis bukti"]
+  style C fill:#ffe9b3
+  style D fill:#c8f0d0
+```
+
+- Target: mahasiswa S1 penulis tinjauan pustaka pertama
+- Ringkasan berurutan tidak memperlihatkan hubungan antarpaper
+- Kompetensi: menulis gap yang menunjuk bukti barisnya
+
+::: {.notes}
+Selamat pagi. Saya Fathir dari Tim 04, tema AI for Literature Research. Coba bayangkan situasi yang mungkin pernah kita alami: kita sudah mengunduh sepuluh paper untuk proposal tugas besar atau lomba, sudah membaca semuanya, dan sudah menulis sepuluh paragraf ringkasan. Lalu dosen atau juri bertanya, jadi celah penelitiannya di mana? Di situ kita sering bingung. Masalahnya bukan karena kita kurang membaca, tetapi karena setiap paper dibahas sendiri-sendiri, tidak dibandingkan satu sama lain. Artefak yang saya kembangkan, S-R02, ditujukan untuk mahasiswa S1 yang sedang menulis tinjauan pustaka pertama. Targetnya sederhana: setelah praktik sekitar satu jam, pengguna bisa menyusun matriks literatur dan menulis minimal satu pernyataan research gap yang menunjuk bukti konkret di matriks, bukan sekadar opini bahwa belum ada penelitian tentang topik tersebut.
+:::
+
+## 2 · Jalan pintas AI vs jalur terverifikasi
+
+```{mermaid}
+flowchart TD
+  Q["Butuh research gap"] --> A1["AI biasa: carikan gap"]
+  Q --> B1["Jalur Triune: matriks"]
+  A1 --> A2["Sitasi bisa fiktif"]
+  A2 --> A3["Gap runtuh saat dicek"]
+  B1 --> B2["AI isi draf sel"]
+  B2 --> B3["Manusia verifikasi sel"]
+  B3 --> B4["Gap dengan bukti baris"]
+  style A3 fill:#f8c8c8
+  style B4 fill:#c8f0d0
+```
+
+- Ringkasan bukan sintesis (Webster & Watson, 2002)
+- Gap sering ditulis tanpa prosedur sistematis
+- Sitasi buatan ChatGPT banyak yang fiktif (Walters & Wilder, 2023)
+
+::: {.notes}
+Kenapa cara biasa belum cukup? Ada tiga alasan. Pertama, Webster dan Watson sudah lama mengingatkan bahwa tinjauan pustaka seharusnya berpusat pada konsep, bukan pada urutan penulis, dan mereka memperkenalkan matriks konsep sebagai alatnya. Kedua, gap sering ditulis sebagai klaim tanpa bukti; Müller-Bloch dan Kranz mencatat bahwa pedoman yang ketat untuk menemukan gap masih kurang. Ketiga, dan ini yang paling relevan sekarang, banyak dari kita tergoda langsung bertanya ke chatbot, tolong carikan research gap. Walters dan Wilder pada tahun 2023 menguji ChatGPT untuk membuat tinjauan pustaka dan menemukan proporsi sitasi fiktif yang besar, bahkan GPT-4 pun masih membuat sitasi yang tidak ada. Kalau gap kita dibangun di atas paper yang tidak ada, gap itu langsung runtuh saat diperiksa. Diagram ini membandingkan dua jalur: jalan pintas yang rapuh dan jalur Triune yang memakai matriks dengan verifikasi manusia.
+:::
+
+## 3 · Cara kerja artefak S-R02
+
+```{mermaid}
+sequenceDiagram
+  participant M as Mahasiswa
+  participant AI as Chatbot AI
+  participant S as Matriks/Skrip
+  M->>AI: Tempel abstrak + metode
+  AI-->>M: Draf sel atau "TIDAK DISEBUT"
+  M->>M: Cocokkan dengan teks asli ✔
+  M->>S: Isi baris terverifikasi
+  S-->>M: Sebaran, sel kosong, temuan bertentangan
+  M->>M: Pilih jenis gap + tulis pernyataan
+```
+
+- Enam langkah, sekitar 60 menit praktik
+- Kolom inti: konteks, metode, fokus, temuan, keterbatasan
+- Enam jenis gap (Müller-Bloch & Kranz, 2015)
+- Skrip Python tanpa pustaka tambahan, opsional
+
+::: {.notes}
+Sekarang bagaimana artefaknya bekerja. Prosedurnya enam langkah: tetapkan pertanyaan payung, rancang kolom, isi baris per paper, baca matriks secara vertikal, beri label jenis gap, lalu tulis pernyataan gap. Kuncinya ada pada pembagian peran di diagram ini. Mahasiswa menempelkan abstrak dan metode ke chatbot dengan prompt terkendali: AI hanya boleh mengisi dari teks itu dan wajib menulis tidak disebut kalau informasinya tidak ada. Lalu mahasiswa mencocokkan setiap sel dengan teks asli dan memberi tanda centang. Setelah baris terverifikasi, spreadsheet atau skrip Python kecil menghitung sebaran, menandai kombinasi yang kosong, dan mengelompokkan temuan yang bertentangan. Terakhir, mahasiswa sendiri yang memutuskan kandidat mana yang benar-benar gap, dengan memakai enam jenis gap dari Müller-Bloch dan Kranz, misalnya evidence gap atau knowledge void. Jadi AI mempercepat pekerjaan mekanis, tetapi keputusan akademik tetap di tangan manusia.
+:::
+
+## 4 · Bukti uji, batasan, dan etika
+
+```{mermaid}
+flowchart TD
+  T1["Uji skrip pada data latihan"] --> G{"Quality Gate"}
+  T2["check_artifacts & check_portal lulus"] --> G
+  T3["Uji pengguna di luar tim"] --> G
+  T4["Peer review lintas tim"] --> G
+  G --> R["Status reviewed"]
+  style T1 fill:#c8f0d0
+  style T2 fill:#c8f0d0
+  style T3 fill:#fff3c4
+  style T4 fill:#fff3c4
+```
+
+- Skrip teruji: peta, empat kandidat void, dua pertentangan
+- Data contoh fiktif dan diberi label jelas
+- Sel kosong belum tentu gap bermakna
+- Gap-spotting perlu dilengkapi problematisasi (Sandberg & Alvesson, 2011)
+
+::: {.notes}
+Bagaimana dengan bukti? Saya ingin jujur di sini. Yang sudah diuji, ditandai hijau: skrip dijalankan dengan Python 3 pada data latihan dan menghasilkan peta konteks kali metode, empat kandidat knowledge void, serta dua kelompok temuan yang bertentangan, persis seperti di artefak. Validator repositori juga lulus. Yang ditandai kuning adalah uji pengguna di luar tim dan peer review lintas tim, yang hasilnya saya laporkan apa adanya di portfolio. Saya tidak mengarang angka keberhasilan. Lalu batasannya: data contoh sengaja fiktif dan diberi label agar tidak dikutip sebagai temuan nyata. Sel kosong di matriks juga belum tentu gap yang bermakna, bisa saja kombinasi itu memang tidak relevan. Sandberg dan Alvesson juga mengkritik bahwa mencari celah saja cenderung menghasilkan pertanyaan yang aman. Karena itu matriks saya posisikan sebagai titik awal, bukan satu-satunya cara merumuskan masalah penelitian.
+:::
+
+## 5 · Mulai dalam 15 menit
+
+```{mermaid}
+flowchart LR
+  O["Buka S-R02"] --> C["Coba contoh CSV"]
+  C --> G["Ganti 2 baris dengan paper nyata"]
+  G --> V["Verifikasi sel & DOI"]
+  V --> F["Feedback via Issue/PR"]
+  style F fill:#c8f0d0
+```
+
+- Buka artefak dan unduh contoh CSV
+- Ganti dua baris dengan paper nyata Anda
+- Cek setiap sel dan DOI sebelum menulis gap
+- Beri umpan balik lewat Discussions, Issue, atau PR
+
+::: {.notes}
+Terakhir, ajakan untuk mencoba. Teman-teman tidak perlu menyiapkan apa-apa yang rumit. Buka artefak S-R02 di portal, unduh contoh CSV, lalu jalankan di spreadsheet atau dengan skrip Python yang disediakan dan bandingkan hasilnya dengan contoh. Setelah itu ganti dua baris fiktif dengan dua paper nyata dari topik tugas kalian sendiri, isi selnya dengan prompt terkendali, lalu cek setiap sel dan DOI-nya. Dalam lima belas sampai tiga puluh menit kalian sudah bisa menulis satu pernyataan gap dengan format: dari sekian studi, polanya begini; namun ada kekosongan atau pertentangan di sini; karena itu pertanyaan penelitiannya adalah ini. Kalau menemukan bagian yang membingungkan atau ingin menambah kolom dan contoh, silakan buka Issue, mulai diskusi, atau ajukan Pull Request di repositori. Artefak ini akan lebih baik kalau diperbaiki bersama. Terima kasih.
+:::
