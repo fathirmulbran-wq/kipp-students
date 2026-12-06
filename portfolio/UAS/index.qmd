@@ -7,7 +7,7 @@ sidebar: portfolio
 **Repo resmi:** [kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) · **Periode:** UAS 2026
 
 **Artefak:** S-R02 — Matriks literatur dan identifikasi research gap (kode 02.02.02), berkas `topics/02-literature-research/02-skills/02-02-02-s-r02.qmd`
-**Pull Request:** [BUTUH DATA: tautan PR]
+**Pull Request:** [keishaanazla-glitch/kipp-triune-academic-commons#1](https://github.com/keishaanazla-glitch/kipp-triune-academic-commons/pull/1)
 
 ## Laporan artefak
 
