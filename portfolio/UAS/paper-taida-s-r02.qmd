@@ -93,6 +93,8 @@ Setelah mencoba, silakan beri umpan balik melalui GitHub Discussions atau Issue 
 
 Selama menyusun artefak ini, AI paling berguna untuk pekerjaan yang hasilnya dapat langsung diperiksa: membuat kerangka, menulis skrip yang bisa dijalankan, dan merapikan kalimat. AI paling berisiko pada pekerjaan yang hasilnya tampak meyakinkan tetapi sulit diperiksa sekilas, seperti daftar referensi. Karena itu, setiap referensi dalam artefak dan paper ini dicek ke halaman penerbit atau repositori resmi, dan data contoh sengaja dibuat fiktif dengan label jelas agar tidak disangka sebagai temuan nyata. Pelajaran utamanya: AI mempercepat, tetapi tanggung jawab atas klaim tetap pada penulis.
 
+Dari pengujian, saya juga belajar hal yang lebih praktis. Panduan yang terlihat jelas bagi pembuatnya belum tentu mudah dipahami pengguna, terutama saat mereka harus membedakan jenis research gap dan memvalidasi informasi dari paper. Perubahan yang paling penting adalah penambahan contoh matriks literatur yang sudah terisi beserta contoh klasifikasi research gap, karena membantu pengguna memahami hasil yang diharapkan. Jika mengulang dari awal, saya akan lebih dulu mencoba tutorial dengan beberapa paper yang berbeda dan meminta orang lain mengujinya sejak tahap awal agar bagian yang membingungkan bisa diketahui lebih cepat.
+
 ## Daftar Pustaka
 
 Müller-Bloch, C., & Kranz, J. (2015). A framework for rigorously identifying research gaps in qualitative literature reviews. In *Proceedings of the International Conference on Information Systems (ICIS 2015)*, Fort Worth, Texas. <https://aisel.aisnet.org/icis2015/proceedings/ResearchMethods/2>
