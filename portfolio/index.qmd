@@ -21,3 +21,20 @@ Perbarui metadata di bagian atas setiap file `week-XX.qmd`. Nilai `status` yang 
 ::: {.callout-tip title="Butuh contoh?"}
 Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Semua contoh menggunakan mahasiswa, person, percakapan, dan artefak fiktif. Gunakan sebagai acuan mutu dan struktur, bukan sebagai jawaban untuk disalin.
 :::
+
+## Ujian
+
+### UTS
+
+- [Makalah UTS: MBTI dan Komunikasi Efektif](UTS/paper.qmd)
+- [Hasil 1 — Komunikasi sebagai Edukasi ASK](UTS/hasil_1.qmd)
+- [Sesi 2a — Persahabatan dan Profesionalitas](UTS/hasil_2a.qmd)
+- [Sesi 2b](UTS/hasil_2b.qmd)
+- [Sesi 3a](UTS/hasil_3a.qmd)
+- [Sesi 3b](UTS/hasil_3b.qmd)
+
+### UAS
+
+- [Portfolio UAS — Artefak S-R02](UAS/index.qmd)
+- [Paper TAIDA — S-R02](UAS/paper-taida-s-r02-revisi.qmd)
+- [Slides presentasi 5 menit — S-R02](UAS/slides-s-r02-revisi.qmd)
