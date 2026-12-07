@@ -11,5 +11,5 @@ sidebar: portfolio
 
 ## Laporan artefak
 
-- [Paper TAIDA — S-R02](paper-taida-s-r02.qmd)
-- [Slides presentasi 5 menit — S-R02](slides-s-r02.qmd)
+- [Paper TAIDA — S-R02](paper-taida-s-r02-revisi.qmd)
+- [Slides presentasi 5 menit — S-R02](slides-s-r02-revisi.qmd)
