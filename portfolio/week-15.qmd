@@ -3,7 +3,7 @@ title: "Capstone Performance Portfolio"
 week: 15
 status: "Belum dimulai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
@@ -196,7 +196,19 @@ Ada beberapa hal penting yang saya pelajari:
 
 Saya juga menyadari bahwa menjadi anggota kelompok yang aktif bukan berarti harus menyelesaikan semua masalah sendirian. Setiap anggota perlu memiliki tanggung jawab dan berpartisipasi dalam menjaga kelancaran komunikasi.
 
-## 12. Kesimpulan
+## 12. Penggunaan AI
+
+AI digunakan sebagai alat bantu untuk mengevaluasi rancangan komunikasi, memberikan alternatif penyampaian pesan, serta membantu melihat apakah bahasa yang digunakan sudah jelas, sopan, dan tidak menyudutkan pihak tertentu.
+
+AI juga membantu saya memahami beberapa aspek yang perlu diperhatikan dalam komunikasi, seperti clarity, tone, context, privacy, dan authority.
+
+Namun, hasil dari AI tidak langsung dianggap benar atau digunakan tanpa pemeriksaan. Saya tetap perlu menyesuaikannya dengan kondisi kelompok, kebiasaan komunikasi anggota, dan pengalaman yang benar-benar terjadi.
+
+AI tidak digunakan untuk membuat percakapan seolah-olah sudah terjadi, menentukan siapa yang bersalah, atau mengambil keputusan atas nama kelompok. Pengalaman, penilaian, keputusan, dan tanggung jawab tetap berada pada manusia.
+
+Dengan demikian, penggunaan AI dalam capstone ini berfungsi sebagai alat bantu untuk meningkatkan kualitas perencanaan dan evaluasi komunikasi, bukan sebagai pengganti kemampuan interpersonal.
+
+## 13. Kesimpulan
 
 Melalui capstone ini, saya memahami bahwa komunikasi yang efektif harus berpusat pada manusia dan mempertimbangkan kondisi setiap pihak yang terlibat.
 
@@ -205,3 +217,23 @@ Dalam permasalahan tugas kelompok, solusi tidak cukup hanya dengan mengingatkan 
 AI dapat membantu menyusun dan mengevaluasi pesan, tetapi keputusan, tanggung jawab, dan hubungan interpersonal tetap harus dikelola oleh manusia.
 
 Pada akhirnya, keberhasilan komunikasi bukan hanya tentang pesan yang berhasil disampaikan, melainkan juga tentang bagaimana setiap anggota dapat memahami satu sama lain dan bekerja sama untuk mencapai tujuan bersama.
+
+## 14. Self-Assessment
+
+| Dimensi | Skor 1–4 | Evidence Singkat |
+|---|---:|---|
+| Person & Character | 4 | Memetakan pihak yang terlibat, peran, tujuan, dan kondisi masing-masing tanpa langsung membuat asumsi. |
+| Objective & State | 4 | Menentukan permasalahan komunikasi dan desired state yang ingin dicapai dalam kelompok. |
+| Repertoire, Language & AI | 4 | Menyusun communication script, memilih strategi bahasa, serta menggunakan AI untuk mengevaluasi pesan. |
+| Response & Adaptation | 4 | Mengidentifikasi kemungkinan respons anggota dan menyiapkan alternatif adaptasi komunikasi. |
+| Agreement, Action & Relationship | 4 | Merancang usulan kesepakatan, tindakan, dan cara menjaga hubungan antaranggota kelompok. |
+
+**Total Skor: 20/20 — Lanjut**
+
+### Refleksi Self-Assessment
+
+Saya menilai bahwa saya sudah mampu mengintegrasikan berbagai materi komunikasi yang telah dipelajari, mulai dari memahami karakter dan kondisi orang lain, menentukan tujuan komunikasi, memilih bahasa yang tepat, hingga merancang tindakan dan menjaga hubungan.
+
+Saya juga memahami bahwa rancangan komunikasi yang baik belum tentu membuktikan keberhasilan komunikasi secara langsung. Masih diperlukan pelaksanaan, respons nyata, dan evaluasi untuk mengetahui apakah strategi yang dibuat benar-benar berhasil.
+
+Melalui pembelajaran ini, saya ingin menjadi pribadi yang tidak hanya mampu menyampaikan pendapat, tetapi juga bisa mendengarkan, memahami orang lain, dan mencari solusi bersama. Saya juga belajar bahwa AI dapat membantu proses tersebut, tetapi kemampuan berkomunikasi dan mengambil keputusan tetap harus dikembangkan oleh diri sendiri.

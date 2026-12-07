@@ -1,4 +1,3 @@
-
 ---
 title: "Target–Attention Challenge"
 week: 6
@@ -164,15 +163,15 @@ Ke depannya, saya ingin melakukan koordinasi sejak awal pengerjaan tugas, meneta
 
 Menurut saya, pengalaman ini mengajarkan bahwa komunikasi kelompok bukan hanya tentang menyampaikan informasi, tetapi juga memastikan bahwa setiap anggota memahami tanggung jawabnya dan menjalankan kesepakatan yang telah dibuat.
 
-## 10. Self Evaluation
+## 10. Penggunaan AI
 
-Melalui kegiatan ini, saya menilai bahwa saya sudah berusaha mengidentifikasi pihak yang paling berkaitan dengan masalah, menyampaikan alasan mengapa masalah tersebut penting, dan menawarkan solusi yang dapat membantu koordinasi kelompok.
+AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
 
-Saya juga berusaha menyesuaikan pendekatan ketika solusi awal belum memberikan perubahan. Saya mencoba menghubungi anggota secara langsung, memberikan pengingat melalui grup chat, dan membantu pekerjaan ketika kondisi sudah mendekati deadline.
+AI membantu saya melihat struktur evidence yang masih kurang jelas dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
 
-Namun, saya masih perlu meningkatkan kemampuan dalam memastikan bahwa pesan yang saya sampaikan benar-benar dipahami dan diikuti dengan tindakan. Saya juga perlu belajar menetapkan batas tanggung jawab agar tidak terus-menerus mengambil alih pekerjaan anggota lain.
+Namun, pengalaman TPB Cup 2025, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
 
-Secara keseluruhan, pengalaman ini membuat saya lebih memahami bahwa membangun kesadaran seseorang terhadap suatu masalah membutuhkan komunikasi yang jelas, respons yang diperhatikan, dan tindak lanjut yang konsisten.
+Saya tidak menggunakan AI untuk membuat pengalaman komunikasi yang tidak saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan fakta dalam portfolio.
 
 ## 11. Kesimpulan
 
@@ -185,3 +184,17 @@ Target memberikan respons positif dan mengakui bahwa mereka belum rutin memberik
 Saya kemudian menyesuaikan pendekatan dengan memberikan pengingat secara langsung melalui grup chat dan membantu penyelesaian pekerjaan ketika diperlukan. Dari pengalaman tersebut, saya belajar bahwa membuat seseorang menyadari suatu masalah tidak selalu langsung menghasilkan perubahan perilaku.
 
 Ke depannya, saya perlu mengembangkan cara komunikasi yang lebih konsisten, memastikan kesepakatan benar-benar dijalankan, dan tetap menjaga tanggung jawab setiap anggota kelompok.
+
+## 12. Self-Assessment
+
+| **Dimensi** | **Skor 1–4** | **Evidence singkat** |
+|---|:---:|---|
+| Person & Character | 4 | Saya berusaha menjaga komunikasi dengan anggota kelompok dan tetap membantu agar tugas dapat diselesaikan bersama. |
+| Objective & State | 4 | Saya dapat mengidentifikasi masalah kurangnya komunikasi, mengetahui respons target, serta membedakan persetujuan secara lisan dengan perubahan perilaku. |
+| Repertoire, Language & AI | 4 | Repertoire disesuaikan dengan kebutuhan komunikasi, terdapat contoh perubahan language ketika character berubah, dan penggunaan AI dibatasi sebagai alat bantu refleksi serta penyusunan evidence. |
+| Response & Adaptation | 4 | Saya menyesuaikan cara koordinasi dengan memberikan pengingat secara langsung dan membantu penyelesaian pekerjaan ketika diperlukan. |
+| Agreement, Action & Relationship | 4 | Saya mengusulkan pembagian tugas dan jadwal update agar tanggung jawab setiap anggota lebih jelas, meskipun pelaksanaannya belum konsisten. |
+
+### **Total: 20/20 — Lanjut**
+
+Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengenali masalah, menentukan target, menyampaikan pesan, dan menyesuaikan pendekatan ketika solusi awal belum berjalan sesuai harapan. Saya juga menyadari bahwa masih ada hal yang perlu diperbaiki, terutama dalam memastikan kesepakatan benar-benar dijalankan dan menjaga batas tanggung jawab setiap anggota kelompok.

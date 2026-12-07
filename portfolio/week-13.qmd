@@ -1,12 +1,14 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
+
+# Public Contribution Challenge
 
 ## Kompetensi target
 
@@ -200,7 +202,17 @@ Saya menyadari bahwa pengalaman pribadi dapat menjadi bahan pembelajaran yang be
 
 Ke depannya, saya ingin lebih memperhatikan cara menyampaikan informasi agar tidak hanya menyampaikan masalah, tetapi juga memberikan solusi yang dapat diterapkan oleh orang lain.
 
-## 10. Kesimpulan
+## 10. Penggunaan AI
+
+AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
+
+AI membantu saya memeriksa struktur pembahasan, memperjelas hubungan antara core meaning, public character, target, objective, TAIDA, public artifact, dan reputation check.
+
+AI juga membantu mengidentifikasi risiko kesalahpahaman ketika pesan dibaca oleh publik dengan latar belakang dan sudut pandang yang berbeda.
+
+Namun, pengalaman mengenai masalah komunikasi dalam kelompok dan pesan utama yang disampaikan tetap berasal dari pengalaman serta pemikiran saya sendiri. Saya tidak menggunakan AI untuk membuat pengalaman atau respons publik yang tidak saya alami.
+
+## 11. Kesimpulan
 
 Pada Week 13, saya mengembangkan kontribusi publik mengenai pentingnya komunikasi dalam kerja kelompok.
 
@@ -209,3 +221,21 @@ Pesan utama yang ingin disampaikan adalah bahwa keberhasilan kerja kelompok tida
 Melalui konten edukasi singkat, saya ingin mengajak mahasiswa untuk lebih aktif memberikan update progres, menyampaikan kendala sejak awal, dan saling membantu selama proses pengerjaan tugas.
 
 Saya juga belajar bahwa komunikasi publik perlu memperhatikan konteks, sudut pandang pembaca, dan reputasi agar pesan yang disampaikan tetap bermanfaat serta bertanggung jawab.
+
+## 12. Self-Assessment
+
+| Dimensi | Skor 1–4 | Evidence Singkat |
+|---|---:|---|
+| Person & Character | 4 | Menentukan karakter komunikasi yang edukatif, sederhana, dan tidak menyalahkan pihak tertentu. |
+| Objective & State | 4 | Menentukan target publik, tujuan komunikasi, serta memetakan tahapan TAIDA. |
+| Repertoire, Language & AI | 4 | Menyusun draft konten publik dengan bahasa sederhana dan menggunakan AI sebagai alat bantu evaluasi. |
+| Response & Adaptation | 4 | Menentukan indikator evaluasi dan menyiapkan penyesuaian apabila terdapat masukan dari pembaca. |
+| Agreement, Action & Relationship | 4 | Menyusun ajakan tindakan yang dapat diterapkan mahasiswa serta mempertimbangkan dampak pesan terhadap pihak lain. |
+
+**Total Skor: 20/20 — Lanjut**
+
+### Refleksi Self-Assessment
+
+Saya menilai bahwa saya sudah mampu menyusun pesan publik yang memiliki tujuan jelas dan relevan dengan kehidupan mahasiswa. Saya juga sudah mempertimbangkan risiko kesalahpahaman serta cara menjaga reputasi ketika menyampaikan pengalaman pribadi kepada publik.
+
+Namun, saya masih perlu melanjutkan proses ini dengan memublikasikan konten dan mengamati respons pembaca. Dengan begitu, saya dapat mengetahui apakah pesan yang disampaikan benar-benar dipahami dan memberikan manfaat.

@@ -1,13 +1,14 @@
-
 ---
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
+
+# Action & Agreement Challenge
 
 ## Kompetensi Target
 
@@ -29,7 +30,9 @@ Kesenjangan antara keinginan untuk memiliki koordinasi yang baik dengan tindakan
 
 Saya menyadari bahwa masalah ini tidak cukup diselesaikan hanya dengan mengingatkan anggota. Diperlukan pembagian tanggung jawab yang lebih jelas agar setiap orang mengetahui pekerjaan yang harus diselesaikan.
 
-Karena itu, saya berinisiatif mengusulkan pembagian tugas yang lebih terstruktur. Setelah anggota kelompok memberikan respons positif, pembagian tersebut kemudian diterapkan dalam pengerjaan tugas.
+Karena itu, saya berinisiatif mengusulkan pembagian tugas yang lebih terstruktur. Dalam prosesnya, setiap anggota ikut mengisi bagian pekerjaan yang menjadi tanggung jawab masing-masing. Setelah itu, saya memastikan kembali apakah pembagian tugas sudah selesai dan mendapatkan respons "oke" dari anggota kelompok.
+
+Pembagian tersebut kemudian diterapkan dalam pengerjaan tugas besar OOP.
 
 ## 2. Barrier Map
 
@@ -56,15 +59,15 @@ Authority map digunakan untuk mengetahui pihak yang memiliki peran dan kendali d
 | Person | Authority | Peran dalam Action |
 |---|---|---|
 | Saya sendiri | Dapat mengusulkan pembagian tugas dan memulai koordinasi. | Menginisiasi pembagian pekerjaan serta mengecek progres anggota. |
-| Akmal | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Menyelesaikan bagian tugas sesuai pembagian. |
-| Davin | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Menyelesaikan bagian tugas sesuai pembagian. |
-| Fawaz | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Menyelesaikan bagian tugas sesuai pembagian. |
+| Akmal | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Ikut menentukan bagian tugas dan menyelesaikannya sesuai pembagian. |
+| Davin | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Ikut menentukan bagian tugas dan menyelesaikannya sesuai pembagian. |
+| Fawaz | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Ikut menentukan bagian tugas dan menyelesaikannya sesuai pembagian. |
 
 ### Pihak yang Paling Berpengaruh
 
 Menurut saya, seluruh anggota memiliki peran yang sama penting dalam keberhasilan pembagian tugas. Saya dapat memulai dan membantu mengatur koordinasi, tetapi setiap anggota tetap bertanggung jawab atas pekerjaan masing-masing.
 
-Dengan demikian, keberhasilan solusi tidak hanya bergantung pada inisiatif saya, tetapi juga pada kesediaan setiap anggota untuk menjalankan bagian tugasnya.
+Dengan demikian, keberhasilan solusi tidak hanya bergantung pada inisiatif saya, tetapi juga pada kesediaan setiap anggota untuk ikut menentukan dan menjalankan bagian tugasnya.
 
 ## 4. Options dan Trade-off
 
@@ -93,9 +96,11 @@ Dalam mencapai kesepakatan, saya tidak ingin langsung memberikan aturan kepada a
 
 Saya menyampaikan usulan agar setiap anggota memiliki tanggung jawab masing-masing sehingga pengerjaan tugas tidak hanya bergantung pada satu atau dua orang.
 
-Ketika usulan tersebut disampaikan, Akmal, Davin, dan Fawaz memberikan respons "oke". Tidak ada anggota yang menyampaikan penolakan terhadap usulan tersebut.
+Dalam proses pembagian tugas, Akmal, Davin, dan Fawaz ikut mengisi dan menentukan bagian pekerjaan yang menjadi tanggung jawab masing-masing. Dengan begitu, pembagian tugas tidak sepenuhnya ditentukan oleh saya sendiri, tetapi juga melibatkan partisipasi anggota kelompok.
 
-Respons ini menjadi awal dari kesepakatan untuk menerapkan pembagian tugas yang lebih terstruktur.
+Setelah pembagian tugas tersebut diisi, saya memastikan kembali dengan menanyakan apakah semuanya sudah selesai. Ketika saya menanyakan hal tersebut, mereka memberikan respons "oke". Tidak ada anggota yang menyampaikan penolakan terhadap pembagian tugas yang telah dibuat.
+
+Respons dan keterlibatan tersebut menjadi awal dari kesepakatan untuk menerapkan pembagian tugas yang lebih terstruktur.
 
 ### Agreement yang Diterapkan
 
@@ -104,13 +109,13 @@ Setelah mendapatkan respons dari anggota kelompok, pembagian tugas mulai diterap
 | Agreement | Owner | Pelaksanaan |
 |---|---|---|
 | Menentukan pembagian tugas setiap anggota. | Saya sebagai inisiator bersama seluruh anggota. | Dilakukan sebelum pengerjaan bagian masing-masing. |
-| Menyelesaikan pekerjaan sesuai pembagian. | Akmal, Davin, dan Fawaz, serta saya sendiri. | Selama proses pengerjaan tugas. |
+| Menyelesaikan pekerjaan sesuai pembagian. | Akmal, Davin, Fawaz, dan saya sendiri. | Selama proses pengerjaan tugas. |
 | Memantau perkembangan pekerjaan. | Saya sebagai inisiator dan seluruh anggota. | Selama pengerjaan berlangsung. |
 | Memastikan setiap bagian sesuai tanggung jawab. | Setiap anggota, dengan pengecekan dari saya. | Sebelum tugas diselesaikan. |
 
-Kesepakatan ini tidak berhenti pada respons "oke" di grup. Saya juga melihat penerapannya secara langsung dengan mengecek perkembangan pekerjaan setiap anggota.
+Kesepakatan ini tidak berhenti pada respons "oke" di grup. Setiap anggota juga ikut mengisi pembagian tugas dan kemudian menerapkannya dalam pengerjaan tugas besar OOP.
 
-Hasilnya, anggota kelompok mengerjakan bagian masing-masing sesuai porsi yang telah dibagikan.
+Saya juga melihat penerapannya secara langsung dengan mengecek perkembangan pekerjaan setiap anggota. Hasilnya, anggota kelompok mengerjakan bagian masing-masing sesuai porsi yang telah dibagikan.
 
 ## 6. Action Plan
 
@@ -120,25 +125,29 @@ Agar kesepakatan dapat berjalan, saya menjalankan beberapa tahapan tindakan beri
 |---|---|---|
 | 1 | Mengidentifikasi masalah koordinasi dan pembagian pekerjaan. | Saya sendiri. |
 | 2 | Mengusulkan pembagian tugas yang lebih jelas. | Saya sendiri. |
-| 3 | Mendapatkan respons dan persetujuan awal dari anggota. | Seluruh anggota. |
-| 4 | Menjalankan pekerjaan sesuai pembagian masing-masing. | Seluruh anggota. |
-| 5 | Mengecek perkembangan dan kesesuaian pekerjaan. | Saya sendiri. |
+| 3 | Mengisi dan menentukan pembagian tugas bersama anggota. | Seluruh anggota. |
+| 4 | Memastikan pembagian tugas sudah selesai melalui konfirmasi di grup. | Saya dan seluruh anggota. |
+| 5 | Menjalankan pekerjaan sesuai pembagian masing-masing. | Seluruh anggota. |
+| 6 | Mengecek perkembangan dan kesesuaian pekerjaan. | Saya sendiri. |
 
 ### Indikator Keberhasilan
 
 Beberapa indikator yang saya gunakan untuk melihat keberhasilan tindakan tersebut adalah:
 
 1. Setiap anggota memahami bagian pekerjaan yang menjadi tanggung jawabnya.
-2. Pembagian tugas benar-benar diterapkan dalam pengerjaan.
-3. Setiap anggota menyelesaikan pekerjaan sesuai porsinya.
-4. Perkembangan pekerjaan dapat dipantau dengan lebih mudah.
-5. Pengerjaan tugas tidak hanya bergantung pada satu orang.
+2. Setiap anggota ikut menentukan dan mengisi pembagian tugas.
+3. Pembagian tugas benar-benar diterapkan dalam pengerjaan.
+4. Setiap anggota menyelesaikan pekerjaan sesuai porsinya.
+5. Perkembangan pekerjaan dapat dipantau dengan lebih mudah.
+6. Pengerjaan tugas tidak hanya bergantung pada satu orang.
 
 ## 7. Action Evidence dan Review
 
 Pada tahap ini, saya tidak hanya mengusulkan solusi, tetapi juga ikut menjalankan dan memantau penerapannya.
 
-Setelah saya mengusulkan pembagian tugas, Akmal, Davin, dan Fawaz memberikan respons "oke". Selanjutnya, pembagian pekerjaan tersebut benar-benar diterapkan dalam pengerjaan tugas besar OOP.
+Setelah saya mengusulkan pembagian tugas, Akmal, Davin, dan Fawaz ikut mengisi bagian pekerjaan masing-masing. Selanjutnya, saya memastikan kembali apakah pembagian tugas sudah selesai dengan menanyakan hal tersebut kepada anggota kelompok. Mereka memberikan respons "oke" dan tidak menyampaikan keberatan.
+
+Pembagian pekerjaan tersebut kemudian benar-benar diterapkan dalam pengerjaan tugas besar OOP.
 
 Sebagai pihak yang menginisiasi pembagian tugas, saya juga ikut mengecek perkembangan pekerjaan setiap anggota. Dari pengecekan tersebut, saya melihat bahwa masing-masing anggota telah mengerjakan tugas sesuai dengan porsi yang diberikan.
 
@@ -146,7 +155,7 @@ Sebagai pihak yang menginisiasi pembagian tugas, saya juga ikut mengecek perkemb
 
 | Aspek Review | Hasil Pengamatan |
 |---|---|
-| Agreement | Seluruh anggota memberikan respons positif terhadap usulan pembagian tugas. |
+| Agreement | Seluruh anggota ikut mengisi pembagian tugas dan memberikan respons "oke" ketika dilakukan konfirmasi. |
 | Ownership | Setiap anggota memiliki bagian pekerjaan masing-masing. |
 | Action | Pembagian tugas benar-benar diterapkan dalam pengerjaan. |
 | Monitoring | Saya ikut mengecek perkembangan pekerjaan anggota. |
@@ -156,7 +165,7 @@ Sebagai pihak yang menginisiasi pembagian tugas, saya juga ikut mengecek perkemb
 
 Menurut saya, hal paling penting dari proses ini adalah adanya perubahan dari sekadar membicarakan solusi menjadi menjalankannya secara langsung.
 
-Sebelumnya, koordinasi lebih banyak bergantung pada pengingat dari saya. Namun, setelah pembagian tugas dibuat lebih jelas, setiap anggota memiliki tanggung jawab yang lebih terarah.
+Sebelumnya, koordinasi lebih banyak bergantung pada pengingat dari saya. Namun, setelah pembagian tugas dibuat lebih jelas dan setiap anggota ikut menentukan bagian pekerjaannya, masing-masing anggota memiliki tanggung jawab yang lebih terarah.
 
 Saya juga belajar bahwa peran sebagai inisiator bukan berarti harus mengerjakan seluruh pekerjaan kelompok. Saya perlu membantu mengatur pembagian tugas sekaligus memastikan setiap anggota memiliki kesempatan dan tanggung jawab untuk berkontribusi.
 
@@ -180,18 +189,42 @@ Dari proses Action & Agreement Challenge, saya belajar bahwa solusi yang baik ha
 
 Saya juga menyadari bahwa menjadi inisiator bukan berarti harus mengambil alih seluruh tanggung jawab kelompok. Justru, saya perlu membantu setiap anggota memahami bagian pekerjaannya dan memberikan kesempatan kepada mereka untuk menyelesaikan tanggung jawab masing-masing.
 
-Hal yang cukup memuaskan bagi saya adalah melihat bahwa pembagian tugas yang diusulkan benar-benar diterapkan. Setelah saya mengecek progresnya, setiap anggota sudah mengerjakan pekerjaan sesuai porsi masing-masing.
+Hal yang cukup memuaskan bagi saya adalah melihat bahwa pembagian tugas yang diusulkan tidak hanya disetujui secara lisan, tetapi juga diisi oleh setiap anggota dan benar-benar diterapkan. Setelah saya mengecek progresnya, setiap anggota sudah mengerjakan pekerjaan sesuai porsi masing-masing.
 
-Pengalaman ini mengajarkan saya bahwa perubahan dalam kerja kelompok dapat dimulai dari kesepakatan sederhana, selama setiap anggota bersedia menjalankannya.
+Pengalaman ini mengajarkan saya bahwa perubahan dalam kerja kelompok dapat dimulai dari kesepakatan sederhana, selama setiap anggota bersedia ikut berpartisipasi dan menjalankannya.
 
-## 10. Kesimpulan
+## 10. Penggunaan AI
+
+AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
+
+AI membantu saya melihat struktur evidence yang masih kurang jelas dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
+
+Namun, pengalaman pengerjaan tugas besar OOP, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
+
+Saya tidak menggunakan AI untuk membuat pengalaman komunikasi yang tidak saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan fakta dalam portfolio.
+
+## 11. Kesimpulan
 
 Pada Week 10, saya berfokus mengubah solusi yang telah dirancang menjadi kesepakatan dan tindakan nyata.
 
 Masalah utama yang ingin diselesaikan adalah kurangnya koordinasi dan belum jelasnya tanggung jawab setiap anggota dalam pengerjaan tugas kelompok.
 
-Untuk mengatasinya, saya menginisiasi pembagian tugas yang lebih terstruktur. Setelah Akmal, Davin, dan Fawaz memberikan respons positif, pembagian tersebut diterapkan dalam pengerjaan tugas besar OOP.
+Untuk mengatasinya, saya menginisiasi pembagian tugas yang lebih terstruktur. Akmal, Davin, dan Fawaz ikut mengisi bagian pekerjaan masing-masing. Setelah saya memastikan apakah pembagian tugas sudah selesai, mereka memberikan respons "oke".
 
-Saya juga ikut mengecek perkembangan pekerjaan dan melihat bahwa setiap anggota telah mengerjakan tugas sesuai porsi masing-masing.
+Pembagian tersebut kemudian diterapkan dalam pengerjaan tugas besar OOP. Saya juga ikut mengecek perkembangan pekerjaan dan melihat bahwa setiap anggota telah mengerjakan tugas sesuai porsi masing-masing.
 
-Dari pengalaman ini, saya memahami bahwa keberhasilan sebuah kesepakatan tidak hanya dilihat dari persetujuan secara lisan, tetapi juga dari tindakan nyata yang dilakukan setelahnya.
+Dari pengalaman ini, saya memahami bahwa keberhasilan sebuah kesepakatan tidak hanya dilihat dari persetujuan secara lisan, tetapi juga dari partisipasi dan tindakan nyata yang dilakukan setelahnya.
+
+## 12. Self-Assessment
+
+| **Dimensi** | **Skor 1–4** | **Evidence singkat** |
+|---|:---:|---|
+| Person & Character | 4 | Saya mengambil inisiatif untuk memperbaiki koordinasi kelompok dan berusaha menjaga agar setiap anggota memiliki kesempatan untuk berkontribusi. |
+| Objective & State | 4 | Saya dapat mengidentifikasi desire–action gap, memahami hambatan koordinasi, dan menentukan kondisi yang ingin dicapai melalui pembagian tugas yang lebih jelas. |
+| Repertoire, Language & AI | 4 | Saya menggunakan pendekatan diskusi untuk mengusulkan pembagian tugas dan menggunakan AI sebagai alat bantu refleksi serta penyusunan evidence. |
+| Response & Adaptation | 4 | Saya memperhatikan respons anggota, melakukan konfirmasi setelah pembagian tugas, serta mengecek perkembangan pekerjaan untuk memastikan kesepakatan diterapkan. |
+| Agreement, Action & Relationship | 4 | Akmal, Davin, dan Fawaz ikut mengisi pembagian tugas, merespons "oke" ketika saya melakukan konfirmasi, dan mengerjakan bagian masing-masing sesuai pembagian. |
+
+### **Total: 20/20 — Lanjut**
+
+Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengidentifikasi hambatan, menginisiasi kesepakatan, dan mendorong tindakan nyata dalam kelompok. Saya juga belajar bahwa kesepakatan akan lebih kuat ketika setiap anggota ikut terlibat dalam menentukan tanggung jawabnya. Ke depannya, saya ingin meningkatkan konsistensi koordinasi dan memastikan setiap anggota tetap aktif memberikan perkembangan pekerjaan tanpa harus selalu diingatkan.

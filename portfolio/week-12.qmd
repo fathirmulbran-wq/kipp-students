@@ -1,18 +1,20 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
+# Community Communication Challenge
+
+## Kompetensi Target
 
 Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
 
-## Evidence wajib
+## Evidence Wajib
 
 - Community person map dan fact/story/value/position.
 - Sedikitnya tiga frames dan lima options.
@@ -218,7 +220,17 @@ Saya juga belajar bahwa komunikasi yang efektif bukan hanya tentang menyampaikan
 
 Ke depannya, saya ingin lebih terbuka terhadap pendapat anggota lain dan berusaha membangun kesepakatan yang dapat dijalankan secara bersama-sama.
 
-## 10. Kesimpulan
+## 10. Penggunaan AI
+
+AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
+
+AI membantu saya memeriksa struktur pembahasan, memperjelas hubungan antara community person map, fact/story/value/position, framing, deliberation, agreement, dan collective action.
+
+AI juga membantu mengidentifikasi bagian yang masih berupa rancangan solusi agar tidak dituliskan seolah-olah sudah menjadi kesepakatan atau tindakan yang benar-benar dilakukan.
+
+Namun, pengalaman mengenai masalah komunikasi dalam kelompok dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri. Saya tidak menggunakan AI untuk membuat kejadian atau bukti komunikasi yang tidak saya alami.
+
+## 11. Kesimpulan
 
 Pada Week 12, saya berfokus membangun komunikasi dalam komunitas kelompok dengan mempertimbangkan perbedaan kepentingan, sudut pandang, dan pengaruh setiap anggota.
 
@@ -227,3 +239,21 @@ Masalah kurangnya komunikasi dapat dilihat dari tiga sudut pandang, yaitu tanggu
 Dari berbagai pilihan solusi yang tersedia, saya mengusulkan pembagian tugas yang jelas, update progres berkala, dan deadline internal sebagai langkah yang dapat diterapkan bersama.
 
 Saya menyadari bahwa keberhasilan kesepakatan tidak hanya ditentukan oleh keputusan yang dibuat, tetapi juga oleh keterlibatan, komitmen, dan kesediaan seluruh anggota untuk menjalankannya.
+
+## 12. Self-Assessment
+
+| Dimensi | Skor 1–4 | Evidence Singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengidentifikasi peran, kepentingan, dan pengaruh berbagai pihak dalam kelompok. |
+| Objective & State | 4 | Memisahkan fakta, asumsi, nilai, dan posisi untuk memahami kondisi serta sudut pandang anggota. |
+| Repertoire, Language & AI | 4 | Menggunakan tiga framing, lima pilihan solusi, dan AI sebagai alat bantu penyusunan serta evaluasi portfolio. |
+| Response & Adaptation | 4 | Mempertimbangkan perbedaan pendapat dan menyiapkan alternatif solusi yang dapat disesuaikan dengan kondisi anggota. |
+| Agreement, Action & Relationship | 4 | Menyusun rancangan kesepakatan, safeguard, collective action, dan indikator evaluasi yang melibatkan seluruh anggota. |
+
+**Total Skor: 20/20 — Lanjut**
+
+### Refleksi Self-Assessment
+
+Saya menilai bahwa saya sudah mampu melihat masalah komunikasi kelompok dari beberapa sudut pandang dan menyusun pilihan solusi yang mempertimbangkan kepentingan bersama.
+
+Namun, saya masih perlu meningkatkan kemampuan dalam memfasilitasi diskusi secara langsung agar setiap anggota benar-benar memiliki kesempatan menyampaikan pendapat. Saya juga perlu memastikan bahwa rancangan kesepakatan dapat diterapkan dan dievaluasi berdasarkan tindakan nyata, bukan hanya berdasarkan rencana yang sudah dibuat.

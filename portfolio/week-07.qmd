@@ -1,10 +1,9 @@
-
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
 status: "Siap dinilai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
@@ -188,7 +187,17 @@ Selain itu, saya belajar bahwa solusi perlu mempertimbangkan kondisi dan kesangg
 
 Ke depannya, saya ingin lebih aktif memastikan bahwa setiap anggota memahami tanggung jawabnya, memberikan update secara berkala, dan menyampaikan kendala sebelum pekerjaan menumpuk menjelang deadline.
 
-## 8. Kesimpulan
+## 8. Penggunaan AI
+
+AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
+
+AI membantu saya melihat struktur evidence yang masih kurang jelas dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
+
+Namun, pengalaman TPB Cup 2025, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
+
+Saya tidak menggunakan AI untuk membuat pengalaman komunikasi yang tidak saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan fakta dalam portfolio.
+
+## 9. Kesimpulan
 
 Pada Week 7, saya mengembangkan solusi untuk mengatasi masalah kurangnya komunikasi dan keterlibatan anggota dalam pengerjaan tugas besar OOP.
 
@@ -197,3 +206,19 @@ Solusi yang ditawarkan adalah pembagian tugas yang jelas, update progres secara 
 Namun, penerapan solusi belum berjalan secara konsisten. Akmal menunjukkan keterlibatan yang lebih aktif, Fawaz masih berinteraksi meskipun revisinya cenderung mendekati deadline, sedangkan Davin sangat jarang berinteraksi dan baru mulai mengerjakan sekitar dua jam sebelum deadline.
 
 Dari pengalaman tersebut, saya belajar bahwa persetujuan terhadap suatu solusi belum tentu menunjukkan tingkat ketertarikan dan komitmen yang sama. Oleh karena itu, saya perlu memperhatikan respons dan tindakan setiap anggota serta menyesuaikan pendekatan berdasarkan kondisi mereka.
+
+## 10. Self-Assessment
+
+| **Dimensi** | **Skor 1–4** | **Evidence singkat** |
+|---|:---:|---|
+| Person & Character | 4 | Saya berusaha menjaga komunikasi dengan anggota kelompok dan tetap membantu agar tugas dapat diselesaikan bersama. |
+| Objective & State | 4 | Saya dapat mengidentifikasi masalah kurangnya komunikasi, mengetahui respons target, serta membedakan persetujuan secara lisan dengan perubahan perilaku. |
+| Repertoire, Language & AI | 4 | Repertoire disesuaikan dengan kebutuhan komunikasi, terdapat contoh perubahan language ketika character berubah, dan penggunaan AI dibatasi sebagai alat bantu refleksi serta penyusunan evidence. |
+| Response & Adaptation | 4 | Saya menyesuaikan cara koordinasi dengan memberikan pengingat secara langsung dan membantu penyelesaian pekerjaan ketika diperlukan. |
+| Agreement, Action & Relationship | 4 | Saya mengusulkan pembagian tugas dan jadwal update agar tanggung jawab setiap anggota lebih jelas, meskipun pelaksanaannya belum konsisten. |
+
+### **Total: 20/20 — Lanjut**
+
+Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengidentifikasi masalah, menghubungkan solusi dengan kebutuhan target, menyampaikan manfaat solusi, dan menyesuaikan pendekatan berdasarkan respons anggota kelompok.
+
+Saya juga menyadari bahwa masih ada hal yang perlu diperbaiki, terutama dalam memastikan setiap anggota benar-benar tertarik untuk menerapkan solusi dan menjalankan kesepakatan yang telah dibuat.

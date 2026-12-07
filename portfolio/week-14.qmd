@@ -1,12 +1,14 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "20"
-assessor_score: "20"
+assessor_score: "-"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
+
+# AI-Mediated Communication Design
 
 ## Kompetensi target
 
@@ -165,10 +167,38 @@ Saya juga belajar bahwa kemampuan berkomunikasi tidak seharusnya sepenuhnya dise
 
 Dalam kasus ini, penggunaan AI yang paling tepat adalah sebagai alat bantu penyusunan pesan dan refleksi, sedangkan keputusan dan interaksi tetap dilakukan oleh anggota kelompok.
 
-## 11. Kesimpulan
+## 11. Penggunaan AI
+
+AI digunakan sebagai alat bantu untuk merancang alternatif pesan komunikasi dan mengevaluasi pilihan kata agar lebih sopan, jelas, dan tidak menyudutkan anggota kelompok.
+
+AI juga membantu saya mengidentifikasi batas penggunaan teknologi, terutama terkait privasi, wewenang pengambilan keputusan, risiko kesalahpahaman, dan kemungkinan ketergantungan pada AI.
+
+Namun, AI tidak digunakan untuk mengirim pesan secara otomatis, menentukan siapa yang bersalah, atau mengambil keputusan atas nama kelompok. Pengalaman, penilaian terhadap kondisi kelompok, serta keputusan akhir tetap berasal dari saya dan anggota kelompok.
+
+Saya juga memastikan bahwa contoh output AI dalam portfolio ini tidak dianggap sebagai bukti bahwa pesan tersebut sudah dikirim atau mendapatkan respons dari anggota kelompok.
+
+## 12. Kesimpulan
 
 AI dapat membantu merancang komunikasi kelompok yang lebih jelas, sopan, dan terarah. Penggunaannya dapat menghemat waktu dalam menyusun pesan, tetapi tetap memiliki batasan dalam memahami konteks sosial dan hubungan antaranggota.
 
 Oleh karena itu, AI sebaiknya digunakan secara terbatas sebagai communication assistant. Manusia tetap memegang kendali atas isi pesan, keputusan, tanggung jawab, dan hubungan interpersonal.
 
 Dengan pendekatan tersebut, teknologi dapat mendukung komunikasi tanpa menggantikan kemampuan manusia untuk berinteraksi dan bekerja sama.
+
+## 13. Self-Assessment
+
+| Dimensi | Skor 1–4 | Evidence Singkat |
+|---|---:|---|
+| Person & Character | 4 | Mengidentifikasi peran dan tujuan komunikasi dari berbagai pihak dalam kelompok. |
+| Objective & State | 4 | Menentukan tujuan komunikasi serta memahami kondisi anggota yang belum dapat dipastikan. |
+| Repertoire, Language & AI | 4 | Menentukan peran AI, menyusun prompt, mengevaluasi output, dan melakukan human revision. |
+| Response & Adaptation | 4 | Mempertimbangkan risiko kesalahpahaman serta menyiapkan indikator evaluasi dan penyesuaian pesan. |
+| Agreement, Action & Relationship | 4 | Menjaga agar keputusan tetap berada pada manusia dan mempertimbangkan privasi serta hubungan antaranggota. |
+
+**Total Skor: 20/20 — Lanjut**
+
+### Refleksi Self-Assessment
+
+Saya menilai bahwa saya sudah memahami bagaimana AI dapat digunakan untuk mendukung komunikasi tanpa mengambil alih peran manusia. Saya juga sudah mempertimbangkan batasan penggunaan AI, terutama terkait privasi, kewenangan, dan hubungan interpersonal.
+
+Namun, saya masih perlu mengembangkan kemampuan menyusun pesan secara mandiri dan mengevaluasi dampaknya melalui komunikasi langsung. Dengan begitu, saya tidak hanya bergantung pada hasil yang diberikan AI, tetapi juga mampu menggunakan penilaian sendiri dalam menghadapi situasi komunikasi yang sebenarnya.
