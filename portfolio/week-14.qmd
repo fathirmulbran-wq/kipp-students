@@ -2,203 +2,257 @@
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Siap dinilai"
-self_score: "20"
+self_score: "19"
 assessor_score: "-"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "AI role, prompt/output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
 # AI-Mediated Communication Design
 
-## Kompetensi target
+## Kompetensi Target
 
 Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
 
-## Evidence wajib
+## Evidence Wajib
 
 - Persons, characters, objective, dan state.
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 ## 1. Latar Belakang Masalah
 
-Permasalahan yang diangkat masih berkaitan dengan komunikasi dalam tugas kelompok perkuliahan. Dalam beberapa kesempatan, terdapat anggota kelompok yang kurang aktif, sulit dihubungi, dan baru menunjukkan perkembangan pekerjaan ketika mendekati deadline.
+Dalam pengerjaan tugas kelompok perkuliahan, komunikasi menjadi salah satu hal penting agar seluruh anggota dapat menjalankan tanggung jawabnya masing-masing.
 
-Situasi ini membuat koordinasi menjadi kurang lancar. Sebagai salah satu anggota kelompok, saya biasanya berinisiatif menghubungi anggota lain dan menanyakan perkembangan tugas. Saya juga pernah mengingatkan bahwa komunikasi dan pembaruan progres diperlukan agar pekerjaan kelompok dapat berjalan lebih teratur.
+Berdasarkan pengalaman saya dalam kelompok OOP, saya beberapa kali mengambil inisiatif untuk menjaga koordinasi. Saya biasanya mengingatkan seluruh anggota melalui grup agar mengerjakan bagiannya. Jika ada anggota yang belum mengerjakan, saya langsung menandai orang tersebut agar lebih jelas siapa yang perlu diingatkan.
 
-Namun, pengingat tersebut belum memberikan perubahan yang berarti. Oleh karena itu, diperlukan cara komunikasi yang lebih jelas, tetapi tetap memperhatikan kondisi dan hubungan antaranggota.
+Selain itu, ketika terdapat materi atau bagian tugas yang belum dipahami, kami membahasnya bersama melalui grup. Jika belum menemukan jawabannya, kami mencoba bertanya kepada asisten dosen.
 
-Pada minggu ini, AI dipertimbangkan sebagai alat bantu untuk menyusun pesan, mengevaluasi pilihan kata, dan merancang komunikasi yang lebih terarah.
+Selama proses tersebut, tidak terdapat protes atau perubahan pembagian tugas yang berarti. Koordinasi kelompok juga berjalan dengan baik.
+
+Dalam situasi tersebut, saya tidak menggunakan AI untuk menyusun atau mengirimkan pesan kepada anggota kelompok. Menurut saya, koordinasi langsung masih dapat saya lakukan sendiri karena saya memiliki pertimbangan dan pemahaman terhadap situasi kelompok.
+
+Dari pengalaman ini, saya belajar bahwa penggunaan AI tidak harus diterapkan pada semua aktivitas komunikasi. Ada situasi ketika kemampuan manusia untuk memahami konteks dan membangun hubungan secara langsung justru lebih dibutuhkan.
 
 ## 2. Persons, Characters, Objective, dan State
 
 | Person | Character / Peran | Objective | Current State |
 |---|---|---|---|
-| Saya | Anggota kelompok yang berinisiatif menghubungi anggota lain | Menjaga komunikasi dan memastikan perkembangan tugas diketahui | Sudah mencoba mengingatkan anggota kelompok |
-| Anggota yang kurang aktif | Anggota kelompok yang belum rutin memberikan kabar | Menyelesaikan tanggung jawabnya dalam kelompok | Perkembangan dan alasan kurang aktif belum diketahui secara pasti |
-| Ketua kelompok | Pihak yang mengoordinasikan pembagian dan perkembangan tugas | Memastikan pekerjaan kelompok berjalan sesuai rencana | Belum ada informasi pasti mengenai tindakan khusus yang dilakukan |
-| Anggota lainnya | Anggota yang ikut mengerjakan tugas | Menyelesaikan bagian pekerjaan masing-masing | Kondisi dan pendapat masing-masing belum dapat dipastikan |
+| Saya | Anggota kelompok yang mengambil inisiatif dalam koordinasi | Menjaga komunikasi dan memastikan pekerjaan berjalan | Mengingatkan anggota dan membantu membahas kendala tugas |
+| Akmal | Anggota kelompok | Menyelesaikan bagian tugasnya | Ikut berpartisipasi dalam pengerjaan dan koordinasi |
+| Davin | Anggota kelompok | Menyelesaikan bagian tugasnya | Pernah mengerjakan bagian tugas mendekati deadline |
+| Fawaz | Anggota kelompok | Menyelesaikan bagian tugasnya | Berinteraksi dalam grup dan terkadang bertanya mengenai hal yang belum dipahami |
 
-Tujuan komunikasi bukan untuk menyalahkan anggota yang kurang aktif, melainkan membangun kebiasaan komunikasi yang lebih terbuka dan membantu seluruh anggota memahami tanggung jawabnya.
+Saya tidak ingin langsung menyimpulkan bahwa anggota yang terlambat mengerjakan tugas memiliki niat buruk atau tidak bertanggung jawab. Penilaian seperti itu membutuhkan pemahaman terhadap kondisi masing-masing orang.
+
+### Objective Komunikasi
+
+Tujuan komunikasi dalam kelompok adalah:
+
+1. Memastikan setiap anggota mengetahui tanggung jawabnya.
+2. Mengingatkan anggota agar mengerjakan bagian masing-masing.
+3. Membahas kesulitan yang ditemukan selama pengerjaan.
+4. Mencari solusi bersama sebelum meminta bantuan asisten dosen.
+5. Menjaga hubungan antaranggota agar koordinasi tetap berjalan dengan baik.
 
 ## 3. Objective dan Communication Strategy
 
-Tujuan komunikasi yang ingin dicapai adalah:
+Strategi komunikasi yang saya gunakan lebih mengutamakan komunikasi langsung antarmanusia.
 
-1. Mengingatkan anggota kelompok agar memberikan pembaruan progres secara berkala.
-2. Mendorong anggota untuk menyampaikan kendala lebih awal.
-3. Membuat pembagian tugas dan tanggung jawab menjadi lebih jelas.
-4. Mengurangi kesalahpahaman akibat kurangnya komunikasi.
-5. Menjaga hubungan antaranggota agar koordinasi tidak terasa seperti saling menyalahkan.
+Beberapa cara yang saya lakukan adalah:
 
-Strategi komunikasi yang dipilih adalah menggunakan pesan yang sopan, langsung, dan tidak menyudutkan pihak tertentu.
+- Mengingatkan seluruh anggota melalui grup ketika pekerjaan perlu dilanjutkan.
+- Menandai anggota secara langsung apabila bagian pekerjaannya belum dikerjakan.
+- Membahas hal-hal yang belum dipahami bersama melalui grup.
+- Mencoba mencari jawaban bersama sebelum bertanya kepada asisten dosen.
 
-AI dapat membantu menyusun beberapa alternatif kalimat, tetapi pesan akhir harus disesuaikan kembali dengan kondisi kelompok dan cara komunikasi yang biasa digunakan.
+Menurut saya, cara tersebut cukup sesuai dengan kondisi kelompok karena setiap anggota dapat mengetahui informasi yang sama dan memiliki kesempatan untuk menyampaikan kesulitannya.
+
+Saya juga mempertimbangkan bahwa setiap anggota memiliki kondisi dan kebiasaan yang berbeda. Oleh karena itu, komunikasi perlu dilakukan dengan jelas tanpa langsung menyalahkan pihak tertentu.
 
 ## 4. AI Role dan Boundary
 
-Dalam permasalahan ini, AI ditempatkan sebagai **communication assistant**, bukan sebagai pengambil keputusan atau perwakilan kelompok.
+Dalam pengalaman koordinasi kelompok ini, saya memilih untuk tidak menggunakan AI sebagai alat komunikasi langsung.
 
-| AI Role | Kegunaan | Batasan |
+Keputusan tersebut bukan berarti AI tidak memiliki manfaat. Saya hanya merasa bahwa untuk situasi yang saya hadapi, kemampuan manusia masih lebih sesuai untuk menjalankan komunikasi.
+
+### Pembagian Peran AI dan Manusia
+
+| Peran | Penggunaan | Keputusan |
 |---|---|---|
-| Idea Generator | Memberikan alternatif cara menyampaikan pengingat | Tidak menentukan tindakan yang harus dilakukan anggota |
-| Writing Assistant | Membantu menyusun pesan yang sopan dan jelas | Hasil tulisan harus diperiksa dan disesuaikan manusia |
-| Tone Evaluator | Menilai apakah pesan terdengar terlalu keras atau menyalahkan | Tidak dapat memastikan bagaimana penerima akan merasa |
-| Reflection Partner | Membantu mengevaluasi strategi komunikasi | Tidak menggantikan pengalaman dan penilaian pribadi |
+| Idea Generator | Mencari alternatif pendekatan komunikasi | Tidak diperlukan untuk koordinasi sehari-hari |
+| Writing Assistant | Menyusun pesan pengingat kepada anggota | Tidak digunakan karena saya dapat menyusun pesan sendiri |
+| Tone Evaluator | Memeriksa apakah pesan terdengar terlalu keras | Tidak digunakan dalam komunikasi aktual |
+| Reflection Partner | Membantu mengevaluasi pengalaman dan batas penggunaan AI | Digunakan dalam penyusunan dan refleksi portfolio |
+| Decision Maker | Menentukan pembagian tugas dan tindakan kelompok | Tetap menjadi tanggung jawab manusia |
 
-AI tidak digunakan untuk mengirim pesan secara otomatis, menilai karakter anggota kelompok, atau mengambil keputusan mengenai pembagian tanggung jawab.
+### Alasan Memilih Komunikasi Langsung
 
-Keputusan akhir tetap berada pada manusia karena anggota kelompok yang paling memahami situasi, hubungan, dan konteks komunikasi yang sebenarnya.
+Ada beberapa alasan mengapa saya tidak menggunakan AI untuk berkomunikasi dengan anggota kelompok.
+
+1. **Memahami konteks kelompok.** Saya lebih memahami situasi dan kebiasaan komunikasi anggota kelompok karena terlibat langsung dalam pengerjaan tugas.
+2. **Memiliki kemampuan menyusun pesan sendiri.** Saya merasa masih mampu menyampaikan pengingat dan pendapat menggunakan bahasa saya sendiri.
+3. **Menjaga hubungan interpersonal.** Komunikasi langsung memungkinkan anggota merespons dan berdiskusi secara alami.
+4. **Menghindari ketergantungan.** Saya tidak ingin terlalu bergantung pada AI untuk melakukan komunikasi sederhana yang sebenarnya dapat saya lakukan sendiri.
+
+Dengan demikian, AI ditempatkan sebagai alat bantu refleksi dan evaluasi, bukan sebagai pengganti kemampuan komunikasi saya.
 
 ## 5. Prompt dan AI Output
 
-Berikut contoh prompt yang dapat digunakan untuk membantu menyusun pesan komunikasi.
+Dalam penyusunan portfolio Week 14, saya menggunakan AI untuk membantu menganalisis keputusan mengenai penggunaan AI dalam komunikasi kelompok.
 
-**Prompt:**
+Penggunaan ini berbeda dengan meminta AI membuatkan pesan untuk anggota kelompok.
 
-> Saya sedang mengerjakan tugas kelompok perkuliahan. Ada beberapa anggota yang kurang aktif memberikan kabar mengenai perkembangan tugas dan terkadang baru merespons ketika deadline sudah dekat. Saya ingin mengingatkan mereka agar memberikan update progres dan menyampaikan kendala lebih awal. Tolong buatkan pesan singkat yang sopan, jelas, tidak menyalahkan, dan tetap terasa natural untuk dikirim ke grup WhatsApp.
+### Prompt
 
-**Contoh AI Output:**
+> Saya sedang mengerjakan portfolio mengenai AI-Mediated Communication Design. Dalam pengalaman tugas kelompok, saya melakukan koordinasi secara langsung dengan mengingatkan anggota melalui grup, membahas hal yang belum dipahami, dan mencari solusi bersama.
+>
+> Saya tidak menggunakan AI untuk menyusun atau mengirim pesan kepada anggota karena merasa masih mampu melakukan komunikasi tersebut sendiri.
+>
+> Bantu analisis apakah keputusan untuk tidak menggunakan AI dalam komunikasi langsung merupakan pilihan yang tepat. Jelaskan manfaat, batasan, risiko ketergantungan, dan bagian komunikasi yang sebaiknya tetap menjadi tanggung jawab manusia. Jangan mengarang pengalaman atau respons anggota kelompok.
 
-> Teman-teman, boleh minta tolong untuk update progres bagian masing-masing secara berkala? Kalau ada kendala, sebaiknya langsung disampaikan supaya kita bisa cari solusi bersama dan pekerjaan tidak menumpuk menjelang deadline. Terima kasih!
+### Ringkasan AI Output
 
-Output tersebut merupakan contoh rancangan pesan, bukan bukti bahwa pesan sudah dikirim atau mendapatkan respons dari anggota kelompok.
+Dari proses analisis tersebut, beberapa hal yang dapat diidentifikasi adalah:
+
+1. AI tidak harus digunakan pada setiap aktivitas komunikasi.
+2. Komunikasi langsung lebih sesuai ketika seseorang sudah memahami konteks dan hubungan antaranggota.
+3. Penggunaan AI secara berlebihan dapat mengurangi kesempatan seseorang untuk melatih kemampuan komunikasinya sendiri.
+4. Keputusan dan tanggung jawab tetap perlu berada pada manusia.
+5. AI dapat digunakan untuk membantu refleksi dan mengevaluasi suatu pendekatan komunikasi tanpa harus mengambil alih interaksi langsung.
+
+Output tersebut digunakan sebagai bahan pertimbangan dalam menyusun analisis portfolio, bukan sebagai bukti bahwa AI pernah digunakan untuk berkomunikasi dengan anggota kelompok.
 
 ## 6. Human Revision
 
-Walaupun AI dapat menghasilkan pesan yang cukup jelas, hasilnya tetap perlu diperiksa dan disesuaikan oleh manusia.
+Saya tidak menerima seluruh hasil AI begitu saja. Analisis yang diberikan perlu disesuaikan dengan pengalaman sebenarnya.
 
-Beberapa pertimbangan dalam melakukan revisi:
-
-| Bagian | AI Output | Human Revision |
+| Hasil Analisis AI | Pertimbangan Saya | Keputusan Akhir |
 |---|---|---|
-| Sapaan | Menggunakan "Teman-teman" | Dipertahankan karena sesuai untuk komunikasi kelompok |
-| Permintaan | Meminta update progres secara berkala | Dipertahankan agar tujuan komunikasi jelas |
-| Penyampaian kendala | Meminta anggota menyampaikan kendala | Dipertahankan karena membantu koordinasi |
-| Nada komunikasi | Sopan dan cukup formal | Dapat dibuat lebih santai sesuai kebiasaan komunikasi kelompok |
-| Penutup | Mengucapkan terima kasih | Dipertahankan untuk menjaga kesan positif |
+| AI dapat membantu menyusun pesan pengingat. | Saya masih mampu membuat pesan sendiri sesuai situasi kelompok. | Tidak menggunakan AI untuk menyusun pesan. |
+| AI dapat membantu mengevaluasi nada komunikasi. | Saya dapat mempertimbangkan cara menyampaikan pengingat secara langsung. | Tetap menggunakan penilaian sendiri. |
+| AI dapat membantu mencari solusi. | Diskusi bersama anggota dan asisten dosen lebih sesuai untuk memahami persoalan tugas. | Mencari solusi bersama terlebih dahulu. |
+| AI dapat membantu proses refleksi. | Saya membutuhkan bantuan untuk menyusun analisis portfolio secara lebih terstruktur. | Menggunakan AI secara terbatas untuk refleksi dan penyusunan portfolio. |
 
-Revisi manusia diperlukan karena AI tidak sepenuhnya memahami hubungan antaranggota, kebiasaan komunikasi kelompok, dan situasi yang sedang terjadi.
+Dari proses tersebut, saya memahami bahwa hasil AI tetap perlu diperiksa berdasarkan konteks nyata.
 
-Dengan demikian, AI hanya membantu menyusun kata-kata, sedangkan manusia tetap menentukan apakah pesan tersebut sesuai untuk digunakan.
+AI dapat memberikan sudut pandang tambahan, tetapi tidak selalu memahami situasi yang sebenarnya terjadi dalam kelompok.
 
 ## 7. Privacy, Authority, dan Risk Review
 
-Penggunaan AI dalam komunikasi kelompok perlu memperhatikan beberapa batasan.
+Penggunaan AI tetap perlu memperhatikan batasan, terutama ketika berkaitan dengan komunikasi dan informasi orang lain.
 
 ### A. Privacy
 
-Informasi pribadi anggota kelompok tidak perlu dimasukkan ke dalam prompt. Nama lengkap, nomor telepon, isi percakapan pribadi, dan informasi sensitif lainnya tidak diperlukan untuk menyusun pesan pengingat.
+Dalam menyusun analisis menggunakan AI, saya tidak perlu memasukkan informasi pribadi anggota kelompok seperti nomor telepon, identitas pribadi, atau isi percakapan yang bersifat pribadi.
 
-Prompt cukup menggunakan gambaran masalah secara umum tanpa mengungkap identitas anggota kelompok.
+Informasi yang digunakan cukup berupa gambaran umum mengenai pengalaman koordinasi.
 
 ### B. Authority
 
-AI tidak memiliki wewenang untuk menentukan siapa yang bersalah, memberikan sanksi, atau memutuskan pembagian tugas kelompok.
+AI tidak memiliki kewenangan untuk:
 
-Keputusan mengenai pembagian pekerjaan dan penyelesaian masalah tetap harus dibicarakan oleh anggota kelompok.
+- Menentukan siapa anggota yang bersalah.
+- Memberikan penilaian terhadap karakter anggota.
+- Menentukan pembagian tugas kelompok.
+- Mengambil keputusan atas nama anggota kelompok.
+- Menggantikan peran asisten dosen dalam memberikan penjelasan akademik.
 
-### C. Risk
+Keputusan tetap dilakukan oleh manusia yang memahami kondisi sebenarnya.
+
+### C. Risk Review
 
 | Risiko | Dampak | Cara Mengurangi Risiko |
 |---|---|---|
-| Pesan terdengar terlalu formal | Anggota merasa komunikasi kurang natural | Menyesuaikan bahasa dengan kebiasaan kelompok |
-| Pesan disalahartikan | Anggota merasa sedang disindir | Menggunakan kalimat yang tidak menyudutkan |
-| Informasi tidak akurat | AI memberikan asumsi yang tidak sesuai kondisi sebenarnya | Memeriksa seluruh output sebelum digunakan |
-| Ketergantungan pada AI | Kemampuan menyusun komunikasi sendiri berkurang | Tetap menyusun dan mengevaluasi pesan secara mandiri |
-| Kebocoran privasi | Informasi pribadi anggota tersebar | Tidak memasukkan data pribadi ke dalam prompt |
+| Hallucination | AI dapat memberikan asumsi yang tidak sesuai pengalaman. | Memeriksa kembali hasil AI dengan fakta yang benar-benar terjadi. |
+| Privacy Leakage | Informasi pribadi anggota dapat tersebar. | Tidak memasukkan identitas dan percakapan pribadi. |
+| Authority Error | AI memberikan keputusan yang seolah-olah mewakili kelompok. | Menempatkan keputusan pada anggota kelompok. |
+| Loss of Authenticity | Pesan terasa tidak alami karena terlalu bergantung pada AI. | Menggunakan komunikasi langsung dengan bahasa sendiri. |
+| Dependency | Kemampuan komunikasi mandiri berkurang. | Tetap melatih kemampuan menyusun pesan dan berdiskusi sendiri. |
+| Misinterpretation | AI salah memahami hubungan atau kondisi anggota. | Tidak menjadikan analisis AI sebagai satu-satunya dasar keputusan. |
 
 ## 8. Mengapa Tidak Menggunakan Lebih Banyak AI?
 
-Tidak semua bagian komunikasi perlu melibatkan AI. Ada beberapa hal yang sebaiknya tetap dilakukan secara langsung oleh manusia.
+Menurut saya, penggunaan AI perlu disesuaikan dengan kebutuhan. Tidak semua permasalahan membutuhkan bantuan teknologi.
 
-1. **Memahami kondisi anggota kelompok.** AI tidak mengetahui alasan sebenarnya seseorang kurang aktif atau sulit dihubungi.
-2. **Membangun hubungan interpersonal.** Komunikasi kelompok tidak hanya berkaitan dengan penyampaian informasi, tetapi juga kepercayaan dan rasa saling menghargai.
-3. **Mengambil keputusan.** Pembagian tugas, penentuan tanggung jawab, dan penyelesaian konflik harus melibatkan anggota kelompok.
-4. **Menilai respons secara langsung.** Manusia lebih memahami konteks ketika menerima tanggapan dari anggota kelompok.
+Dalam pengalaman kelompok OOP, saya merasa koordinasi masih dapat dilakukan secara langsung. Saya dapat mengingatkan anggota, membahas bagian yang belum dipahami, dan mencari solusi bersama.
 
-Penggunaan AI yang berlebihan justru berisiko membuat komunikasi terasa tidak personal. Oleh karena itu, AI cukup digunakan untuk membantu menyusun dan mengevaluasi pesan, bukan menggantikan komunikasi antarmanusia.
+Ada beberapa hal yang menurut saya lebih baik tetap dilakukan oleh manusia:
+
+1. **Mengingatkan anggota kelompok.** Saya dapat langsung menghubungi anggota yang belum mengerjakan bagiannya tanpa membutuhkan bantuan AI.
+2. **Membangun komunikasi.** Hubungan antaranggota lebih baik dijaga melalui interaksi langsung.
+3. **Memahami kesulitan anggota.** Saya dapat mendengarkan penjelasan dan mempertimbangkan kondisi mereka secara langsung.
+4. **Menyelesaikan permasalahan tugas.** Diskusi dengan anggota dan asisten dosen lebih sesuai ketika terdapat materi yang belum dipahami.
+5. **Mengambil keputusan.** Keputusan mengenai pembagian tugas dan penyelesaian pekerjaan harus tetap menjadi tanggung jawab kelompok.
+
+Saya juga tidak ingin menjadikan AI sebagai tempat bergantung untuk setiap hal sederhana. Jika semua pesan dan keputusan selalu diserahkan kepada AI, kemampuan saya sendiri dalam berkomunikasi dan menyelesaikan masalah dapat berkurang.
+
+Oleh karena itu, saya memilih menggunakan AI secara terbatas untuk membantu proses refleksi dan penyusunan portfolio, sementara koordinasi kelompok tetap dilakukan secara langsung.
 
 ## 9. Evaluation dan Expected Outcome
 
-Keberhasilan rancangan komunikasi ini dapat dievaluasi melalui beberapa indikator berikut.
+Strategi komunikasi yang saya gunakan dapat dievaluasi melalui beberapa indikator berikut.
 
-| Indikator | Kondisi yang Diharapkan |
+| Indikator | Evidence / Kondisi |
 |---|---|
-| Update progres | Anggota memberikan kabar mengenai perkembangan tugas |
-| Komunikasi kendala | Anggota menyampaikan kesulitan lebih awal |
-| Kejelasan tanggung jawab | Setiap anggota memahami bagian pekerjaan masing-masing |
-| Koordinasi | Informasi mengenai tugas dapat diketahui bersama |
-| Hubungan kelompok | Komunikasi berlangsung dengan lebih terbuka dan saling menghargai |
+| Pengingat pekerjaan | Saya mengingatkan seluruh anggota melalui grup dan menandai anggota yang belum mengerjakan bagiannya. |
+| Diskusi kelompok | Hal-hal yang belum dipahami dibahas bersama melalui grup. |
+| Penyelesaian kendala | Kami mencoba mencari jawaban bersama dan bertanya kepada asisten dosen apabila belum menemukan solusi. |
+| Pembagian tanggung jawab | Setiap anggota mengetahui bagian tugas yang dikerjakan. |
+| Hubungan kelompok | Selama proses koordinasi tidak terdapat protes atau perubahan pembagian tugas yang berarti. |
 
-Indikator tersebut merupakan target evaluasi, bukan hasil yang sudah terbukti tercapai. Perlu ada penerapan dan pengamatan lebih lanjut untuk mengetahui apakah rancangan komunikasi ini benar-benar memberikan perubahan.
+Berdasarkan pengalaman tersebut, koordinasi kelompok berjalan dengan baik. Hal ini menjadi salah satu alasan saya merasa komunikasi langsung sudah cukup sesuai dengan kebutuhan kelompok.
+
+Namun, hasil tersebut tidak berarti bahwa strategi yang sama pasti berhasil untuk semua kelompok. Setiap kelompok memiliki kondisi dan kebutuhan komunikasi yang berbeda.
 
 ## 10. Refleksi dan Pembelajaran
 
-Dari kegiatan ini, saya memahami bahwa AI dapat membantu proses komunikasi, terutama ketika seseorang kesulitan menyusun pesan yang jelas dan tetap sopan.
+Dari kegiatan ini, saya memahami bahwa kemampuan menggunakan AI bukan hanya tentang mengetahui cara memberikan prompt atau menghasilkan jawaban.
 
-Namun, AI tidak selalu memahami situasi sosial dan hubungan antaranggota kelompok. Pesan yang dihasilkan AI tetap perlu diperiksa agar tidak menimbulkan kesalahpahaman atau membuat penerima merasa disalahkan.
+Hal yang tidak kalah penting adalah mengetahui kapan AI perlu digunakan dan kapan sebaiknya suatu pekerjaan dilakukan sendiri.
 
-Saya juga belajar bahwa kemampuan berkomunikasi tidak seharusnya sepenuhnya diserahkan kepada teknologi. Manusia tetap perlu belajar menyampaikan pendapat, memahami kondisi orang lain, dan menyelesaikan permasalahan secara langsung.
+Dalam pengalaman kelompok OOP, saya merasa masih mampu melakukan koordinasi tanpa bantuan AI. Saya dapat mengingatkan anggota, membahas kesulitan, dan mencari solusi bersama.
 
-Dalam kasus ini, penggunaan AI yang paling tepat adalah sebagai alat bantu penyusunan pesan dan refleksi, sedangkan keputusan dan interaksi tetap dilakukan oleh anggota kelompok.
+Saya juga belajar bahwa komunikasi bukan hanya tentang menghasilkan kalimat yang bagus. Komunikasi membutuhkan pemahaman terhadap situasi, kemampuan mendengarkan, dan tanggung jawab terhadap hubungan dengan orang lain.
+
+Bagi saya, AI seharusnya membantu meningkatkan kemampuan manusia, bukan membuat manusia kehilangan kesempatan untuk mengembangkan kemampuannya sendiri.
 
 ## 11. Penggunaan AI
 
-AI digunakan sebagai alat bantu untuk merancang alternatif pesan komunikasi dan mengevaluasi pilihan kata agar lebih sopan, jelas, dan tidak menyudutkan anggota kelompok.
+AI digunakan dalam penyusunan dan evaluasi portfolio Week 14, terutama untuk membantu mengorganisasi pembahasan, menganalisis batas penggunaan teknologi, serta mengevaluasi risiko penggunaan AI dalam komunikasi.
 
-AI juga membantu saya mengidentifikasi batas penggunaan teknologi, terutama terkait privasi, wewenang pengambilan keputusan, risiko kesalahpahaman, dan kemungkinan ketergantungan pada AI.
+Namun, AI tidak digunakan untuk mengirim pesan, mengingatkan anggota, menentukan pembagian tugas, atau mengambil keputusan kelompok.
 
-Namun, AI tidak digunakan untuk mengirim pesan secara otomatis, menentukan siapa yang bersalah, atau mengambil keputusan atas nama kelompok. Pengalaman, penilaian terhadap kondisi kelompok, serta keputusan akhir tetap berasal dari saya dan anggota kelompok.
+Pengalaman koordinasi dan keputusan untuk menggunakan komunikasi langsung berasal dari pengalaman serta pertimbangan saya sendiri.
 
-Saya juga memastikan bahwa contoh output AI dalam portfolio ini tidak dianggap sebagai bukti bahwa pesan tersebut sudah dikirim atau mendapatkan respons dari anggota kelompok.
+Saya juga memastikan bahwa analisis AI tidak dianggap sebagai bukti bahwa AI pernah digunakan dalam komunikasi aktual kelompok.
 
 ## 12. Kesimpulan
 
-AI dapat membantu merancang komunikasi kelompok yang lebih jelas, sopan, dan terarah. Penggunaannya dapat menghemat waktu dalam menyusun pesan, tetapi tetap memiliki batasan dalam memahami konteks sosial dan hubungan antaranggota.
+AI dapat membantu manusia dalam berbagai aktivitas, termasuk komunikasi. Namun, penggunaannya tetap perlu disesuaikan dengan kebutuhan dan kondisi yang dihadapi.
 
-Oleh karena itu, AI sebaiknya digunakan secara terbatas sebagai communication assistant. Manusia tetap memegang kendali atas isi pesan, keputusan, tanggung jawab, dan hubungan interpersonal.
+Dalam pengalaman kelompok OOP, saya memilih untuk tetap melakukan koordinasi secara langsung karena merasa mampu memahami situasi dan berkomunikasi dengan anggota kelompok menggunakan penilaian sendiri.
 
-Dengan pendekatan tersebut, teknologi dapat mendukung komunikasi tanpa menggantikan kemampuan manusia untuk berinteraksi dan bekerja sama.
+AI hanya saya gunakan secara terbatas untuk membantu refleksi dan penyusunan portfolio, bukan untuk menggantikan komunikasi antarmanusia.
+
+Dari kegiatan ini, saya belajar bahwa kemampuan menggunakan AI juga mencakup kemampuan untuk membatasi penggunaannya. Teknologi seharusnya menjadi alat pendukung, sedangkan kemampuan berpikir, mengambil keputusan, dan membangun hubungan tetap menjadi tanggung jawab manusia.
 
 ## 13. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | Mengidentifikasi peran dan tujuan komunikasi dari berbagai pihak dalam kelompok. |
-| Objective & State | 4 | Menentukan tujuan komunikasi serta memahami kondisi anggota yang belum dapat dipastikan. |
-| Repertoire, Language & AI | 4 | Menentukan peran AI, menyusun prompt, mengevaluasi output, dan melakukan human revision. |
-| Response & Adaptation | 4 | Mempertimbangkan risiko kesalahpahaman serta menyiapkan indikator evaluasi dan penyesuaian pesan. |
-| Agreement, Action & Relationship | 4 | Menjaga agar keputusan tetap berada pada manusia dan mempertimbangkan privasi serta hubungan antaranggota. |
+| Person & Character | 4 | Mengidentifikasi peran setiap anggota dan memahami pentingnya komunikasi langsung dalam kelompok. |
+| Objective & State | 4 | Menentukan tujuan komunikasi serta menjelaskan kondisi koordinasi kelompok berdasarkan pengalaman. |
+| Repertoire, Language & AI | 4 | Menentukan batas penggunaan AI, menggunakan AI untuk refleksi, dan mengevaluasi hasilnya berdasarkan pengalaman nyata. |
+| Response & Adaptation | 3 | Mengevaluasi manfaat dan risiko AI serta menentukan alasan untuk tidak menggunakannya dalam komunikasi langsung. |
+| Agreement, Action & Relationship | 4 | Mempertahankan keputusan dan tanggung jawab manusia serta menjaga koordinasi kelompok melalui komunikasi langsung. |
 
-**Total Skor: 20/20 — Lanjut**
+**Total Skor: 19/20 — Lanjut**
 
 ### Refleksi Self-Assessment
 
-Saya menilai bahwa saya sudah memahami bagaimana AI dapat digunakan untuk mendukung komunikasi tanpa mengambil alih peran manusia. Saya juga sudah mempertimbangkan batasan penggunaan AI, terutama terkait privasi, kewenangan, dan hubungan interpersonal.
+Saya menilai bahwa saya sudah memahami pentingnya menentukan batas penggunaan AI dalam komunikasi. Saya tidak menganggap bahwa semua aktivitas harus menggunakan AI karena terdapat situasi yang masih dapat ditangani melalui kemampuan dan pertimbangan manusia.
 
-Namun, saya masih perlu mengembangkan kemampuan menyusun pesan secara mandiri dan mengevaluasi dampaknya melalui komunikasi langsung. Dengan begitu, saya tidak hanya bergantung pada hasil yang diberikan AI, tetapi juga mampu menggunakan penilaian sendiri dalam menghadapi situasi komunikasi yang sebenarnya.
+Saya juga sudah dapat membedakan penggunaan AI sebagai alat bantu refleksi dengan penggunaan AI sebagai pengganti komunikasi langsung.
+
+Hal yang masih perlu saya tingkatkan adalah kemampuan mengevaluasi berbagai kemungkinan penggunaan AI secara lebih kritis. Dengan demikian, saya dapat memanfaatkan teknologi ketika memang dibutuhkan tanpa mengurangi kemampuan berpikir, berkomunikasi, dan mengambil keputusan secara mandiri.

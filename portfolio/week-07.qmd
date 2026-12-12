@@ -2,7 +2,7 @@
 title: "Problem–Solution Interest Pitch"
 week: 7
 status: "Siap dinilai"
-self_score: "20"
+self_score: "19"
 assessor_score: "-"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -12,7 +12,7 @@ categories: [TAIDA, Interest]
 
 ## Kompetensi Target
 
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+Menghubungkan *solution mechanism* dengan *problem*, *benefit*, dan *value* yang relevan.
 
 ## Evidence Wajib
 
@@ -20,9 +20,19 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
+## Konteks Performance
+
+**Situasi:** Pengalaman ini terjadi ketika saya mengerjakan tugas besar OOP bersama tiga anggota kelompok lainnya, yaitu Akmal, Davin, dan Fawaz.
+
+**Persons dan relationship:** Saya berperan sebagai anggota kelompok yang ikut mengatur pembagian pekerjaan dan menjaga koordinasi. Setiap anggota memiliki pola komunikasi dan tingkat keterlibatan yang berbeda selama pengerjaan tugas.
+
+**Objective dan initial state:** Kondisi awal kelompok menunjukkan bahwa komunikasi dan keterlibatan anggota belum berjalan secara konsisten. Saya ingin menawarkan sistem koordinasi sederhana yang dapat membantu setiap anggota memahami tanggung jawabnya, memberikan update progres, dan menyampaikan kendala sebelum mendekati deadline.
+
+Tujuan saya bukan hanya membuat anggota menyelesaikan tugas tepat waktu, tetapi juga membangun kebiasaan komunikasi yang lebih teratur tanpa membuat anggota merasa terbebani.
+
 ## 1. Attention Evidence dan Problem–Solution Link
 
-### Masalah yang Dihadapi
+### 1.1 Masalah yang Dihadapi
 
 Masalah yang ingin saya selesaikan adalah kurangnya komunikasi dan keterlibatan anggota dalam pengerjaan tugas kelompok. Pengalaman ini saya alami ketika mengerjakan tugas besar OOP bersama tiga anggota lainnya, yaitu Akmal, Davin, dan Fawaz.
 
@@ -34,7 +44,7 @@ Sebelumnya, saya sudah mencoba mengingatkan anggota kelompok mengenai pentingnya
 
 Dari pengalaman tersebut, saya menyadari bahwa kelompok membutuhkan sistem koordinasi yang lebih terstruktur. Bukan hanya mengingatkan anggota ketika deadline sudah dekat, tetapi juga membangun kebiasaan untuk memberikan perkembangan pekerjaan sejak awal.
 
-### Hubungan Masalah dengan Solusi
+### 1.2 Hubungan Masalah dengan Solusi
 
 Untuk mengatasi masalah tersebut, saya mengusulkan sistem koordinasi sederhana yang terdiri dari beberapa langkah:
 
@@ -45,16 +55,18 @@ Untuk mengatasi masalah tersebut, saya mengusulkan sistem koordinasi sederhana y
 
 Solusi ini diharapkan dapat membantu anggota kelompok lebih terlibat sejak awal pengerjaan, sehingga pekerjaan tidak hanya dikejar ketika deadline sudah dekat.
 
-| Problem | Solution Mechanism | Benefit |
-|---|---|---|
-| Anggota kurang aktif memberikan kabar. | Membuat jadwal update progres. | Perkembangan pekerjaan lebih mudah dipantau. |
-| Pembagian pekerjaan kurang terpantau. | Membuat pembagian tugas yang jelas. | Setiap anggota memahami tanggung jawabnya. |
-| Kendala baru diketahui menjelang deadline. | Meminta anggota menyampaikan kendala lebih awal. | Masalah dapat segera dibantu dan diselesaikan. |
-| Koordinasi hanya dilakukan ketika diperlukan. | Mengadakan evaluasi singkat secara berkala. | Komunikasi menjadi lebih konsisten. |
+| Problem | Solution Mechanism | Expected Benefit | Value bagi Kelompok |
+|---|---|---|---|
+| Anggota kurang aktif memberikan kabar. | Membuat jadwal update progres. | Perkembangan pekerjaan lebih mudah dipantau. | Mengurangi ketidakpastian selama pengerjaan tugas. |
+| Pembagian pekerjaan kurang terpantau. | Membuat pembagian tugas yang jelas. | Setiap anggota memahami tanggung jawabnya. | Mengurangi kebingungan dan pekerjaan yang tumpang tindih. |
+| Kendala baru diketahui menjelang deadline. | Meminta anggota menyampaikan kendala lebih awal. | Masalah dapat segera dibantu dan diselesaikan. | Memberikan waktu lebih banyak untuk memperbaiki pekerjaan. |
+| Koordinasi hanya dilakukan ketika diperlukan. | Mengadakan evaluasi singkat secara berkala. | Komunikasi menjadi lebih konsisten. | Membantu kelompok menjaga perkembangan pekerjaan. |
+
+Dari pemetaan tersebut, saya melihat bahwa solusi yang ditawarkan memiliki hubungan langsung dengan masalah yang dialami kelompok. Solusi ini juga tidak membutuhkan aplikasi tambahan sehingga lebih mudah diterapkan.
 
 ## 2. Interest Pitch
 
-### Solution yang Ditawarkan
+### 2.1 Solution yang Ditawarkan
 
 Solusi yang saya tawarkan adalah menerapkan sistem koordinasi sederhana dalam pengerjaan tugas besar OOP melalui pembagian tugas yang jelas dan update progres secara berkala.
 
@@ -62,26 +74,30 @@ Sistem ini tidak membutuhkan aplikasi khusus atau proses yang rumit. Kelompok da
 
 Menurut saya, solusi ini cukup realistis karena setiap anggota hanya perlu mengetahui tanggung jawabnya, memberikan kabar mengenai perkembangan pekerjaan, dan menyampaikan kendala jika mengalami kesulitan.
 
-### Interest Pitch
+### 2.2 Interest Pitch
 
-Saya menyadari bahwa salah satu kendala dalam pengerjaan tugas besar OOP adalah sulitnya mengetahui perkembangan pekerjaan setiap anggota. Terkadang, kita baru mengetahui bahwa ada bagian yang belum selesai ketika deadline sudah dekat.
+Berikut inti pesan yang saya gunakan untuk menjelaskan solusi kepada anggota kelompok:
 
-Menurut saya, hal ini bisa diatasi dengan membuat sistem koordinasi yang lebih teratur. Misalnya, sejak awal kita menentukan pembagian tugas yang jelas dan menyepakati waktu untuk memberikan update perkembangan pekerjaan.
+> Menurut saya, salah satu kendala dalam pengerjaan tugas besar OOP adalah sulitnya mengetahui perkembangan pekerjaan setiap anggota. Terkadang, kita baru mengetahui bahwa ada bagian yang belum selesai ketika deadline sudah dekat.
+>
+> Menurut saya, hal ini bisa diatasi dengan membuat sistem koordinasi yang lebih teratur. Misalnya, sejak awal kita menentukan pembagian tugas yang jelas dan menyepakati waktu untuk memberikan update perkembangan pekerjaan.
+>
+> Dengan cara tersebut, setiap anggota bisa mengetahui tanggung jawab masing-masing dan anggota lainnya juga dapat memantau perkembangan tugas. Jika ada kesulitan, masalah tersebut bisa disampaikan lebih awal sehingga tidak menumpuk menjelang deadline.
+>
+> Solusi ini cukup sederhana untuk diterapkan karena tidak membutuhkan aplikasi tambahan. Kita hanya perlu membangun kebiasaan untuk saling memberikan kabar dan bertanggung jawab terhadap tugas masing-masing.
 
-Dengan cara tersebut, setiap anggota bisa mengetahui tanggung jawab masing-masing dan anggota lainnya juga dapat memantau perkembangan tugas. Jika ada kesulitan, masalah tersebut bisa disampaikan lebih awal sehingga tidak menumpuk menjelang deadline.
+Pesan tersebut berfokus pada masalah yang dialami bersama, bukan menyalahkan anggota tertentu. Saya ingin menunjukkan bahwa solusi ini memberikan manfaat bagi seluruh anggota, bukan hanya memudahkan saya dalam memantau pekerjaan.
 
-Solusi ini cukup sederhana untuk diterapkan karena tidak membutuhkan aplikasi tambahan. Kita hanya perlu membangun kebiasaan untuk saling memberikan kabar dan bertanggung jawab terhadap tugas masing-masing.
-
-### Demonstrasi Solusi
+### 2.3 Demonstrasi Solusi
 
 Berikut contoh penerapan sistem koordinasi yang saya tawarkan dalam pengerjaan tugas besar OOP:
 
-| Waktu | Aktivitas |
-|---|---|
-| Awal pengerjaan | Membagi tugas dan menentukan tanggung jawab setiap anggota. |
-| Pertengahan pengerjaan | Memberikan update mengenai perkembangan tugas. |
-| Ketika mengalami kendala | Menyampaikan masalah kepada anggota kelompok lainnya. |
-| Sebelum deadline | Memeriksa kembali seluruh pekerjaan dan menyelesaikan bagian yang belum selesai. |
+| Waktu | Aktivitas | Hasil yang Diharapkan |
+|---|---|---|
+| Awal pengerjaan | Membagi tugas dan menentukan tanggung jawab setiap anggota. | Setiap anggota memahami pekerjaannya. |
+| Pertengahan pengerjaan | Memberikan update mengenai perkembangan tugas. | Progres setiap bagian dapat diketahui. |
+| Ketika mengalami kendala | Menyampaikan masalah kepada anggota kelompok lainnya. | Kendala dapat dibantu lebih awal. |
+| Sebelum deadline | Memeriksa kembali seluruh pekerjaan dan menyelesaikan bagian yang belum selesai. | Hasil akhir dapat diperiksa sebelum dikumpulkan. |
 
 Dengan alur tersebut, perkembangan tugas dapat diketahui secara bertahap tanpa harus menunggu sampai mendekati deadline.
 
@@ -97,7 +113,9 @@ Akmal merupakan anggota yang cukup aktif dalam menjawab pesan dan ikut mengerjak
 
 Sementara itu, Davin memiliki tingkat interaksi yang paling rendah. Ia jarang memberikan respons di grup dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
-Dari pengalaman tersebut, saya melihat bahwa meskipun semua anggota sudah menyetujui usulan koordinasi, pelaksanaannya belum berjalan secara konsisten. Persetujuan secara lisan belum tentu menunjukkan bahwa setiap anggota memiliki ketertarikan dan komitmen yang sama untuk menerapkan solusi tersebut.
+Dari pengalaman tersebut, saya melihat bahwa meskipun semua anggota sudah menyetujui usulan koordinasi, pelaksanaannya belum berjalan secara konsisten.
+
+Persetujuan secara lisan belum tentu menunjukkan bahwa setiap anggota memiliki ketertarikan dan komitmen yang sama untuk menerapkan solusi tersebut.
 
 ## 4. State Assessment
 
@@ -115,11 +133,11 @@ Berdasarkan respons dan perilaku anggota kelompok selama pengerjaan tugas besar 
 | Keterlibatan Davin | Sangat jarang berinteraksi dan baru mulai mengerjakan sekitar dua jam sebelum deadline. |
 | State Assessment | Terdapat respons positif terhadap solusi, tetapi tingkat ketertarikan dan penerapannya berbeda pada setiap anggota. |
 
-### Analisis State
+### 4.1 Analisis State
 
 Menurut pengamatan saya, ketiga anggota kelompok sudah menunjukkan respons awal yang positif terhadap solusi yang ditawarkan. Mereka menyetujui usulan pembagian tugas dan jadwal update progres tanpa menyampaikan keberatan.
 
-Namun, saya tidak bisa langsung menyimpulkan bahwa seluruh anggota sudah mencapai tingkat Interest yang sama. Hal ini karena respons dan tindakan mereka selama pengerjaan tugas menunjukkan perbedaan.
+Namun, saya tidak bisa langsung menyimpulkan bahwa seluruh anggota sudah mencapai tingkat *Interest* yang sama. Hal ini karena respons dan tindakan mereka selama pengerjaan tugas menunjukkan perbedaan.
 
 Akmal menunjukkan keterlibatan yang lebih jelas karena aktif menjawab dan ikut mengerjakan tugas. Fawaz masih menunjukkan ketertarikan melalui interaksi dan pertanyaan di grup, meskipun penyelesaian revisinya belum konsisten. Sementara itu, Davin belum menunjukkan keterlibatan yang cukup terlihat karena jarang berinteraksi dan baru mulai mengerjakan mendekati deadline.
 
@@ -157,9 +175,11 @@ Dengan begitu, kendala dapat diketahui lebih awal dan tidak harus menunggu sampa
 
 ### 6.3 Melakukan Follow-up Lebih Awal
 
-Untuk anggota seperti Davin yang sangat jarang berinteraksi, saya perlu melakukan follow-up lebih awal dan tidak hanya menunggu sampai mendekati deadline.
+Untuk anggota seperti Davin yang sangat jarang berinteraksi, saya perlu melakukan *follow-up* lebih awal dan tidak hanya menunggu sampai mendekati deadline.
 
 Saya juga perlu memastikan apakah pembagian tugas sudah dipahami dan apakah terdapat kendala yang membuat pekerjaan belum dimulai.
+
+Pendekatan ini lebih baik daripada langsung menganggap anggota tersebut tidak bertanggung jawab.
 
 ### 6.4 Menyesuaikan Sistem Koordinasi
 
@@ -175,9 +195,20 @@ Beberapa langkah yang dapat dilakukan adalah:
 
 Dengan pendekatan tersebut, saya berharap setiap anggota dapat merasa lebih nyaman untuk berkomunikasi dan bertanggung jawab terhadap pekerjaannya.
 
-## 7. Refleksi dan Pembelajaran
+## 7. Analisis Komunikasi
 
-Dari proses Problem–Solution Interest Pitch, saya belajar bahwa menawarkan solusi tidak cukup hanya dengan menjelaskan bahwa suatu masalah perlu diperbaiki. Solusi juga harus memiliki hubungan yang jelas dengan masalah dan memberikan manfaat yang dapat dirasakan oleh target.
+| Elemen | Evidence dan Analisis |
+|---|---|
+| Person & Character | Setiap anggota memiliki pola komunikasi dan keterlibatan yang berbeda. Saya berusaha memahami perbedaan tersebut tanpa langsung memberikan penilaian negatif kepada anggota yang jarang berkomunikasi. |
+| Objective & State | Tujuan saya adalah meningkatkan koordinasi melalui pembagian tugas dan update progres. Respons "oke" menunjukkan penerimaan awal, tetapi tindakan anggota memperlihatkan tingkat keterlibatan yang berbeda. |
+| Repertoire & Language | Saya menggunakan pendekatan yang berfokus pada masalah bersama dan manfaat solusi, bukan menyalahkan individu. Bahasa yang digunakan diarahkan pada tanggung jawab dan kemudahan koordinasi. |
+| Response & Adaptation | Saya memperhatikan perbedaan perilaku anggota setelah usulan disampaikan. Pendekatan lanjutan disesuaikan dengan kebutuhan komunikasi masing-masing anggota. |
+| Agreement & Action | Anggota memberikan persetujuan awal terhadap usulan koordinasi. Namun, pelaksanaannya belum konsisten sehingga masih diperlukan follow-up dan evaluasi. |
+| Relationship Outcome | Saya berusaha menjaga hubungan kelompok dengan membahas masalah koordinasi secara konstruktif, bukan menjadikannya sebagai persoalan pribadi. |
+
+## 8. Refleksi dan Pembelajaran
+
+Dari proses *Problem–Solution Interest Pitch*, saya belajar bahwa menawarkan solusi tidak cukup hanya dengan menjelaskan bahwa suatu masalah perlu diperbaiki. Solusi juga harus memiliki hubungan yang jelas dengan masalah dan memberikan manfaat yang dapat dirasakan oleh target.
 
 Saya juga menyadari bahwa setiap anggota kelompok memiliki tingkat keterlibatan yang berbeda. Dalam kasus tugas besar OOP, Akmal, Davin, dan Fawaz sama-sama menyetujui solusi yang ditawarkan, tetapi tindakan mereka selama pengerjaan tidak sepenuhnya sama.
 
@@ -187,38 +218,52 @@ Selain itu, saya belajar bahwa solusi perlu mempertimbangkan kondisi dan kesangg
 
 Ke depannya, saya ingin lebih aktif memastikan bahwa setiap anggota memahami tanggung jawabnya, memberikan update secara berkala, dan menyampaikan kendala sebelum pekerjaan menumpuk menjelang deadline.
 
-## 8. Penggunaan AI
+## 9. Penggunaan AI
 
-AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
+AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portofolio, bukan sebagai pengganti pengalaman komunikasi yang saya alami.
 
-AI membantu saya melihat struktur evidence yang masih kurang jelas dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
+**Peran AI:** AI berperan sebagai *reflection partner* dan *evidence checker* untuk membantu saya mengevaluasi apakah hubungan antara masalah, solusi, respons target, dan adaptasi sudah dijelaskan secara runtut.
 
-Namun, pengalaman TPB Cup 2025, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
+**Alasan penggunaan:** Saya menggunakan AI untuk memeriksa apakah solusi yang ditawarkan benar-benar menjawab masalah koordinasi kelompok, apakah respons "oke" sudah cukup untuk menyimpulkan adanya *Interest*, serta apakah *hidden concern* yang ditulis sudah dibedakan dari fakta yang benar-benar diketahui.
 
-Saya tidak menggunakan AI untuk membuat pengalaman komunikasi yang tidak saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan fakta dalam portfolio.
+**Output yang digunakan:** Saya menggunakan masukan AI untuk memperjelas perbedaan antara penerimaan secara lisan dan keterlibatan nyata. Saya juga memperbaiki bagian *hidden concern* agar kemungkinan penyebab keterlambatan tidak ditulis seolah-olah merupakan alasan yang sudah dikonfirmasi oleh anggota.
 
-## 9. Kesimpulan
+**Pemeriksaan accuracy dan authority:** AI tidak memiliki akses langsung terhadap percakapan kelompok atau seluruh proses pengerjaan tugas. Oleh karena itu, fakta mengenai Akmal, Davin, Fawaz, respons "oke", dan waktu pengerjaan tetap mengacu pada pengalaman saya sendiri. AI tidak digunakan untuk membuat dialog atau kejadian baru.
+
+**Tanggung jawab manusia:** Saya tetap bertanggung jawab untuk memastikan bahwa isi portofolio sesuai dengan pengalaman yang benar-benar terjadi. AI hanya membantu menyusun, memeriksa, dan memperjelas refleksi.
+
+## 10. Kesimpulan
 
 Pada Week 7, saya mengembangkan solusi untuk mengatasi masalah kurangnya komunikasi dan keterlibatan anggota dalam pengerjaan tugas besar OOP.
 
-Solusi yang ditawarkan adalah pembagian tugas yang jelas, update progres secara berkala, dan penyampaian kendala sejak awal. Ketiga anggota kelompok, yaitu Akmal, Davin, dan Fawaz, memberikan respons positif dengan menyetujui usulan tersebut.
+Solusi yang ditawarkan adalah pembagian tugas yang jelas, update progres secara berkala, dan penyampaian kendala sejak awal. Ketiga anggota kelompok memberikan respons awal yang positif dengan menyetujui usulan tersebut.
 
 Namun, penerapan solusi belum berjalan secara konsisten. Akmal menunjukkan keterlibatan yang lebih aktif, Fawaz masih berinteraksi meskipun revisinya cenderung mendekati deadline, sedangkan Davin sangat jarang berinteraksi dan baru mulai mengerjakan sekitar dua jam sebelum deadline.
 
 Dari pengalaman tersebut, saya belajar bahwa persetujuan terhadap suatu solusi belum tentu menunjukkan tingkat ketertarikan dan komitmen yang sama. Oleh karena itu, saya perlu memperhatikan respons dan tindakan setiap anggota serta menyesuaikan pendekatan berdasarkan kondisi mereka.
 
-## 10. Self-Assessment
+## 11. Self-Assessment
 
 | **Dimensi** | **Skor 1–4** | **Evidence singkat** |
 |---|:---:|---|
-| Person & Character | 4 | Saya berusaha menjaga komunikasi dengan anggota kelompok dan tetap membantu agar tugas dapat diselesaikan bersama. |
-| Objective & State | 4 | Saya dapat mengidentifikasi masalah kurangnya komunikasi, mengetahui respons target, serta membedakan persetujuan secara lisan dengan perubahan perilaku. |
-| Repertoire, Language & AI | 4 | Repertoire disesuaikan dengan kebutuhan komunikasi, terdapat contoh perubahan language ketika character berubah, dan penggunaan AI dibatasi sebagai alat bantu refleksi serta penyusunan evidence. |
-| Response & Adaptation | 4 | Saya menyesuaikan cara koordinasi dengan memberikan pengingat secara langsung dan membantu penyelesaian pekerjaan ketika diperlukan. |
-| Agreement, Action & Relationship | 4 | Saya mengusulkan pembagian tugas dan jadwal update agar tanggung jawab setiap anggota lebih jelas, meskipun pelaksanaannya belum konsisten. |
+| Person & Character | 4 | Saya dapat mengenali perbedaan pola komunikasi dan keterlibatan anggota serta berusaha menyesuaikan pendekatan tanpa langsung menyalahkan individu. |
+| Objective & State | 4 | Saya dapat mengidentifikasi masalah koordinasi, menghubungkannya dengan solusi, dan membedakan penerimaan lisan dengan ketertarikan yang terlihat melalui tindakan. |
+| Repertoire, Language & AI | 4 | Saya menggunakan pendekatan yang berfokus pada masalah bersama, menyampaikan manfaat solusi, serta menggunakan AI untuk memeriksa struktur dan akurasi refleksi. |
+| Response & Adaptation | 4 | Saya mengidentifikasi perbedaan respons anggota dan menyusun pendekatan lanjutan yang disesuaikan dengan pola komunikasi mereka. |
+| Agreement, Action & Relationship | 3 | Terdapat persetujuan awal terhadap usulan koordinasi, tetapi bukti penerapan yang konsisten dan tindak lanjut kesepakatan masih terbatas. |
 
-### **Total: 20/20 — Lanjut**
+### **Total: 19/20 — Lanjut**
 
-Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengidentifikasi masalah, menghubungkan solusi dengan kebutuhan target, menyampaikan manfaat solusi, dan menyesuaikan pendekatan berdasarkan respons anggota kelompok.
+Saya menilai bahwa saya sudah cukup baik dalam mengidentifikasi masalah, menghubungkan solusi dengan kebutuhan kelompok, menjelaskan manfaat solusi, dan mempertimbangkan perbedaan respons anggota.
 
-Saya juga menyadari bahwa masih ada hal yang perlu diperbaiki, terutama dalam memastikan setiap anggota benar-benar tertarik untuk menerapkan solusi dan menjalankan kesepakatan yang telah dibuat.
+Namun, saya belum memberikan skor penuh pada dimensi *Agreement, Action & Relationship* karena persetujuan awal belum sepenuhnya dibuktikan dengan penerapan yang konsisten. Hal ini menjadi bagian yang perlu saya tingkatkan pada pengalaman komunikasi berikutnya.
+
+## Assessment Dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai

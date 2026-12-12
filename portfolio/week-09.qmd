@@ -2,7 +2,7 @@
 title: "Desire-State Communication"
 week: 9
 status: "Siap dinilai"
-self_score: "20"
+self_score: "19"
 assessor_score: "-"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -10,15 +10,41 @@ categories: [TAIDA, Desire]
 
 # Desire-State Communication
 
+[TAIDA](https://florycasta.github.io/kipp-students/portfolio/index.html#category=TAIDA)
+
+[Desire](https://florycasta.github.io/kipp-students/portfolio/index.html#category=Desire)
+
+Membangun desired state bersama anggota kelompok melalui identifikasi kondisi saat ini, kondisi yang ingin dicapai, dan solusi koordinasi yang sesuai dengan kebutuhan kelompok.
+
 ## Kompetensi Target
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+Membangun *desired state* bersama target dan menghubungkannya dengan *solution* secara kredibel.
 
-## 1. Current State
+## Evidence Wajib
 
-Current state merupakan kondisi yang sedang dialami oleh target saat ini.
+- Current dan desired state milik person.
+- Feature–benefit–value–outcome chain.
+- Risk, evidence threshold, response, dan adaptation.
 
-Dalam kasus ini, saya menggunakan pengalaman ketika mengerjakan tugas besar OOP bersama tiga anggota kelompok lainnya, yaitu Akmal, Davin, dan Fawaz.
+## Konteks Performance
+
+**Situasi:** Pengalaman ini berasal dari pengerjaan tugas besar OOP bersama tiga anggota kelompok lainnya, yaitu Akmal, Davin, dan Fawaz.
+
+**Persons dan relationship:** Saya berperan sebagai anggota kelompok yang ikut mengatur pembagian pekerjaan dan menjaga koordinasi. Setiap anggota memiliki pola komunikasi dan tingkat keterlibatan yang berbeda selama pengerjaan tugas.
+
+**Objective dan initial state:** Kondisi awal kelompok menunjukkan bahwa komunikasi dan keterlibatan anggota belum berjalan secara konsisten. Akmal cukup aktif dalam menjawab pesan dan mengerjakan tugas. Fawaz masih berinteraksi dan mengajukan pertanyaan, tetapi pengerjaan revisinya cenderung mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
+
+Tujuan saya adalah membangun pola koordinasi yang lebih teratur, tetapi saya juga ingin memastikan bahwa kondisi ideal yang saya tawarkan tidak hanya berdasarkan keinginan saya sendiri. Saya perlu melihat apakah anggota kelompok juga memahami manfaat dan menginginkan perubahan tersebut.
+
+## Evidence
+
+Evidence yang digunakan berasal dari pengalaman pengerjaan tugas besar OOP, pembagian tugas yang diisi oleh anggota kelompok, serta respons ketika saya memastikan kembali apakah pembagian tugas sudah selesai.
+
+Kontribusi saya dalam proses tersebut adalah mengidentifikasi masalah koordinasi, mengusulkan pembagian tugas yang lebih jelas, dan melibatkan anggota dalam menentukan bagian pekerjaan masing-masing.
+
+Saya membedakan antara fakta yang benar-benar terjadi, kondisi ideal yang saya harapkan, dan perubahan yang masih perlu dibuktikan.
+
+**1. Current state berdasarkan pengalaman pengerjaan tugas besar OOP:**
 
 Selama pengerjaan tugas, saya menemukan bahwa tingkat keterlibatan setiap anggota berbeda. Akmal cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas. Fawaz masih berinteraksi di grup dan terkadang mengajukan pertanyaan, tetapi pengerjaan revisinya cenderung dilakukan mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi di grup dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
@@ -26,19 +52,59 @@ Kondisi tersebut membuat koordinasi kelompok menjadi kurang seimbang. Saya serin
 
 Saya juga menyadari bahwa keterlambatan satu anggota dapat memengaruhi anggota lainnya. Ketika pekerjaan baru diselesaikan menjelang deadline, waktu untuk memeriksa hasil dan melakukan revisi menjadi lebih terbatas.
 
-Beberapa kondisi yang menggambarkan current state tersebut adalah:
+Beberapa kondisi yang menggambarkan *current state* tersebut adalah:
+
+- Tidak semua anggota rutin memberikan informasi mengenai perkembangan tugas.
+- Tingkat interaksi setiap anggota dalam grup berbeda.
+- Ada anggota yang baru mulai mengerjakan tugas ketika deadline sudah sangat dekat.
+- Anggota lain harus berinisiatif untuk menanyakan perkembangan pekerjaan.
+- Pekerjaan yang belum selesai dapat memengaruhi waktu pemeriksaan dan penyelesaian tugas kelompok.
+
+Dari kondisi tersebut, saya melihat bahwa koordinasi kelompok masih belum berjalan secara konsisten dan belum semua anggota menunjukkan tingkat keterlibatan yang sama.
+
+**2. Desired state yang ingin dibangun:**
+
+Kondisi yang saya harapkan adalah seluruh anggota kelompok dapat lebih aktif berkomunikasi dan bertanggung jawab terhadap tugas masing-masing sejak awal pengerjaan.
+
+Saya ingin membangun kebiasaan koordinasi yang lebih teratur. Dengan begitu, setiap anggota tidak perlu menunggu ditanya terlebih dahulu untuk memberikan perkembangan pekerjaannya.
+
+Namun, saya menyadari bahwa kondisi ideal menurut saya belum tentu sepenuhnya sama dengan kondisi yang diinginkan oleh anggota lainnya. Karena itu, saya perlu membedakan antara *desired state* yang saya usulkan dan *desired state* yang benar-benar telah disepakati bersama.
+
+**3. Partisipasi anggota dalam pembagian tugas:**
+
+Dalam proses pembagian tugas, Akmal, Davin, dan Fawaz ikut mengisi dan menentukan bagian pekerjaan yang menjadi tanggung jawab masing-masing.
+
+Setelah pembagian tugas tersebut diisi, saya memastikan kembali dengan menanyakan apakah semuanya sudah selesai. Ketika saya menanyakan hal tersebut, anggota kelompok merespons dengan mengatakan "oke". Tidak ada anggota yang menyampaikan keberatan terhadap pembagian tugas yang telah dibuat.
+
+Evidence ini menunjukkan bahwa anggota kelompok ikut terlibat dalam menentukan tanggung jawab masing-masing, bukan hanya menerima pembagian pekerjaan yang saya tentukan sendiri.
+
+Namun, respons tersebut belum cukup untuk memastikan bahwa seluruh anggota benar-benar menginginkan pola koordinasi yang sama atau akan menjalankannya secara konsisten.
+
+## 1. Current State
+
+*Current state* merupakan kondisi yang sedang dialami oleh target saat ini.
+
+Dalam kasus ini, target yang saya pilih adalah anggota kelompok dalam pengerjaan tugas besar OOP, khususnya terkait pola komunikasi dan keterlibatan mereka selama menyelesaikan pekerjaan.
+
+Selama pengerjaan tugas, saya menemukan bahwa komunikasi dan pembagian tanggung jawab belum berjalan secara konsisten. Ada anggota yang aktif memberikan kabar, tetapi ada juga yang jarang berinteraksi dan baru mengerjakan tugas ketika deadline sudah dekat.
+
+Kondisi tersebut membuat perkembangan pekerjaan sulit dipantau. Saya sering harus mengambil inisiatif untuk menghubungi anggota kelompok dan menanyakan sejauh mana tugas yang menjadi tanggung jawab mereka.
+
+Saya juga menyadari bahwa keterlambatan satu anggota dapat memengaruhi pekerjaan anggota lainnya. Ketika pekerjaan baru diselesaikan menjelang deadline, waktu untuk memeriksa hasil dan melakukan revisi menjadi lebih terbatas.
+
+Beberapa kondisi yang menggambarkan *current state* tersebut adalah:
 
 1. Tidak semua anggota rutin memberikan informasi mengenai perkembangan tugas.
 2. Tingkat interaksi setiap anggota dalam grup berbeda.
 3. Ada anggota yang baru mulai mengerjakan tugas ketika deadline sudah sangat dekat.
 4. Anggota lain harus berinisiatif untuk menanyakan perkembangan pekerjaan.
-5. Pekerjaan yang belum selesai terkadang membuat saya harus ikut membantu agar tugas kelompok dapat dikumpulkan tepat waktu.
+5. Kendala dalam pengerjaan tugas berpotensi terlambat diketahui.
 
 Dari kondisi tersebut, saya melihat bahwa koordinasi kelompok masih belum berjalan secara konsisten dan belum semua anggota menunjukkan tingkat keterlibatan yang sama.
 
 ## 2. Desired State
 
-Desired state merupakan kondisi yang ingin dicapai setelah masalah berhasil diatasi.
+*Desired state* merupakan kondisi yang ingin dicapai setelah masalah berhasil diatasi.
 
 Kondisi yang saya harapkan adalah seluruh anggota kelompok dapat lebih aktif berkomunikasi dan bertanggung jawab terhadap tugas masing-masing sejak awal pengerjaan.
 
@@ -55,7 +121,9 @@ Beberapa kondisi yang ingin dicapai adalah:
 
 Menurut saya, kondisi tersebut akan membuat pengerjaan tugas kelompok menjadi lebih nyaman. Setiap anggota dapat mengetahui perkembangan pekerjaan dan memiliki waktu yang cukup untuk memperbaiki bagian yang masih kurang.
 
-### Perbandingan Current State dan Desired State
+Namun, saya menyadari bahwa kondisi tersebut masih merupakan rumusan dari sudut pandang saya. Saya belum memiliki bukti bahwa seluruh anggota secara langsung menyampaikan bahwa kondisi tersebut merupakan keadaan ideal yang mereka inginkan.
+
+### 2.1 Perbandingan Current State dan Desired State
 
 | Aspek | Current State | Desired State |
 |---|---|---|
@@ -65,9 +133,28 @@ Menurut saya, kondisi tersebut akan membuat pengerjaan tugas kelompok menjadi le
 | Koordinasi | Sering bergantung pada inisiatif satu orang. | Setiap anggota ikut menjaga komunikasi. |
 | Pengerjaan tugas | Pekerjaan berisiko menumpuk menjelang deadline. | Pekerjaan lebih terencana dan terkontrol. |
 
+### 2.2 Menguji Desired State Milik Target
+
+Saya menyadari bahwa *desired state* tidak seharusnya hanya ditentukan berdasarkan asumsi saya sendiri.
+
+Dalam pengalaman ini, anggota kelompok sudah ikut mengisi pembagian tugas dan memberikan respons "oke" ketika saya memastikan apakah pembagian tersebut sudah selesai.
+
+Hal tersebut menunjukkan adanya partisipasi dan penerimaan awal. Namun, mereka belum memberikan penjelasan lebih lanjut mengenai kondisi kerja ideal yang mereka inginkan.
+
+Karena itu, saya belum dapat menyimpulkan bahwa seluruh anggota memiliki *desired state* yang sama dengan saya.
+
+Untuk menggali hal tersebut, saya perlu mengajukan pertanyaan terbuka seperti:
+
+- Menurut kalian, pola koordinasi seperti apa yang paling nyaman selama pengerjaan tugas?
+- Apakah jadwal update progres tertentu akan membantu atau justru terasa merepotkan?
+- Apa yang biasanya membuat pekerjaan sulit diselesaikan lebih awal?
+- Apakah pembagian tugas yang sudah dibuat sudah sesuai dengan kemampuan dan waktu masing-masing?
+
+Pertanyaan tersebut merupakan rencana pendekatan lanjutan, bukan dialog yang saya klaim sudah terjadi.
+
 ## 3. Feature–Benefit–Value–Outcome Chain
 
-Untuk mencapai desired state tersebut, saya menawarkan sistem koordinasi sederhana melalui pembagian tugas yang jelas dan update progres secara berkala.
+Untuk mencapai *desired state* tersebut, saya menawarkan sistem koordinasi sederhana melalui pembagian tugas yang jelas dan update progres secara berkala.
 
 Solusi ini dihubungkan dengan kebutuhan anggota kelompok agar manfaatnya dapat dirasakan secara langsung.
 
@@ -78,43 +165,63 @@ Solusi ini dihubungkan dengan kebutuhan anggota kelompok agar manfaatnya dapat d
 | Penyampaian kendala sejak awal. | Anggota lain dapat membantu mencari solusi. | Anggota merasa lebih terbantu. | Masalah tidak menumpuk menjelang deadline. |
 | Evaluasi singkat secara berkala. | Kelompok dapat mengetahui bagian yang belum selesai. | Proses pengerjaan menjadi lebih terkontrol. | Tugas dapat diselesaikan dengan lebih terencana. |
 
-### Penjelasan Value yang Ditawarkan
+### 3.1 Penjelasan Value yang Ditawarkan
 
 Menurut saya, manfaat utama dari solusi ini bukan sekadar membuat anggota lebih sering mengirim pesan di grup, tetapi membangun rasa tanggung jawab bersama.
 
-Setiap anggota diharapkan memiliki kesadaran bahwa komunikasi merupakan bagian penting dari kerja kelompok. Dengan begitu, koordinasi tidak hanya bergantung pada ketua atau anggota yang paling aktif.
+Setiap anggota diharapkan memiliki kesadaran bahwa komunikasi merupakan bagian penting dari kerja kelompok. Dengan begitu, koordinasi tidak hanya bergantung pada satu orang yang paling aktif.
 
 Solusi ini juga tidak membutuhkan aplikasi khusus karena dapat diterapkan menggunakan grup komunikasi yang sudah biasa digunakan oleh anggota kelompok.
 
 Bagi saya, nilai yang paling penting adalah setiap anggota bisa mengetahui kondisi pekerjaan kelompok tanpa harus terus-menerus menanyakan perkembangan kepada anggota lainnya.
 
+### 3.2 Menguji Hubungan Feature dan Value
+
+Saya melihat bahwa setiap fitur yang ditawarkan harus memiliki manfaat yang jelas bagi kelompok.
+
+Pembagian tugas yang jelas membantu anggota mengetahui apa yang harus dikerjakan. Jadwal update progres membantu kelompok mengetahui perkembangan pekerjaan. Sementara itu, penyampaian kendala sejak awal memberikan kesempatan kepada anggota lain untuk membantu sebelum masalah menjadi lebih besar.
+
+Namun, saya tidak dapat langsung memastikan bahwa semua fitur tersebut akan memberikan hasil yang sama bagi setiap anggota.
+
+Misalnya, jadwal update progres dapat membantu sebagian anggota, tetapi mungkin terasa merepotkan bagi anggota yang memiliki kesibukan lain.
+
+Karena itu, solusi tersebut perlu tetap terbuka terhadap masukan dan penyesuaian dari anggota kelompok.
+
 ## 4. Desire-State Communication
 
-### Pesan yang Ingin Disampaikan
+### 4.1 Pesan yang Ingin Disampaikan
 
 Saya ingin mengajak anggota kelompok untuk membangun pola kerja yang lebih teratur, sehingga setiap orang dapat mengetahui perkembangan tugas tanpa harus terus-menerus diingatkan.
 
 Saya juga ingin agar setiap anggota memahami bahwa keterlambatan dalam menyelesaikan satu bagian pekerjaan dapat memengaruhi pekerjaan anggota lainnya.
 
-### Desire Pitch
+Saya ingin menunjukkan bahwa koordinasi yang baik bukan hanya menguntungkan satu orang, tetapi membantu seluruh anggota menyelesaikan tugas dengan lebih nyaman.
 
-Menurut saya, pengerjaan tugas besar OOP akan terasa lebih mudah apabila setiap anggota mengetahui tanggung jawabnya dan rutin memberikan kabar mengenai perkembangan pekerjaan.
+### 4.2 Desire Pitch
 
-Saya tidak ingin koordinasi hanya berjalan ketika deadline sudah dekat. Akan lebih baik jika sejak awal kita sudah memiliki pembagian tugas yang jelas dan waktu untuk memberikan update progres.
+Berikut inti pesan yang ingin saya sampaikan kepada anggota kelompok:
 
-Dengan cara tersebut, kita bisa mengetahui apabila ada pekerjaan yang belum selesai atau anggota yang sedang mengalami kesulitan. Jadi, kita dapat saling membantu lebih awal tanpa harus terburu-buru ketika deadline semakin dekat.
+> Menurut saya, pengerjaan tugas besar OOP akan terasa lebih mudah apabila setiap anggota mengetahui tanggung jawabnya dan rutin memberikan kabar mengenai perkembangan pekerjaan.
+>
+> Saya tidak ingin koordinasi hanya berjalan ketika deadline sudah dekat. Akan lebih baik jika sejak awal kita sudah memiliki pembagian tugas yang jelas dan waktu untuk memberikan update progres.
+>
+> Dengan cara tersebut, kita bisa mengetahui apabila ada pekerjaan yang belum selesai atau anggota yang sedang mengalami kesulitan. Jadi, kita dapat saling membantu lebih awal tanpa harus terburu-buru ketika deadline semakin dekat.
+>
+> Saya berharap melalui kebiasaan sederhana ini, setiap anggota bisa merasa lebih bertanggung jawab dan proses pengerjaan tugas menjadi lebih nyaman bagi semua orang.
 
-Saya berharap melalui kebiasaan sederhana ini, setiap anggota bisa merasa lebih bertanggung jawab dan proses pengerjaan tugas menjadi lebih nyaman bagi semua orang.
+Pesan tersebut berfokus pada kondisi yang ingin dicapai bersama, bukan hanya menekankan kekurangan anggota tertentu.
 
-### Respons Anggota Kelompok
+### 4.3 Respons Anggota Kelompok
 
-Setelah menyampaikan usulan mengenai kondisi kelompok yang ingin dicapai, saya mendapatkan respons dari ketiga anggota lainnya, yaitu Akmal, Davin, dan Fawaz.
-
-Dalam proses pembagian tugas, setiap anggota ikut mengisi dan menentukan bagian pekerjaan yang menjadi tanggung jawab masing-masing. Hal ini menunjukkan bahwa pembagian tugas tidak sepenuhnya saya tentukan sendiri, tetapi juga melibatkan partisipasi anggota kelompok.
+Dalam proses pembagian tugas, setiap anggota ikut mengisi dan menentukan bagian pekerjaan yang menjadi tanggung jawab masing-masing.
 
 Setelah pembagian tugas tersebut diisi, saya memastikan kembali dengan menanyakan apakah semuanya sudah selesai. Ketika saya menanyakan hal tersebut, anggota kelompok merespons dengan mengatakan "oke". Tidak ada anggota yang menyampaikan keberatan terhadap pembagian tugas yang telah dibuat.
 
+Dari pengalaman tersebut, saya melihat bahwa anggota kelompok tidak hanya menerima pembagian pekerjaan, tetapi juga ikut terlibat dalam menentukan tanggung jawab masing-masing.
+
 Namun, meskipun mereka sudah ikut mengisi pembagian tugas dan memberikan respons positif, saya belum dapat memastikan apakah seluruh anggota benar-benar memiliki keinginan yang sama terhadap pola koordinasi yang ingin dibangun atau hanya menyetujui kesepakatan tersebut.
+
+Mereka juga belum memberikan penjelasan lebih lanjut mengenai kondisi kerja ideal yang mereka inginkan atau usulan lain untuk memperbaiki koordinasi kelompok.
 
 Dari pengalaman ini, saya menyadari bahwa keterlibatan dalam pembagian tugas merupakan bentuk partisipasi awal yang positif. Akan tetapi, saya tetap perlu melihat apakah pembagian tugas dan kesepakatan tersebut benar-benar dijalankan secara konsisten selama pengerjaan proyek.
 
@@ -135,6 +242,16 @@ Saya menyadari bahwa setiap anggota memiliki kesibukan dan cara kerja yang berbe
 
 Selain itu, saya juga perlu memperhatikan apakah anggota benar-benar menjalankan kesepakatan yang telah dibuat, bukan hanya melihat respons mereka ketika diajak berdiskusi.
 
+### 5.1 Risiko yang Perlu Diperhatikan
+
+Menurut saya, risiko yang paling penting adalah anggota hanya memberikan persetujuan di awal tanpa benar-benar menerapkan kesepakatan tersebut.
+
+Hal ini dapat terjadi karena persetujuan secara lisan tidak selalu menunjukkan bahwa anggota memiliki waktu, motivasi, atau kesiapan untuk menjalankan sistem koordinasi yang ditawarkan.
+
+Karena itu, saya tidak ingin menganggap solusi sudah berhasil hanya karena seluruh anggota memberikan respons positif.
+
+Saya perlu melihat perkembangan pekerjaan dan konsistensi komunikasi setelah kesepakatan dibuat.
+
 ## 6. Evidence Threshold
 
 Untuk mengetahui apakah solusi yang ditawarkan benar-benar membantu, saya perlu menentukan indikator keberhasilan yang dapat diamati.
@@ -148,13 +265,28 @@ Beberapa indikator yang dapat digunakan adalah:
 5. Koordinasi tidak hanya bergantung pada satu orang.
 6. Anggota menunjukkan keterlibatan yang lebih konsisten selama pengerjaan tugas.
 7. Setiap anggota ikut mengisi dan menentukan pembagian tugas yang menjadi tanggung jawab masing-masing.
-8. Anggota memberikan respons "oke" ketika saya memastikan apakah pembagian tugas sudah selesai dilakukan.
+8. Anggota memberikan respons ketika dilakukan konfirmasi terhadap pembagian tugas.
+
+### 6.1 Ambang Bukti Keberhasilan
 
 Menurut saya, solusi dapat dikatakan mulai berhasil apabila anggota sudah menunjukkan keterlibatan yang lebih konsisten dan perkembangan pekerjaan dapat dipantau dengan lebih mudah.
 
-Namun, indikator tersebut masih menjadi target yang perlu diuji melalui penerapan secara langsung. Saya tidak ingin menganggap solusi berhasil sebelum terlihat adanya perubahan perilaku.
+Untuk menilai hal tersebut, saya perlu melihat beberapa bukti berikut:
 
-Saya juga perlu membedakan antara persetujuan secara lisan dan bukti bahwa anggota benar-benar menjalankan kesepakatan. Partisipasi dalam pembagian tugas dan respons "oke" merupakan bukti keterlibatan awal, tetapi belum cukup untuk membuktikan bahwa desired state sudah tercapai sepenuhnya.
+| Indikator | Bukti yang Diharapkan | Status Evidence |
+|---|---|---|
+| Pemahaman tanggung jawab | Setiap anggota mengetahui bagian pekerjaan masing-masing. | Ada bukti partisipasi dalam pembagian tugas. |
+| Persetujuan awal | Anggota memberikan respons terhadap pembagian tugas. | Ada respons "oke". |
+| Update progres | Anggota memberikan perkembangan pekerjaan secara berkala. | Masih perlu diamati secara konsisten. |
+| Penyampaian kendala | Anggota menyampaikan masalah sebelum mendekati deadline. | Belum cukup evidence. |
+| Perubahan perilaku | Anggota menunjukkan keterlibatan yang lebih konsisten. | Belum dapat dipastikan. |
+| Desired state bersama | Anggota menyampaikan kondisi ideal yang mereka inginkan. | Masih perlu digali melalui komunikasi lanjutan. |
+
+Saya membedakan antara persetujuan secara lisan dan bukti bahwa anggota benar-benar menjalankan kesepakatan.
+
+Partisipasi dalam pembagian tugas dan respons "oke" merupakan bukti keterlibatan awal, tetapi belum cukup untuk membuktikan bahwa *desired state* sudah tercapai sepenuhnya.
+
+Indikator tersebut masih menjadi target yang perlu diuji melalui penerapan secara langsung. Saya tidak ingin menganggap solusi berhasil sebelum terlihat adanya perubahan perilaku.
 
 ## 7. Response dan State Assessment
 
@@ -168,11 +300,13 @@ Namun, partisipasi tersebut belum sepenuhnya membuktikan bahwa seluruh anggota a
 
 Jika dibandingkan dengan keterlibatan mereka selama pengerjaan tugas besar OOP, terdapat perbedaan perilaku yang cukup terlihat.
 
-Akmal cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas. Fawaz masih berinteraksi dan bertanya di grup, tetapi pengerjaan revisinya cenderung mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
+- **Akmal:** cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas.
+- **Fawaz:** masih berinteraksi dan bertanya di grup, tetapi pengerjaan revisinya cenderung mendekati deadline.
+- **Davin:** sangat jarang berinteraksi dan baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
 Hal tersebut menunjukkan bahwa keterlibatan dalam pembagian tugas merupakan langkah awal yang positif, tetapi tetap perlu diikuti dengan pelaksanaan tanggung jawab masing-masing.
 
-### State Assessment
+### 7.1 State Assessment
 
 | Aspek | Hasil Penilaian |
 |---|---|
@@ -184,23 +318,23 @@ Hal tersebut menunjukkan bahwa keterlibatan dalam pembagian tugas merupakan lang
 | Evidence | Terdapat partisipasi langsung anggota dalam pembagian tugas serta persetujuan ketika dilakukan konfirmasi. Namun, konsistensi pelaksanaan tugas masih perlu diamati. |
 | State Assessment | Terdapat keterlibatan awal dari seluruh anggota, tetapi belum dapat dipastikan bahwa desired state sudah tercapai sepenuhnya. |
 
-### Analisis State
+### 7.2 Analisis State
 
 Menurut saya, solusi yang ditawarkan sudah memiliki hubungan dengan masalah yang dialami kelompok. Pembagian tugas yang jelas dan update progres berkala dapat membantu mengurangi kesulitan dalam memantau pekerjaan.
 
 Saya juga melihat bahwa keterlibatan anggota dalam mengisi pembagian tugas merupakan hal positif. Mereka tidak hanya menerima pembagian yang saya buat, tetapi ikut menentukan bagian pekerjaan yang menjadi tanggung jawab masing-masing.
 
-Namun, saya menyadari bahwa desired state yang saya sampaikan masih lebih banyak berasal dari sudut pandang saya sendiri. Walaupun anggota sudah ikut mengisi pembagian tugas dan menyetujui hasilnya, saya belum dapat memastikan bahwa mereka benar-benar menginginkan perubahan pola koordinasi yang sama.
+Namun, saya menyadari bahwa *desired state* yang saya sampaikan masih lebih banyak berasal dari sudut pandang saya sendiri.
+
+Walaupun anggota sudah ikut mengisi pembagian tugas dan menyetujui hasilnya, saya belum dapat memastikan bahwa mereka benar-benar menginginkan perubahan pola koordinasi yang sama.
 
 Karena itu, saya belum dapat menyimpulkan bahwa seluruh anggota sudah mencapai kondisi yang diharapkan.
 
-Saya belajar bahwa membangun desired state bersama membutuhkan komunikasi dua arah. Saya tidak cukup hanya menjelaskan kondisi ideal menurut saya, tetapi juga perlu mendengarkan pendapat dan kebutuhan setiap anggota.
+Saya belajar bahwa membangun *desired state* bersama membutuhkan komunikasi dua arah. Saya tidak cukup hanya menjelaskan kondisi ideal menurut saya, tetapi juga perlu mendengarkan pendapat dan kebutuhan setiap anggota.
 
 ## 8. Adaptation (Pendekatan Lanjutan)
 
 Berdasarkan respons yang saya terima, saya menyadari bahwa pendekatan selanjutnya perlu lebih berfokus pada menggali pendapat anggota, bukan hanya menyampaikan usulan.
-
-Beberapa langkah yang dapat saya lakukan adalah:
 
 ### 8.1 Menggali Pendapat Anggota
 
@@ -218,7 +352,7 @@ Tujuannya bukan membuat anggota terus-menerus mengirim pesan, tetapi memastikan 
 
 ### 8.3 Melakukan Follow-up Lebih Awal
 
-Untuk anggota yang jarang memberikan respons, saya perlu melakukan follow-up lebih awal dan tidak hanya menunggu sampai mendekati deadline.
+Untuk anggota yang jarang memberikan respons, saya perlu melakukan *follow-up* lebih awal dan tidak hanya menunggu sampai mendekati deadline.
 
 Saya juga perlu memastikan apakah pembagian tugas sudah dipahami dan apakah terdapat kendala yang membuat pekerjaan belum dimulai.
 
@@ -226,59 +360,91 @@ Saya juga perlu memastikan apakah pembagian tugas sudah dipahami dan apakah terd
 
 Setelah anggota menyetujui sistem koordinasi, saya perlu memperhatikan apakah kesepakatan tersebut benar-benar diterapkan.
 
-Jika masih ada anggota yang belum memberikan update, saya dapat mengingatkan dan menanyakan kendala yang dihadapi. Dengan begitu, saya tidak hanya berfokus pada persetujuan awal, tetapi juga pada tindakan nyata setelahnya.
+Jika masih ada anggota yang belum memberikan update, saya dapat mengingatkan dan menanyakan kendala yang dihadapi.
+
+Dengan begitu, saya tidak hanya berfokus pada persetujuan awal, tetapi juga pada tindakan nyata setelahnya.
 
 Saya juga perlu lebih terbuka terhadap masukan anggota kelompok. Apabila solusi yang saya tawarkan dianggap kurang sesuai, saya akan mencoba menyesuaikannya agar tetap dapat membantu kelompok mencapai tujuan bersama.
 
-## 9. Refleksi dan Pembelajaran
+## 9. Analisis Komunikasi
 
-Dari proses Desire-State Communication, saya belajar bahwa menawarkan solusi saja belum cukup. Saya juga perlu memahami kondisi yang ingin dicapai oleh orang lain dan memastikan bahwa solusi tersebut benar-benar sesuai dengan kebutuhan mereka.
+| Elemen | Evidence dan Analisis |
+|---|---|
+| Person & Character | Saya mengenali bahwa setiap anggota memiliki pola komunikasi dan tingkat keterlibatan yang berbeda. Saya berusaha memahami perbedaan tersebut tanpa langsung memberikan penilaian negatif kepada anggota yang jarang berkomunikasi. |
+| Objective & State | Saya dapat mengidentifikasi current state, merumuskan desired state, serta membedakan kondisi ideal menurut saya dengan kondisi yang sudah benar-benar disepakati anggota. |
+| Repertoire & Language | Saya menggunakan pendekatan yang berfokus pada masalah bersama dan manfaat solusi, bukan menyalahkan individu. Pesan diarahkan pada tanggung jawab dan kenyamanan koordinasi. |
+| Response & Adaptation | Saya memperhatikan partisipasi anggota dalam pembagian tugas dan respons mereka ketika dilakukan konfirmasi. Saya merencanakan pendekatan lanjutan untuk menggali kebutuhan masing-masing anggota. |
+| Agreement & Action | Anggota ikut mengisi pembagian tugas dan memberikan respons "oke". Namun, bukti bahwa kesepakatan dijalankan secara konsisten masih terbatas. |
+| Relationship Outcome | Saya berusaha menjaga hubungan kelompok dengan membahas masalah koordinasi secara konstruktif, bukan menjadikannya sebagai persoalan pribadi. |
 
-Dalam pengalaman tugas besar OOP, ketiga anggota kelompok ikut mengisi pembagian tugas masing-masing dan memberikan respons "oke" ketika saya memastikan apakah pembagian tugas sudah selesai. Hal tersebut menunjukkan adanya partisipasi dan persetujuan awal dari anggota kelompok.
+## 10. Refleksi dan Pembelajaran
 
-Namun, saya menyadari bahwa partisipasi dalam pembagian tugas belum tentu menunjukkan bahwa seluruh anggota akan menjalankan tanggung jawabnya secara konsisten.
+Dari proses *Desire-State Communication*, saya belajar bahwa menawarkan solusi saja belum cukup. Saya juga perlu memahami kondisi yang ingin dicapai oleh orang lain dan memastikan bahwa solusi tersebut benar-benar sesuai dengan kebutuhan mereka.
+
+Dalam pengalaman tugas besar OOP, ketiga anggota kelompok ikut mengisi pembagian tugas masing-masing dan memberikan respons "oke" ketika saya memastikan apakah pembagian tugas sudah selesai.
+
+Hal tersebut menunjukkan adanya partisipasi dan persetujuan awal dari anggota kelompok. Namun, saya menyadari bahwa partisipasi dalam pembagian tugas belum tentu menunjukkan bahwa seluruh anggota akan menjalankan tanggung jawabnya secara konsisten.
 
 Saya juga belajar bahwa setiap anggota memiliki cara kerja dan kesibukan yang berbeda. Karena itu, komunikasi yang baik harus dibangun melalui kesepakatan bersama, bukan hanya melalui instruksi atau pengingat dari satu orang.
 
 Selain itu, saya memahami bahwa keberhasilan suatu solusi perlu dilihat dari perubahan yang dapat diamati. Tidak cukup hanya merasa bahwa solusi tersebut sudah baik, tetapi perlu ada indikator yang menunjukkan bahwa kondisi kelompok benar-benar mengalami perbaikan.
 
+Hal terpenting yang saya pelajari adalah *desired state* tidak boleh hanya menjadi keinginan saya sebagai pengusul solusi. Saya perlu memberikan ruang bagi anggota lain untuk menyampaikan kondisi ideal menurut mereka sendiri.
+
 Ke depannya, saya ingin lebih aktif menggali pendapat anggota, mendengarkan kebutuhan mereka, dan memastikan bahwa kondisi yang ingin dicapai memang disepakati bersama.
 
-## 10. Penggunaan AI
+## 11. Penggunaan AI
 
-AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
+AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portofolio, bukan sebagai pengganti pengalaman komunikasi yang saya alami.
 
-AI membantu saya melihat struktur evidence yang masih kurang jelas dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
+**Peran AI:** AI berperan sebagai *reflection partner* dan *evidence checker* untuk membantu saya mengevaluasi apakah hubungan antara current state, desired state, feature, benefit, value, outcome, response, dan adaptation sudah dijelaskan secara runtut.
 
-Namun, pengalaman pengerjaan tugas besar OOP, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
+**Alasan penggunaan:** Saya menggunakan AI untuk memeriksa apakah kondisi yang saya rumuskan benar-benar didukung oleh pengalaman, apakah partisipasi anggota sudah cukup untuk menunjukkan *Desire*, serta apakah risiko dan indikator keberhasilan sudah dijelaskan secara jelas.
 
-Saya tidak menggunakan AI untuk membuat pengalaman komunikasi yang tidak saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan fakta dalam portfolio.
+**Output yang digunakan:** Saya menggunakan masukan AI untuk memperjelas perbedaan antara persetujuan awal dan keinginan yang benar-benar dimiliki target. Saya juga memperbaiki bagian *desired state* agar tidak seolah-olah seluruh anggota sudah menyepakati kondisi ideal yang saya rumuskan.
 
-## 11. Kesimpulan
+**Pemeriksaan accuracy dan authority:** AI tidak memiliki akses langsung terhadap seluruh percakapan dan proses pengerjaan tugas kelompok. Oleh karena itu, fakta mengenai Akmal, Davin, Fawaz, partisipasi pembagian tugas, dan respons "oke" tetap mengacu pada pengalaman saya sendiri. AI tidak digunakan untuk membuat dialog atau kejadian baru.
+
+**Tanggung jawab manusia:** Saya tetap bertanggung jawab memastikan isi portofolio sesuai dengan pengalaman yang benar-benar terjadi. AI hanya membantu menyusun, memeriksa, dan memperjelas refleksi.
+
+## 12. Kesimpulan
 
 Pada Week 9, saya berfokus membangun hubungan antara kondisi kelompok saat ini dengan kondisi yang ingin dicapai.
 
-Current state yang ditemukan adalah kurangnya komunikasi dan perbedaan tingkat keterlibatan anggota selama pengerjaan tugas besar OOP. Sementara itu, desired state yang ingin dicapai adalah terbentuknya koordinasi yang lebih teratur, pembagian tugas yang jelas, dan keterlibatan setiap anggota sejak awal pengerjaan.
+*Current state* yang ditemukan adalah kurangnya komunikasi dan perbedaan tingkat keterlibatan anggota selama pengerjaan tugas besar OOP. Sementara itu, *desired state* yang ingin dicapai adalah terbentuknya koordinasi yang lebih teratur, pembagian tugas yang jelas, dan keterlibatan setiap anggota sejak awal pengerjaan.
 
 Untuk mencapai kondisi tersebut, saya menawarkan sistem koordinasi sederhana melalui pembagian tugas, update progres berkala, dan penyampaian kendala sejak awal.
 
 Dalam prosesnya, Akmal, Davin, dan Fawaz ikut mengisi pembagian tugas masing-masing. Ketika saya memastikan apakah pembagian tugas sudah selesai, mereka memberikan respons "oke". Hal ini menunjukkan adanya partisipasi dan persetujuan awal dari seluruh anggota kelompok.
 
-Dari pengalaman tersebut, saya belajar bahwa membangun desired state bersama tidak cukup hanya dengan mendapatkan persetujuan atau keterlibatan awal. Saya juga perlu memastikan bahwa setiap anggota memahami tanggung jawabnya dan menjalankan kesepakatan secara konsisten.
+Dari pengalaman tersebut, saya belajar bahwa membangun *desired state* bersama tidak cukup hanya dengan mendapatkan persetujuan atau keterlibatan awal. Saya juga perlu memastikan bahwa setiap anggota memahami tanggung jawabnya dan menjalankan kesepakatan secara konsisten.
 
 Dengan demikian, solusi yang ditawarkan dapat lebih sesuai dengan kondisi kelompok dan memiliki peluang lebih besar untuk diterapkan secara berkelanjutan.
 
-## 12. Self-Assessment
+## 13. Self-Assessment
 
 | **Dimensi** | **Skor 1–4** | **Evidence singkat** |
 |---|:---:|---|
 | Person & Character | 4 | Saya berusaha menjaga komunikasi dengan anggota kelompok dan memahami perbedaan tingkat keterlibatan setiap anggota selama pengerjaan tugas besar OOP. |
-| Objective & State | 4 | Saya dapat mengidentifikasi current state, merumuskan desired state, serta membedakan persetujuan awal dengan perubahan perilaku yang nyata. |
-| Repertoire, Language & AI | 4 | Saya menyampaikan usulan melalui desire pitch yang disesuaikan dengan kebutuhan kelompok dan menggunakan AI sebagai alat bantu refleksi serta penyusunan evidence. |
+| Objective & State | 4 | Saya dapat mengidentifikasi current state, merumuskan desired state, serta membedakan kondisi ideal menurut saya dengan kondisi yang sudah benar-benar disepakati anggota. |
+| Repertoire, Language & AI | 4 | Saya menyampaikan usulan melalui desire pitch yang disesuaikan dengan kebutuhan kelompok dan menggunakan AI sebagai alat bantu refleksi serta pemeriksaan evidence. |
 | Response & Adaptation | 4 | Saya menganalisis respons Akmal, Davin, dan Fawaz serta merencanakan pendekatan lanjutan untuk menggali pendapat dan kebutuhan mereka. |
-| Agreement, Action & Relationship | 4 | Saya mengusulkan sistem koordinasi dan melibatkan anggota dalam pembagian tugas. Akmal, Davin, dan Fawaz ikut mengisi pembagian tugas serta merespons "oke" ketika saya memastikan apakah semuanya sudah selesai. |
+| Agreement, Action & Relationship | 3 | Saya melibatkan anggota dalam pembagian tugas dan mendapatkan persetujuan awal. Namun, bukti bahwa kesepakatan dijalankan secara konsisten serta bahwa seluruh anggota memiliki desired state yang sama masih terbatas. |
 
-### **Total: 20/20 — Lanjut**
+### **Total: 19/20 — Lanjut**
 
-Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengenali kondisi saat ini, merumuskan kondisi yang ingin dicapai, dan menghubungkan solusi dengan kebutuhan kelompok. Saya juga menyadari bahwa partisipasi dan persetujuan awal belum tentu menunjukkan bahwa kesepakatan akan dijalankan secara konsisten. Oleh karena itu, saya masih perlu meningkatkan kemampuan dalam menggali pendapat anggota, membangun kesepakatan bersama, dan memastikan solusi benar-benar diterapkan dalam kegiatan kelompok.
+Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengenali kondisi saat ini, merumuskan kondisi yang ingin dicapai, menghubungkan solusi dengan kebutuhan kelompok, dan menganalisis respons anggota.
 
+Namun, saya belum memberikan skor penuh pada dimensi *Agreement, Action & Relationship* karena persetujuan awal belum sepenuhnya membuktikan bahwa seluruh anggota memiliki keinginan yang sama dan menjalankan kesepakatan secara konsisten.
+
+Hal tersebut menjadi bagian yang perlu saya tingkatkan pada pengalaman komunikasi berikutnya.
+
+## Assessment Dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai

@@ -1,8 +1,9 @@
+
 ---
 title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "20"
+self_score: "19"
 assessor_score: "-"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -24,236 +25,302 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-## 1. Latar Belakang Masalah
+## 1. Konteks dan Latar Belakang Masalah
 
-Dalam pengerjaan tugas kelompok di perkuliahan, saya pernah mengalami masalah komunikasi ketika beberapa anggota kurang aktif memberikan perkembangan pekerjaan. Beberapa anggota cenderung baru mulai menunjukkan keterlibatan ketika deadline sudah dekat.
+Dalam pengerjaan tugas besar kelompok mata kuliah OOP, saya pernah mengalami tantangan dalam komunikasi dan koordinasi dengan anggota kelompok. Kelompok saya terdiri dari empat orang, yaitu saya sendiri, Akmal, Davin, dan Fawaz.
 
-Kondisi tersebut membuat koordinasi menjadi kurang efektif karena anggota lain harus mengambil inisiatif untuk menghubungi dan menanyakan perkembangan tugas. Padahal, keberhasilan kerja kelompok seharusnya menjadi tanggung jawab seluruh anggota, bukan hanya satu atau dua orang.
+Selama pengerjaan tugas, saya melihat adanya perbedaan tingkat keterlibatan anggota. Akmal cukup aktif dalam komunikasi dan pengerjaan tugas. Fawaz masih berinteraksi dalam grup serta sesekali mengajukan pertanyaan, tetapi beberapa revisinya dilakukan mendekati deadline. Sementara itu, Davin relatif jarang memberikan perkembangan dan pernah mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
-Pada tahap sebelumnya, saya sudah mengidentifikasi masalah dan menawarkan solusi berupa pembagian tugas yang jelas serta update progres secara berkala.
+Kondisi tersebut membuat saya merasa bahwa koordinasi perlu dilakukan secara lebih aktif agar setiap anggota mengetahui tanggung jawabnya dan pekerjaan tidak menumpuk menjelang pengumpulan.
 
-Namun, untuk menciptakan perubahan yang lebih baik, diperlukan kesepahaman dari seluruh anggota. Setiap orang memiliki kesibukan, kemampuan, dan cara kerja yang berbeda. Oleh karena itu, solusi yang diterapkan perlu mempertimbangkan kepentingan bersama agar dapat diterima dan dijalankan oleh semua anggota.
+Saya kemudian mengambil inisiatif untuk mengatur pembagian tugas. Dalam proses pengerjaan, saya biasanya menggunakan fitur tag all di grup untuk mengingatkan seluruh anggota mengenai pekerjaan yang perlu diselesaikan. Jika ada anggota yang belum mengerjakan bagiannya, saya akan langsung menandai anggota tersebut agar lebih jelas siapa yang perlu menindaklanjuti tugasnya.
+
+Selain itu, grup juga digunakan sebagai tempat berdiskusi ketika terdapat materi atau bagian tugas yang belum dipahami. Kami berusaha mencari jawaban bersama terlebih dahulu. Jika jawabannya belum ditemukan, kami akan menanyakan permasalahan tersebut kepada asisten dosen.
+
+Selama proses pengerjaan, tidak ada protes maupun perubahan pembagian kerja yang berarti. Koordinasi kelompok berjalan dengan baik dan setiap anggota tetap dapat menjalankan tanggung jawabnya.
+
+Pengalaman ini membuat saya memahami bahwa komunikasi kelompok bukan hanya tentang membagi tugas, tetapi juga menjaga agar setiap anggota tetap terhubung dengan tujuan bersama. Setiap anggota memiliki cara kerja dan tingkat keterlibatan yang berbeda, sehingga diperlukan pendekatan komunikasi yang sesuai dengan kondisi masing-masing.
 
 ## 2. Community Person Map
 
-Community person map digunakan untuk mengidentifikasi pihak-pihak yang terlibat dalam komunitas serta memahami peran dan kepentingan masing-masing.
+Community person map digunakan untuk memahami setiap anggota sebagai individu yang memiliki peran, kepentingan, karakter, dan pengaruh berbeda dalam kelompok.
 
-| Person | Peran | Kepentingan | Power / Pengaruh |
+| Person | Karakteristik dan Peran | Kepentingan | Power / Pengaruh |
 |---|---|---|---|
-| Saya sendiri | Anggota yang mengambil inisiatif dalam koordinasi. | Menginginkan komunikasi yang lebih teratur dan pekerjaan selesai tepat waktu. | Dapat memulai diskusi dan mengusulkan solusi. |
-| Ketua kelompok | Mengatur pembagian tugas dan koordinasi kelompok. | Memastikan seluruh pekerjaan dapat diselesaikan dengan baik. | Memiliki pengaruh dalam pengaturan koordinasi. |
-| Anggota yang kurang aktif | Bertanggung jawab terhadap bagian tugasnya. | Menyelesaikan tugas sesuai kemampuan dan kondisi masing-masing. | Memiliki kendali atas kontribusi dan perkembangan pekerjaannya. |
-| Anggota kelompok lainnya | Membantu pengerjaan dan koordinasi tugas. | Menginginkan pembagian pekerjaan yang adil dan jelas. | Dapat memberikan masukan dan mendukung kesepakatan. |
+| Saya sendiri | Anggota yang mengambil inisiatif dalam koordinasi, mengingatkan pekerjaan, dan membantu mengarahkan diskusi. | Menginginkan pekerjaan lebih terstruktur dan selesai tepat waktu. | Dapat memulai koordinasi, mengingatkan anggota, dan mengusulkan pembagian tugas. |
+| Akmal | Anggota yang cukup aktif dalam komunikasi dan pengerjaan tugas. | Menyelesaikan tanggung jawabnya dan menjaga kelancaran pengerjaan kelompok. | Dapat memberikan kontribusi dan membantu menjaga komunikasi kelompok. |
+| Davin | Anggota yang relatif jarang memberikan perkembangan dan pernah mulai mengerjakan bagiannya mendekati deadline. | Memiliki tanggung jawab atas bagian tugasnya, tetapi alasan di balik pola kerjanya tidak saya ketahui sepenuhnya. | Memiliki kendali atas waktu dan perkembangan pekerjaan yang menjadi tanggung jawabnya. |
+| Fawaz | Anggota yang masih berinteraksi dalam grup dan sesekali mengajukan pertanyaan, tetapi beberapa revisinya dilakukan mendekati deadline. | Menyelesaikan bagian tugasnya sesuai kondisi dan kemampuannya. | Dapat memberikan masukan, mengajukan pertanyaan, dan menentukan perkembangan bagian pekerjaannya. |
 
 ### Analisis Community
 
-Setiap anggota memiliki peran yang berbeda dalam kelompok. Ketua kelompok memiliki pengaruh dalam mengatur koordinasi, sedangkan setiap anggota memiliki tanggung jawab terhadap bagian pekerjaan masing-masing.
+Dari pemetaan tersebut, saya memahami bahwa kelompok tidak bisa dipandang sebagai dua pihak, yaitu anggota yang aktif dan anggota yang tidak aktif.
 
-Saya menyadari bahwa komunikasi kelompok tidak dapat berjalan dengan baik apabila hanya bergantung pada satu orang. Semua anggota perlu diberikan kesempatan untuk menyampaikan pendapat dan kondisi masing-masing.
+Setiap orang memiliki kontribusi dan cara komunikasi yang berbeda. Akmal, Davin, dan Fawaz juga tidak bisa disamakan karena perilaku mereka selama pengerjaan tugas tidak sepenuhnya sama.
 
-Oleh karena itu, pendekatan yang digunakan harus melibatkan seluruh anggota agar keputusan yang dihasilkan tidak hanya menguntungkan pihak tertentu.
+Saya sendiri mengambil peran dalam menjaga koordinasi, tetapi bukan berarti seluruh keputusan dapat ditentukan secara sepihak. Setiap anggota tetap memiliki kendali atas tanggung jawab dan pengerjaannya masing-masing.
+
+Saya juga menyadari bahwa terdapat perbedaan tingkat pengaruh dalam kelompok. Anggota yang lebih aktif berkomunikasi biasanya lebih mudah menyampaikan perkembangan, sedangkan anggota yang jarang memberikan update dapat membuat kondisi pekerjaannya lebih sulit diketahui.
+
+Oleh karena itu, penggunaan tag all dan pengingat langsung kepada anggota tertentu menjadi salah satu cara untuk menjaga komunikasi tetap berjalan. Pendekatan ini membantu mengarahkan pesan kepada seluruh kelompok maupun individu yang memang perlu menindaklanjuti pekerjaannya.
 
 ## 3. Fact, Story, Value, dan Position
 
-Untuk memahami permasalahan secara lebih menyeluruh, saya mencoba memisahkan fakta, cerita atau sudut pandang, nilai, dan posisi dari setiap pihak.
+Untuk memahami permasalahan secara lebih menyeluruh, saya mencoba memisahkan fakta yang dapat diamati dari interpretasi atau dugaan mengenai perilaku anggota.
 
 | Aspek | Penjelasan |
 |---|---|
-| Fact | Beberapa anggota kelompok kurang aktif memberikan update dan cenderung baru aktif ketika deadline sudah dekat. |
-| Story | Anggota yang kurang aktif mungkin memiliki kesibukan atau kesulitan dalam menyelesaikan tugas, sedangkan anggota lain merasa perlu terus mengingatkan perkembangan pekerjaan. |
-| Value | Tanggung jawab, komunikasi terbuka, keadilan dalam pembagian tugas, dan kerja sama. |
-| Position | Saya menginginkan update progres secara berkala, sedangkan anggota lain mungkin memiliki preferensi berbeda mengenai cara dan waktu koordinasi. |
+| Fact | Akmal cukup aktif dalam komunikasi dan pengerjaan tugas. Fawaz masih berinteraksi dan sesekali bertanya, tetapi beberapa revisinya dilakukan mendekati deadline. Davin relatif jarang memberikan perkembangan dan pernah mulai mengerjakan bagiannya sekitar dua jam sebelum deadline. Saya menggunakan tag all untuk mengingatkan pekerjaan dan tag langsung kepada anggota yang belum mengerjakan bagiannya. |
+| Story | Saya sempat melihat keterlambatan pengerjaan sebagai tanda kurangnya koordinasi. Namun, saya juga menyadari bahwa setiap anggota mungkin memiliki kesibukan atau kendala yang tidak saya ketahui. |
+| Value | Tanggung jawab, keadilan dalam pembagian pekerjaan, komunikasi terbuka, saling menghargai, kerja sama, dan keberhasilan kelompok. |
+| Position | Saya menginginkan pembagian tugas yang jelas, komunikasi yang aktif, dan penyelesaian masalah melalui diskusi. Posisi atau alasan pribadi setiap anggota mengenai cara koordinasi belum seluruhnya saya ketahui. |
 
 ### Analisis
 
-Fakta yang saya amati adalah adanya keterlambatan komunikasi dan keterlibatan beberapa anggota. Namun, saya tidak bisa langsung menyimpulkan bahwa anggota tersebut tidak memiliki tanggung jawab.
+Pemisahan tersebut penting karena fakta dan interpretasi tidak selalu sama.
 
-Ada kemungkinan mereka memiliki kondisi atau kendala yang belum disampaikan kepada anggota lainnya.
+Contohnya, saya dapat mengamati bahwa Davin mulai mengerjakan bagian tugasnya mendekati deadline. Namun, saya tidak bisa langsung menyimpulkan bahwa Davin tidak peduli terhadap kelompok. Bisa saja terdapat kondisi lain yang tidak saya ketahui.
 
-Karena itu, penting untuk membedakan fakta dengan asumsi. Dengan memahami sudut pandang setiap anggota, saya dapat menghindari kesalahpahaman dan mencari solusi yang lebih adil.
+Begitu juga dengan Fawaz. Walaupun beberapa revisinya dilakukan mendekati deadline, ia tetap menunjukkan interaksi dengan mengajukan pertanyaan dalam grup.
+
+Saya juga memahami bahwa mengingatkan anggota tidak selalu berarti menyalahkan mereka. Tag all digunakan untuk mengingatkan seluruh kelompok, sedangkan tag langsung digunakan ketika ada pekerjaan tertentu yang belum ditindaklanjuti.
+
+Dengan membedakan fakta dan asumsi, saya dapat menghindari penilaian yang terlalu cepat terhadap anggota lain. Fokus penyelesaian masalah seharusnya berada pada perbaikan koordinasi dan komunikasi, bukan menyalahkan karakter seseorang.
 
 ## 4. Community Framing
 
-Masalah komunikasi dalam kelompok dapat dilihat dari beberapa sudut pandang atau frames yang berbeda.
+Masalah komunikasi kelompok dapat dipahami melalui beberapa sudut pandang. Saya menggunakan tiga frames untuk melihat masalah secara lebih menyeluruh.
 
 ### Frame 1: Tanggung Jawab Individu
 
-Dari sudut pandang ini, setiap anggota memiliki tanggung jawab untuk menyelesaikan bagian tugasnya dan memberikan perkembangan pekerjaan.
+Frame pertama melihat masalah dari sisi tanggung jawab masing-masing anggota.
 
-Masalah komunikasi terjadi ketika anggota tidak secara aktif menyampaikan progres sehingga anggota lainnya kesulitan memantau pekerjaan.
+Setiap anggota memiliki bagian tugas yang harus diselesaikan. Ketika perkembangan pekerjaan tidak disampaikan atau pengerjaan baru dimulai mendekati deadline, anggota lain akan kesulitan mengetahui kondisi pekerjaan tersebut.
 
-Solusi yang dapat dilakukan adalah membuat pembagian tugas yang jelas dan memastikan setiap anggota memahami tanggung jawabnya.
+Dari sudut pandang ini, solusi yang relevan adalah memperjelas pembagian tugas, tanggung jawab, dan perkembangan pekerjaan setiap anggota.
+
+Penggunaan tag langsung kepada anggota yang belum mengerjakan bagiannya merupakan salah satu bentuk pengingat agar tanggung jawab tersebut tidak terlewat.
+
+Namun, frame ini memiliki keterbatasan. Jika hanya menekankan tanggung jawab individu, masalah dapat berubah menjadi saling menyalahkan tanpa memahami penyebab keterlambatan.
 
 ### Frame 2: Kerja Sama dan Solidaritas
 
-Dari sudut pandang ini, masalah komunikasi bukan hanya tanggung jawab anggota yang kurang aktif, tetapi juga menjadi tanggung jawab seluruh kelompok.
+Frame kedua melihat masalah sebagai tanggung jawab bersama.
 
-Setiap anggota perlu saling membantu ketika ada yang mengalami kesulitan. Komunikasi sebaiknya tidak hanya digunakan untuk menanyakan tugas, tetapi juga untuk mengetahui kondisi dan kendala anggota lainnya.
+Dalam kelompok, keberhasilan tugas bukan hanya ditentukan oleh anggota yang paling aktif. Setiap anggota perlu saling membantu dan memberikan ruang bagi anggota lain untuk menyampaikan kesulitan.
 
-Solusi yang dapat dilakukan adalah membangun komunikasi yang lebih terbuka dan saling mendukung.
+Hal ini terlihat ketika terdapat materi atau bagian tugas yang belum dipahami. Kami membahasnya di grup dan mencoba mencari jawaban bersama. Jika belum menemukan jawaban, kami akan menanyakan permasalahan tersebut kepada asisten dosen.
+
+Dengan demikian, grup tidak hanya berfungsi sebagai tempat membagikan tugas, tetapi juga sebagai ruang untuk saling membantu memahami permasalahan.
+
+Solusi dari frame ini adalah membangun komunikasi terbuka, saling membantu, dan tidak langsung menyalahkan anggota yang mengalami kesulitan.
 
 ### Frame 3: Manajemen Waktu dan Koordinasi
 
-Dari sudut pandang ini, kurangnya komunikasi dapat menyebabkan pekerjaan menumpuk menjelang deadline.
+Frame ketiga melihat masalah dari sisi pengelolaan waktu.
 
-Masalah tersebut dapat dikurangi dengan membuat jadwal pengerjaan dan waktu evaluasi yang jelas.
+Ketika anggota baru memberikan perkembangan mendekati deadline, kelompok memiliki waktu yang lebih sedikit untuk memeriksa dan memperbaiki hasil pekerjaan.
 
-Solusi yang dapat dilakukan adalah menentukan deadline internal dan jadwal update progres agar perkembangan tugas dapat dipantau lebih awal.
+Karena itu, koordinasi perlu dilakukan selama proses pengerjaan, bukan hanya ketika waktu pengumpulan sudah dekat.
+
+Penggunaan tag all untuk mengingatkan seluruh anggota dan tag langsung untuk anggota tertentu merupakan bentuk koordinasi yang saya lakukan agar pekerjaan tetap diperhatikan.
+
+Solusi tambahan yang dapat diterapkan adalah membuat deadline internal, jadwal update progres, dan waktu pemeriksaan sebelum pengumpulan tugas.
 
 ### Perbandingan Ketiga Frames
 
-| Frame | Fokus Utama | Solusi |
-|---|---|---|
-| Tanggung Jawab Individu | Kesadaran setiap anggota terhadap tugasnya. | Pembagian tugas yang jelas. |
-| Kerja Sama dan Solidaritas | Hubungan dan dukungan antaranggota. | Komunikasi terbuka dan saling membantu. |
-| Manajemen Waktu dan Koordinasi | Pengaturan waktu dan perkembangan pekerjaan. | Jadwal update dan deadline internal. |
+| Frame | Fokus Utama | Potensi Masalah | Solusi |
+|---|---|---|---|
+| Tanggung Jawab Individu | Tanggung jawab setiap anggota. | Anggota saling menyalahkan. | Pembagian tugas dan pengingat yang jelas. |
+| Kerja Sama dan Solidaritas | Hubungan dan dukungan antaranggota. | Kurangnya keterbukaan mengenai kendala. | Diskusi terbuka dan saling membantu. |
+| Manajemen Waktu dan Koordinasi | Pengaturan waktu dan perkembangan tugas. | Pekerjaan menumpuk menjelang deadline. | Pengingat, update progres, dan deadline internal. |
 
-Menurut saya, ketiga frames tersebut saling melengkapi. Masalah komunikasi tidak cukup diselesaikan hanya dengan menuntut tanggung jawab individu, tetapi juga perlu memperhatikan hubungan antaranggota dan pengelolaan waktu.
+Menurut saya, ketiga frames tersebut saling melengkapi. Masalah komunikasi tidak cukup diselesaikan hanya dengan meningkatkan tanggung jawab individu. Kelompok juga perlu menjaga hubungan dan mengatur waktu pengerjaan dengan lebih baik.
 
 ## 5. Options dan Trade-offs
 
-Setelah melihat masalah dari beberapa sudut pandang, terdapat beberapa pilihan solusi yang dapat dipertimbangkan bersama.
+Setelah memahami masalah melalui tiga frames, saya mengidentifikasi lima pilihan solusi yang dapat dipertimbangkan oleh kelompok.
 
 | Option | Keuntungan | Trade-off |
 |---|---|---|
-| 1. Membuat pembagian tugas yang jelas. | Setiap anggota mengetahui tanggung jawabnya. | Membutuhkan diskusi di awal pengerjaan. |
-| 2. Mengadakan update progres secara berkala. | Perkembangan pekerjaan lebih mudah dipantau. | Membutuhkan kedisiplinan setiap anggota. |
-| 3. Membuat deadline internal. | Memberikan waktu tambahan untuk mengevaluasi pekerjaan. | Anggota harus menyelesaikan tugas lebih awal. |
-| 4. Melakukan diskusi singkat secara rutin. | Kendala dapat diketahui dan dibahas bersama. | Membutuhkan waktu tambahan. |
-| 5. Membuat sistem komunikasi terbuka. | Anggota lebih mudah menyampaikan pendapat dan kesulitan. | Membutuhkan keterbukaan dan partisipasi semua anggota. |
+| 1. Pembagian tugas yang jelas | Setiap anggota memahami tanggung jawabnya. | Membutuhkan pembahasan dan pembagian pekerjaan sejak awal. |
+| 2. Pengingat melalui grup | Seluruh anggota dapat mengetahui pekerjaan yang perlu diselesaikan. | Jika terlalu sering, pengingat dapat terasa mengganggu. |
+| 3. Update progres secara berkala | Perkembangan tugas lebih mudah dipantau. | Membutuhkan kedisiplinan dan waktu untuk memberikan update. |
+| 4. Diskusi ketika terdapat kendala | Masalah dapat diketahui dan dibahas bersama. | Membutuhkan waktu dan kesediaan anggota untuk berdiskusi. |
+| 5. Konsultasi kepada asisten dosen | Kelompok dapat memperoleh penjelasan ketika jawaban belum ditemukan. | Membutuhkan usaha untuk memahami masalah dan menyusun pertanyaan yang jelas. |
 
-### Options yang Dipilih
+### Analisis Options
 
-Menurut saya, pilihan yang paling memungkinkan adalah menggabungkan pembagian tugas yang jelas, update progres berkala, dan deadline internal.
+Setiap pilihan memiliki kelebihan dan kekurangan. Karena itu, solusi tidak seharusnya dipilih hanya berdasarkan kemudahan bagi satu anggota.
 
-Ketiga solusi tersebut dapat diterapkan tanpa membutuhkan aplikasi khusus atau sistem yang rumit. Kelompok cukup memanfaatkan media komunikasi yang sudah biasa digunakan.
+Pembagian tugas yang jelas merupakan langkah dasar karena setiap orang perlu mengetahui tanggung jawabnya. Pengingat melalui grup membantu menjaga agar pekerjaan tidak terlewat, sedangkan update progres dapat membantu kelompok mengetahui perkembangan lebih awal.
 
-Selain itu, komunikasi terbuka tetap perlu dijaga agar setiap anggota dapat menyampaikan kendala tanpa merasa takut disalahkan.
+Diskusi juga menjadi pilihan penting karena tidak semua masalah dapat diselesaikan melalui pengingat. Ketika anggota mengalami kesulitan memahami materi atau bagian tugas, pembahasan bersama dapat membantu menemukan jawaban.
+
+Jika kelompok belum berhasil menemukan solusi, konsultasi kepada asisten dosen dapat menjadi langkah berikutnya.
+
+Menurut saya, kombinasi pilihan tersebut lebih efektif dibandingkan hanya mengandalkan satu metode komunikasi. Pengingat membantu menjaga tanggung jawab, sedangkan diskusi dan konsultasi membantu menyelesaikan masalah yang berkaitan dengan pemahaman tugas.
 
 ## 6. Deliberation dan Sufficient Agreement
 
 ### Pendekatan Deliberation
 
-Dalam mencapai keputusan bersama, saya ingin menggunakan pendekatan diskusi yang memberikan kesempatan kepada setiap anggota untuk menyampaikan pendapat.
+Deliberation merupakan proses mempertimbangkan berbagai pilihan dengan memperhatikan kepentingan dan sudut pandang setiap pihak sebelum menentukan langkah bersama.
 
-Saya tidak ingin langsung menentukan aturan secara sepihak karena setiap anggota memiliki kesibukan dan cara kerja yang berbeda.
+Dalam pengalaman kelompok OOP, proses komunikasi tidak hanya dilakukan melalui pembagian tugas. Grup juga digunakan untuk membahas hal-hal yang belum dipahami selama pengerjaan.
 
-Beberapa hal yang perlu dibahas bersama adalah:
+Ketika terdapat bagian tugas atau materi yang belum dipahami, kami membahasnya di grup dan mencoba menemukan jawabannya bersama. Jika belum menemukan jawaban, kami akan menanyakan permasalahan tersebut kepada asisten dosen.
 
-1. Pembagian tugas yang sesuai dengan kemampuan setiap anggota.
-2. Waktu update progres yang tidak terlalu membebani.
-3. Penentuan deadline internal sebelum deadline sebenarnya.
-4. Cara menyampaikan kendala selama pengerjaan tugas.
-5. Bentuk bantuan yang dapat diberikan ketika ada anggota mengalami kesulitan.
+Selain itu, saya menggunakan tag all untuk mengingatkan seluruh anggota mengenai pekerjaan yang perlu diselesaikan. Jika ada anggota yang belum mengerjakan bagiannya, saya akan menandai orang tersebut secara langsung agar tanggung jawabnya lebih jelas.
 
-Dengan diskusi tersebut, setiap anggota diharapkan dapat memahami alasan di balik solusi yang ditawarkan dan ikut menentukan kesepakatan.
+Dari proses tersebut, saya melihat bahwa komunikasi kelompok memiliki beberapa tujuan yang berbeda:
+
+1. Memastikan setiap anggota mengetahui pembagian tugas dan tanggung jawabnya.
+2. Mengingatkan anggota agar pekerjaan tidak terlewat.
+3. Memberikan kesempatan kepada anggota untuk bertanya ketika terdapat hal yang belum dipahami.
+4. Mencari jawaban bersama sebelum meminta bantuan pihak lain.
+5. Menghubungi asisten dosen ketika kelompok belum menemukan jawaban.
+
+Proses tersebut menunjukkan bahwa penyelesaian masalah tidak hanya bergantung pada satu orang. Anggota kelompok dapat berpartisipasi melalui diskusi, pertanyaan, dan pengerjaan bagian masing-masing.
+
+Saya juga memahami bahwa deliberation bukan sekadar menyampaikan pendapat. Proses ini membutuhkan pertimbangan terhadap berbagai pilihan dan kesediaan untuk mencari solusi yang dapat dijalankan bersama.
 
 ### Sufficient Agreement
 
-Menurut saya, kesepakatan tidak harus membuat seluruh anggota memiliki pendapat yang sama mengenai setiap hal.
+Sufficient agreement berarti kesepakatan yang cukup untuk membuat kelompok dapat bergerak menuju tujuan bersama, meskipun belum tentu semua anggota memiliki pandangan yang sama terhadap setiap hal.
 
-Hal yang lebih penting adalah seluruh anggota memahami tujuan bersama dan bersedia menjalankan aturan dasar yang telah disepakati.
+Dalam pengalaman saya, terdapat beberapa bentuk koordinasi yang benar-benar dijalankan.
 
-Rancangan kesepakatan yang dapat diterapkan adalah:
-
-| Agreement | Penanggung Jawab | Waktu |
+| Aspek | Kondisi | Penjelasan |
 |---|---|---|
-| Menentukan pembagian tugas yang jelas. | Ketua kelompok dan seluruh anggota. | Awal pengerjaan. |
-| Memberikan update perkembangan pekerjaan. | Setiap anggota. | Secara berkala sesuai kesepakatan. |
-| Menyampaikan kendala sejak awal. | Anggota yang mengalami kendala. | Ketika kendala ditemukan. |
-| Menyelesaikan tugas sebelum deadline internal. | Setiap anggota. | Sebelum deadline pengumpulan. |
-| Memeriksa hasil pekerjaan bersama. | Seluruh anggota. | Sebelum pengumpulan tugas. |
+| Pembagian tugas | Dilakukan | Setiap anggota mengisi bagian tugas yang menjadi tanggung jawabnya. |
+| Pengingat pekerjaan | Dilakukan | Saya menggunakan tag all dan tag langsung kepada anggota yang belum mengerjakan bagiannya. |
+| Diskusi permasalahan | Dilakukan | Kami membahas materi atau bagian tugas yang belum dipahami melalui grup. |
+| Pencarian solusi | Dilakukan | Kami mencoba mencari jawaban bersama sebelum bertanya kepada asisten dosen. |
+| Konsultasi | Dilakukan ketika diperlukan | Jika jawaban belum ditemukan, kami menanyakan permasalahan kepada asisten dosen. |
+| Perubahan pembagian kerja | Tidak diperlukan selama proses yang dibahas | Tidak ada protes maupun perubahan pembagian kerja yang berarti. |
 
-Kesepakatan tersebut merupakan rancangan yang dapat dibahas dan disesuaikan bersama. Saya ingin memastikan bahwa aturan yang dibuat realistis dan tidak memberatkan salah satu anggota.
+Selama pengerjaan, tidak ada protes terhadap cara koordinasi yang dilakukan dan tidak ada perubahan pembagian kerja yang berarti. Koordinasi kelompok berjalan dengan baik.
+
+Namun, saya tidak menganggap tidak adanya protes sebagai bukti bahwa setiap anggota menyetujui semua detail aturan secara eksplisit. Hal yang dapat saya simpulkan adalah bahwa pembagian tugas dan pola koordinasi yang dijalankan dapat digunakan untuk melanjutkan pekerjaan kelompok.
+
+Menurut saya, sufficient agreement tidak harus berarti semua anggota selalu memiliki pendapat yang sama. Yang lebih penting adalah adanya pemahaman terhadap tanggung jawab, komunikasi ketika terdapat masalah, dan kemampuan untuk tetap bergerak menuju tujuan bersama.
 
 ## 7. Safeguard (Menjaga Kesepakatan)
 
-Agar kesepakatan dapat berjalan dengan baik, diperlukan beberapa langkah untuk menjaga kenyamanan dan keadilan bagi seluruh anggota.
+Safeguard merupakan langkah untuk memastikan bahwa kesepakatan dapat dijalankan tanpa merugikan atau memberikan tekanan berlebihan kepada salah satu anggota.
 
-Beberapa safeguard yang dapat diterapkan adalah:
+Berdasarkan pengalaman koordinasi kelompok, beberapa safeguard yang dapat diterapkan adalah:
 
-1. Tidak menyalahkan anggota secara langsung ketika mengalami keterlambatan.
-2. Memberikan kesempatan kepada anggota untuk menjelaskan kendala yang dihadapi.
-3. Menyesuaikan pembagian tugas apabila terdapat anggota yang mengalami kesulitan.
-4. Menentukan jadwal koordinasi berdasarkan kesepakatan bersama.
-5. Memastikan setiap anggota mendapatkan kesempatan yang sama untuk menyampaikan pendapat.
+1. **Mengingatkan tanpa menyalahkan.** Ketika terdapat pekerjaan yang belum dikerjakan, pengingat sebaiknya berfokus pada tugas yang perlu diselesaikan, bukan menyerang pribadi anggota.
+2. **Memberikan kesempatan menjelaskan kendala.** Setiap anggota perlu memiliki ruang untuk menyampaikan kesulitan yang dihadapi.
+3. **Menjaga pembagian tugas tetap jelas.** Setiap anggota perlu mengetahui tanggung jawabnya agar tidak terjadi kesalahpahaman.
+4. **Memberikan ruang untuk bertanya.** Anggota yang belum memahami materi atau tugas perlu merasa nyaman untuk menyampaikan pertanyaan.
+5. **Menggunakan bantuan asisten dosen secara tepat.** Jika kelompok belum menemukan jawaban, konsultasi dapat dilakukan agar permasalahan tidak terus berlarut-larut.
+6. **Menyesuaikan cara koordinasi jika diperlukan.** Pengingat dan diskusi perlu dilakukan secara wajar agar tidak mengganggu anggota lain.
 
-Menurut saya, safeguard penting agar sistem koordinasi tidak berubah menjadi aturan yang terlalu kaku. Tujuannya adalah membantu seluruh anggota bekerja lebih baik, bukan memberikan tekanan tambahan.
+Menurut saya, safeguard penting agar sistem koordinasi tidak berubah menjadi aturan yang terlalu kaku. Tujuannya adalah menjaga tanggung jawab sekaligus hubungan antaranggota.
 
 ## 8. Collective Action dan Review Plan
 
 ### Collective Action
 
-Setelah mencapai kesepakatan, langkah selanjutnya adalah menerapkannya dalam pengerjaan tugas kelompok.
+Collective action merupakan tindakan bersama yang dilakukan untuk mencapai tujuan komunitas.
 
-Rencana tindakan yang dapat dilakukan adalah:
+Dalam pengalaman kelompok OOP, tindakan yang benar-benar dilakukan tidak hanya berupa pembagian tugas, tetapi juga koordinasi selama proses pengerjaan.
+
+Beberapa tindakan nyata yang dilakukan adalah:
 
 | Tahap | Tindakan | Penanggung Jawab |
 |---|---|---|
-| 1 | Mendiskusikan masalah komunikasi dan kebutuhan kelompok. | Seluruh anggota. |
-| 2 | Menentukan pembagian tugas. | Ketua kelompok dan seluruh anggota. |
-| 3 | Menyepakati jadwal update progres. | Seluruh anggota. |
-| 4 | Memberikan perkembangan pekerjaan secara berkala. | Setiap anggota. |
-| 5 | Melakukan pemeriksaan dan evaluasi pekerjaan. | Seluruh anggota. |
+| 1 | Membuat pembagian tugas agar setiap anggota mengetahui tanggung jawabnya. | Saya dan seluruh anggota. |
+| 2 | Mengingatkan seluruh anggota melalui tag all ketika terdapat pekerjaan yang perlu diperhatikan. | Saya. |
+| 3 | Menandai anggota secara langsung ketika bagian tugasnya belum dikerjakan. | Saya. |
+| 4 | Membahas materi atau bagian tugas yang belum dipahami melalui grup. | Seluruh anggota yang terlibat dalam diskusi. |
+| 5 | Mencoba mencari jawaban bersama sebelum meminta bantuan. | Anggota kelompok. |
+| 6 | Menanyakan permasalahan kepada asisten dosen jika jawaban belum ditemukan. | Kelompok. |
+| 7 | Melanjutkan pengerjaan berdasarkan pembagian tugas dan hasil koordinasi. | Seluruh anggota. |
+
+Tindakan tersebut memperlihatkan bahwa koordinasi kelompok berlangsung melalui beberapa tahapan. Pengingat digunakan untuk menjaga tanggung jawab, diskusi digunakan untuk menyelesaikan masalah, dan konsultasi kepada asisten dosen menjadi alternatif ketika kelompok belum menemukan jawaban.
+
+Saya menyadari bahwa keberhasilan collective action tidak hanya ditentukan oleh banyaknya pesan dalam grup, tetapi juga oleh apakah komunikasi tersebut membantu anggota menjalankan tanggung jawab dan menyelesaikan permasalahan.
 
 ### Review Plan
 
-Untuk mengetahui apakah kesepakatan berjalan dengan baik, saya akan memperhatikan beberapa indikator berikut:
+Untuk mengetahui apakah sistem koordinasi dapat berjalan dengan baik, saya menyusun beberapa indikator evaluasi.
 
-| Indikator | Hal yang Dievaluasi |
-|---|---|
-| Partisipasi | Apakah setiap anggota terlibat dalam pengerjaan tugas? |
-| Komunikasi | Apakah update progres diberikan secara berkala? |
-| Tanggung Jawab | Apakah setiap anggota menyelesaikan bagian tugasnya? |
-| Koordinasi | Apakah kendala dapat diketahui lebih awal? |
-| Hasil | Apakah pekerjaan dapat diselesaikan lebih terencana? |
+| Indikator | Hal yang Dievaluasi | Tanda Keberhasilan |
+|---|---|---|
+| Partisipasi | Apakah setiap anggota mengerjakan bagian tugasnya? | Setiap anggota menjalankan tanggung jawab masing-masing. |
+| Komunikasi | Apakah pengingat dan update pekerjaan berjalan dengan baik? | Perkembangan tugas lebih mudah diketahui. |
+| Tanggung Jawab | Apakah setiap anggota menyelesaikan bagian tugasnya? | Tidak ada bagian tugas yang terabaikan. |
+| Pemahaman | Apakah anggota dapat bertanya ketika belum memahami materi atau tugas? | Permasalahan dapat dibahas dan dicari jawabannya. |
+| Penyelesaian Masalah | Apakah kelompok dapat mencari solusi sebelum meminta bantuan? | Diskusi membantu menemukan jawaban atau memperjelas pertanyaan. |
+| Koordinasi | Apakah pembagian tugas tetap berjalan tanpa konflik berarti? | Pengerjaan dapat dilanjutkan tanpa perubahan pembagian yang tidak diperlukan. |
+| Hubungan Kelompok | Apakah anggota dapat berkomunikasi dan menyampaikan kendala dengan nyaman? | Diskusi tetap terbuka dan tidak saling menyalahkan. |
 
-Evaluasi dilakukan setelah proses pengerjaan tugas selesai. Jika masih terdapat masalah, kelompok dapat membahas kembali bagian yang perlu diperbaiki untuk pengerjaan berikutnya.
+Selama pengerjaan tugas yang saya ceritakan, koordinasi kelompok berjalan dengan baik dan tidak terdapat protes maupun perubahan pembagian kerja yang berarti.
+
+Untuk pengerjaan berikutnya, indikator tersebut dapat digunakan sebagai bahan evaluasi. Jika pengingat terlalu sering, cara komunikasi dapat disesuaikan. Jika terdapat materi yang sulit dipahami, kelompok dapat membahasnya terlebih dahulu sebelum berkonsultasi kepada asisten dosen.
+
+Dengan demikian, sistem koordinasi dapat terus diperbaiki berdasarkan kebutuhan kelompok, bukan hanya mengikuti aturan yang kaku.
 
 ## 9. Refleksi dan Pembelajaran
 
-Dari Community Communication Challenge, saya belajar bahwa membangun kesepakatan dalam sebuah komunitas membutuhkan pemahaman terhadap berbagai sudut pandang.
+Dari Community Communication Challenge, saya belajar bahwa membangun komunikasi dalam komunitas membutuhkan pemahaman terhadap setiap individu, bukan hanya melihat kelompok berdasarkan siapa yang aktif dan siapa yang kurang aktif.
 
-Saya menyadari bahwa setiap anggota memiliki kondisi, kepentingan, dan cara kerja yang berbeda. Oleh karena itu, solusi yang baik harus mempertimbangkan kebutuhan bersama, bukan hanya berdasarkan pendapat satu orang.
+Sebelumnya, saya lebih berfokus pada bagaimana pekerjaan dapat selesai tepat waktu. Namun, selama proses pengerjaan OOP, saya menyadari bahwa koordinasi juga membutuhkan pengingat, diskusi, dan penyelesaian masalah bersama.
 
-Saya juga belajar bahwa komunikasi yang efektif bukan hanya tentang menyampaikan pendapat, tetapi juga mendengarkan, memahami perbedaan, dan mencari jalan tengah.
+Saya belajar bahwa setiap metode komunikasi memiliki fungsi yang berbeda. Tag all dapat digunakan untuk mengingatkan seluruh kelompok, sedangkan tag langsung membantu memperjelas siapa yang perlu menindaklanjuti pekerjaan tertentu. Di sisi lain, diskusi memberikan ruang untuk saling membantu memahami materi dan tugas.
 
-Ke depannya, saya ingin lebih terbuka terhadap pendapat anggota lain dan berusaha membangun kesepakatan yang dapat dijalankan secara bersama-sama.
+Saya juga memahami bahwa ketika kelompok belum menemukan jawaban, meminta bantuan asisten dosen bukan berarti kelompok gagal menyelesaikan masalah. Justru, mengetahui kapan perlu mencari bantuan merupakan bagian dari proses kerja sama yang baik.
+
+Hal penting lainnya adalah tidak adanya protes bukan berarti semua anggota selalu memiliki pemikiran yang sama. Namun, koordinasi yang berjalan baik menunjukkan bahwa kelompok dapat melanjutkan pekerjaan tanpa konflik atau perubahan pembagian tugas yang berarti.
+
+Ke depannya, saya ingin meningkatkan kemampuan dalam memfasilitasi diskusi agar seluruh anggota memiliki kesempatan untuk menyampaikan pendapat dan kendala. Saya juga ingin memastikan bahwa koordinasi tidak hanya berfokus pada penyelesaian tugas, tetapi tetap menjaga hubungan dan kenyamanan setiap anggota.
 
 ## 10. Penggunaan AI
 
 AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
 
-AI membantu saya memeriksa struktur pembahasan, memperjelas hubungan antara community person map, fact/story/value/position, framing, deliberation, agreement, dan collective action.
+AI membantu saya memeriksa struktur pembahasan, memperjelas hubungan antara community person map, fact/story/value/position, framing, deliberation, sufficient agreement, safeguard, collective action, dan review plan.
 
-AI juga membantu mengidentifikasi bagian yang masih berupa rancangan solusi agar tidak dituliskan seolah-olah sudah menjadi kesepakatan atau tindakan yang benar-benar dilakukan.
+AI juga membantu saya mengembangkan analisis dari pengalaman koordinasi kelompok, khususnya dalam memahami fungsi pengingat, diskusi, pencarian solusi, dan konsultasi kepada asisten dosen.
 
-Namun, pengalaman mengenai masalah komunikasi dalam kelompok dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri. Saya tidak menggunakan AI untuk membuat kejadian atau bukti komunikasi yang tidak saya alami.
+Selain itu, AI membantu membedakan tindakan yang benar-benar dilakukan dengan rekomendasi yang dapat diterapkan pada pengerjaan berikutnya.
+
+Namun, pengalaman mengenai koordinasi kelompok, pembagian tugas, pengingat melalui grup, diskusi, dan konsultasi kepada asisten dosen tetap berasal dari pengalaman saya sendiri. AI hanya digunakan untuk membantu menyusun dan mengevaluasi pembahasan, bukan untuk membuat kejadian atau respons yang tidak saya alami.
 
 ## 11. Kesimpulan
 
-Pada Week 12, saya berfokus membangun komunikasi dalam komunitas kelompok dengan mempertimbangkan perbedaan kepentingan, sudut pandang, dan pengaruh setiap anggota.
+Pada Week 12, saya mempelajari bagaimana membangun komunikasi dalam komunitas dengan mempertimbangkan perbedaan karakter, kepentingan, pengaruh, dan cara kerja setiap anggota.
 
-Masalah kurangnya komunikasi dapat dilihat dari tiga sudut pandang, yaitu tanggung jawab individu, kerja sama dan solidaritas, serta manajemen waktu dan koordinasi.
+Melalui pengalaman kelompok OOP, saya memahami bahwa masalah koordinasi tidak cukup diselesaikan dengan membagi tugas. Diperlukan komunikasi yang berkelanjutan melalui pengingat, diskusi, pencarian solusi, dan konsultasi ketika kelompok mengalami kesulitan.
 
-Dari berbagai pilihan solusi yang tersedia, saya mengusulkan pembagian tugas yang jelas, update progres berkala, dan deadline internal sebagai langkah yang dapat diterapkan bersama.
+Saya juga belajar bahwa setiap pilihan komunikasi memiliki fungsi dan konsekuensi. Pengingat membantu menjaga tanggung jawab, diskusi membantu memahami permasalahan, sedangkan konsultasi kepada asisten dosen dapat membantu ketika kelompok belum menemukan jawaban.
 
-Saya menyadari bahwa keberhasilan kesepakatan tidak hanya ditentukan oleh keputusan yang dibuat, tetapi juga oleh keterlibatan, komitmen, dan kesediaan seluruh anggota untuk menjalankannya.
+Pengalaman ini menunjukkan bahwa koordinasi yang baik membutuhkan partisipasi seluruh anggota dan kemampuan untuk menyesuaikan cara komunikasi dengan kebutuhan kelompok.
+
+Hal terpenting yang saya pelajari adalah bahwa keberhasilan komunikasi komunitas bukan hanya tentang mencapai tujuan bersama, tetapi juga menjaga agar setiap anggota tetap memiliki kesempatan untuk berpartisipasi, menyampaikan kendala, dan menjalankan tanggung jawabnya.
 
 ## 12. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | Mengidentifikasi peran, kepentingan, dan pengaruh berbagai pihak dalam kelompok. |
-| Objective & State | 4 | Memisahkan fakta, asumsi, nilai, dan posisi untuk memahami kondisi serta sudut pandang anggota. |
-| Repertoire, Language & AI | 4 | Menggunakan tiga framing, lima pilihan solusi, dan AI sebagai alat bantu penyusunan serta evaluasi portfolio. |
-| Response & Adaptation | 4 | Mempertimbangkan perbedaan pendapat dan menyiapkan alternatif solusi yang dapat disesuaikan dengan kondisi anggota. |
-| Agreement, Action & Relationship | 4 | Menyusun rancangan kesepakatan, safeguard, collective action, dan indikator evaluasi yang melibatkan seluruh anggota. |
+| Person & Character | 4 | Memetakan empat individu dalam kelompok dengan karakteristik, peran, kepentingan, dan tingkat pengaruh yang berbeda. |
+| Objective & State | 4 | Memisahkan fakta, interpretasi, nilai, dan posisi serta memahami perbedaan kondisi komunikasi dan keterlibatan anggota. |
+| Repertoire, Language & AI | 4 | Menggunakan tiga frames, lima options, pengingat melalui tag, diskusi, konsultasi kepada asisten dosen, serta AI sebagai alat evaluasi. |
+| Response & Adaptation | 3 | Menyesuaikan komunikasi melalui tag all, pengingat langsung, diskusi, dan konsultasi sesuai kebutuhan permasalahan. |
+| Agreement, Action & Relationship | 4 | Menjalankan pembagian tugas, pengingat, diskusi, pencarian solusi, konsultasi, serta menjaga koordinasi tanpa protes atau perubahan pembagian kerja yang berarti. |
 
-**Total Skor: 20/20 — Lanjut**
+**Total Skor: 19/20 — Lanjut**
 
 ### Refleksi Self-Assessment
 
-Saya menilai bahwa saya sudah mampu melihat masalah komunikasi kelompok dari beberapa sudut pandang dan menyusun pilihan solusi yang mempertimbangkan kepentingan bersama.
+Saya menilai bahwa saya sudah mampu memahami masalah komunikasi kelompok melalui berbagai sudut pandang dan menerapkan beberapa cara komunikasi untuk menjaga koordinasi.
 
-Namun, saya masih perlu meningkatkan kemampuan dalam memfasilitasi diskusi secara langsung agar setiap anggota benar-benar memiliki kesempatan menyampaikan pendapat. Saya juga perlu memastikan bahwa rancangan kesepakatan dapat diterapkan dan dievaluasi berdasarkan tindakan nyata, bukan hanya berdasarkan rencana yang sudah dibuat.
+Kekuatan saya adalah mengambil inisiatif dalam mengingatkan anggota, memperjelas tanggung jawab, serta menjaga agar permasalahan yang muncul dapat dibahas bersama. Saya juga memahami bahwa komunikasi tidak selalu harus dilakukan dengan cara yang sama, tetapi perlu disesuaikan dengan kebutuhan situasi.
+
+Namun, saya masih perlu meningkatkan kemampuan dalam memfasilitasi deliberation agar setiap anggota tidak hanya menerima informasi, tetapi juga memiliki kesempatan lebih besar untuk menyampaikan pendapat dan ikut menentukan keputusan.
+
+Prioritas perbaikan saya adalah mengembangkan diskusi yang lebih partisipatif, sehingga kesepakatan kelompok tidak hanya terbentuk melalui pembagian tugas dan respons singkat, tetapi juga melalui pertimbangan bersama terhadap kebutuhan dan pendapat setiap anggota.

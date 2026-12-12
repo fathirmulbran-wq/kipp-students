@@ -1,8 +1,9 @@
+
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Siap dinilai"
-self_score: "20"
+self_score: "19"
 assessor_score: "-"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -10,9 +11,13 @@ categories: [Negotiation, Stakeholder]
 
 # Multi-Person Negotiation Challenge
 
+[Negotiation](https://florycasta.github.io/kipp-students/portfolio/index.html#category=Negotiation)
+
+[Stakeholder](https://florycasta.github.io/kipp-students/portfolio/index.html#category=Stakeholder)
+
 ## Kompetensi Target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Memfasilitasi beberapa person dengan objective, constraint, authority, dan state yang berbeda.
 
 ## Evidence Wajib
 
@@ -20,40 +25,42 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-## 1. Latar Belakang Masalah
+## 1. Latar Belakang dan Konteks Masalah
 
-Dalam pengerjaan tugas besar OOP, saya pernah mengalami kendala ketika beberapa anggota kelompok kurang aktif dalam berkomunikasi. Hal ini membuat koordinasi menjadi kurang efektif karena terkadang perkembangan pekerjaan baru terlihat ketika deadline sudah dekat.
+Dalam pengerjaan tugas besar OOP, saya pernah mengalami kendala koordinasi karena tingkat keterlibatan setiap anggota kelompok berbeda-beda. Ada anggota yang cukup aktif dalam berkomunikasi, tetapi ada juga yang cenderung baru mengerjakan bagiannya ketika deadline sudah dekat.
 
-Pada tahap sebelumnya, saya telah mencoba memperbaiki kondisi tersebut dengan menginisiasi pembagian tugas yang lebih jelas dan melakukan pengecekan progres setiap anggota. Cara tersebut cukup membantu karena setiap anggota akhirnya mengerjakan bagian sesuai tanggung jawabnya masing-masing.
+Pada tahap sebelumnya, saya telah mencoba mengatasi masalah tersebut dengan menginisiasi pembagian tugas yang lebih jelas dan melakukan pengecekan progres. Cara tersebut membantu membuat tanggung jawab setiap anggota menjadi lebih terarah.
 
-Namun, saya menyadari bahwa pembagian tugas juga perlu mempertimbangkan keinginan dan kemampuan setiap anggota. Jika pembagian pekerjaan hanya ditentukan oleh satu orang, belum tentu semua anggota merasa nyaman dengan tanggung jawab yang diberikan.
+Namun, saya menyadari bahwa pembagian tugas tidak seharusnya hanya ditentukan oleh satu orang. Setiap anggota memiliki kemampuan, kesibukan, dan pertimbangan masing-masing. Jika pembagian pekerjaan dilakukan secara sepihak, belum tentu semua anggota merasa nyaman dengan tanggung jawab yang diberikan.
 
-Oleh karena itu, saya mencoba menggunakan pendekatan yang lebih terbuka. Saya menyediakan beberapa pilihan bagian pekerjaan, kemudian membiarkan setiap anggota memilih sendiri bagian yang ingin mereka kerjakan.
+Karena itu, saya mencoba menggunakan pendekatan negosiasi yang lebih terbuka. Saya menyediakan beberapa pilihan bagian pekerjaan, kemudian memberikan kesempatan kepada Akmal, Davin, dan Fawaz untuk memilih bagian yang ingin mereka kerjakan.
 
-Dengan cara ini, saya berharap pembagian tugas dapat terasa lebih adil dan setiap anggota memiliki tanggung jawab terhadap pilihan yang telah diambil.
+Tujuan saya bukan hanya membagi pekerjaan, tetapi juga melibatkan seluruh anggota dalam proses pengambilan keputusan agar setiap orang memiliki tanggung jawab terhadap bagian yang dipilihnya.
 
 ## 2. Stakeholder Person Map
 
-Stakeholder person map digunakan untuk memahami pihak-pihak yang terlibat, termasuk tujuan, hambatan, dan wewenang masing-masing.
+Stakeholder person map digunakan untuk memahami pihak-pihak yang terlibat, termasuk tujuan, hambatan, wewenang, dan kondisi masing-masing.
 
 | Stakeholder | Objective | Constraint | Authority | Current State |
 |---|---|---|---|---|
-| Saya sendiri | Menginginkan koordinasi yang lebih teratur dan pembagian tugas yang adil. | Tidak dapat mengatur seluruh aktivitas anggota secara langsung. | Dapat menginisiasi komunikasi dan menyediakan pilihan pembagian tugas. | Problem Aware dan Action |
-| Akmal | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki tanggung jawab dan aktivitas masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Action |
-| Davin | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki tanggung jawab dan aktivitas masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Action |
-| Fawaz | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki tanggung jawab dan aktivitas masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Action |
+| Saya sendiri | Menginginkan koordinasi yang lebih teratur dan pembagian tugas yang adil. | Tidak dapat mengatur seluruh aktivitas anggota secara langsung. | Dapat menginisiasi komunikasi dan menyediakan pilihan pekerjaan. | Problem Aware dan Action |
+| Akmal | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki aktivitas dan tanggung jawab masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Action |
+| Davin | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki aktivitas dan tanggung jawab masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Action |
+| Fawaz | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki aktivitas dan tanggung jawab masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Action |
 
 ### Analisis Stakeholder
 
-Setiap anggota memiliki peran dan tanggung jawab yang berbeda dalam pengerjaan tugas kelompok.
+Setiap anggota memiliki peran dan tanggung jawab yang berbeda dalam pengerjaan tugas besar OOP.
 
-Saya berperan sebagai pihak yang menginisiasi pembagian tugas dan menyediakan beberapa pilihan pekerjaan. Sementara itu, Akmal, Davin, dan Fawaz memiliki kebebasan untuk menentukan bagian yang ingin mereka kerjakan.
+Saya berperan sebagai pihak yang menginisiasi pembagian tugas dan menyediakan beberapa pilihan pekerjaan. Sementara itu, Akmal, Davin, dan Fawaz memiliki kesempatan untuk menentukan bagian yang ingin mereka kerjakan.
 
-Menurut saya, memberikan kesempatan kepada anggota untuk memilih sendiri pekerjaannya merupakan cara yang lebih baik dibandingkan langsung membagikan tugas secara sepihak. Dengan begitu, setiap anggota dapat mempertimbangkan bagian yang sesuai dengan keinginan dan kesanggupannya.
+Saya menyadari bahwa saya tidak memiliki wewenang untuk mengatur seluruh aktivitas anggota. Saya hanya dapat membantu mengarahkan koordinasi, sedangkan keputusan untuk mengambil dan menyelesaikan pekerjaan tetap berada pada masing-masing anggota.
+
+Oleh karena itu, pendekatan yang saya pilih adalah memberikan ruang bagi setiap anggota untuk menentukan tanggung jawabnya sendiri.
 
 ## 3. Multi-State TAIDA
 
-Dalam proses negosiasi, setiap stakeholder dapat memiliki kondisi dan tingkat keterlibatan yang berbeda.
+Setiap stakeholder dapat memiliki kondisi dan tingkat keterlibatan yang berbeda. Karena itu, saya mencoba memetakan kondisi masing-masing berdasarkan hal yang dapat saya amati.
 
 | Stakeholder | Attention | Interest | Desire | Action |
 |---|---|---|---|---|
@@ -64,35 +71,37 @@ Dalam proses negosiasi, setiap stakeholder dapat memiliki kondisi dan tingkat ke
 
 ### Analisis Multi-State
 
-Berdasarkan pengalaman tersebut, saya menyadari bahwa tidak semua kondisi stakeholder dapat diketahui hanya melalui respons mereka.
+Dari pemetaan tersebut, saya menyadari bahwa setiap anggota belum tentu memiliki tingkat ketertarikan dan keinginan yang sama terhadap sistem pembagian tugas.
 
-Akmal, Davin, dan Fawaz memang memberikan respons positif dan kemudian memilih bagian pekerjaan masing-masing. Hal tersebut menunjukkan adanya keterlibatan dalam proses pembagian tugas dan tindakan nyata setelahnya.
+Akmal, Davin, dan Fawaz memberikan respons positif dan kemudian memilih bagian pekerjaan masing-masing. Hal tersebut menjadi bukti bahwa mereka terlibat dalam proses pembagian tugas dan melakukan tindakan setelahnya.
 
-Namun, saya tidak bisa langsung menyimpulkan bahwa ketiganya memiliki tingkat ketertarikan atau keinginan yang sama terhadap sistem koordinasi tersebut karena mereka tidak menyampaikan pendapat lebih lanjut.
+Namun, saya tidak bisa langsung menyimpulkan bahwa mereka memiliki alasan atau motivasi yang sama. Saya juga belum memiliki bukti percakapan yang secara langsung menjelaskan kepentingan pribadi setiap anggota.
 
-Hal yang dapat saya pastikan adalah mereka mendapatkan kesempatan untuk memilih dan menjalankan tanggung jawab masing-masing.
+Hal yang dapat saya pastikan adalah setiap anggota memperoleh kesempatan untuk memilih dan menjalankan tanggung jawabnya masing-masing.
 
 ## 4. Position–Interest Analysis
 
-Position merupakan hal yang secara langsung diinginkan atau diminta seseorang, sedangkan interest merupakan kebutuhan atau alasan yang mendasari keinginan tersebut.
+*Position* merupakan hal yang secara langsung diinginkan atau dilakukan seseorang, sedangkan *interest* merupakan kebutuhan atau alasan yang mendasari posisi tersebut.
 
 | Stakeholder | Position | Interest |
 |---|---|---|
-| Saya sendiri | Mengusulkan pembagian tugas dengan menyediakan beberapa pilihan. | Agar pembagian lebih teratur dan setiap anggota memiliki tanggung jawab yang jelas. |
+| Saya sendiri | Mengusulkan pembagian tugas dengan menyediakan beberapa pilihan. | Menginginkan koordinasi yang lebih teratur dan tanggung jawab yang jelas. |
 | Akmal | Memilih bagian pekerjaan yang ingin dikerjakan. | Alasan atau pertimbangan pribadinya belum diketahui secara pasti. |
 | Davin | Memilih bagian pekerjaan yang ingin dikerjakan. | Alasan atau pertimbangan pribadinya belum diketahui secara pasti. |
 | Fawaz | Memilih bagian pekerjaan yang ingin dikerjakan. | Alasan atau pertimbangan pribadinya belum diketahui secara pasti. |
 
 ### Common Ground
 
-Walaupun setiap anggota memiliki pertimbangan masing-masing, terdapat beberapa tujuan bersama yang terlihat dari proses pengerjaan tugas.
+Walaupun setiap anggota mungkin memiliki pertimbangan masing-masing, terdapat beberapa tujuan bersama yang terlihat dari proses pengerjaan tugas.
 
 1. Tugas besar OOP perlu diselesaikan oleh seluruh anggota.
 2. Setiap anggota perlu memiliki tanggung jawab yang jelas.
-3. Pembagian pekerjaan perlu dilakukan agar tugas tidak hanya dikerjakan oleh satu orang.
+3. Pembagian pekerjaan perlu dilakukan agar tugas tidak hanya bergantung pada satu orang.
 4. Setiap anggota perlu menyelesaikan bagian pekerjaan yang telah dipilih.
 
 Menurut saya, tujuan bersama tersebut menjadi dasar untuk membangun pembagian tugas yang lebih terstruktur.
+
+Saya juga menyadari bahwa common ground tidak berarti semua anggota memiliki motivasi yang sama. Kesamaan yang dapat saya identifikasi adalah kebutuhan untuk menyelesaikan tugas kelompok dengan pembagian tanggung jawab yang jelas.
 
 ## 5. Negotiation Options dan Trade-offs
 
@@ -101,7 +110,7 @@ Dalam menentukan pembagian tugas, terdapat beberapa pendekatan yang dapat diguna
 | Option | Keuntungan | Trade-off |
 |---|---|---|
 | Saya menentukan seluruh pembagian tugas. | Proses pembagian dapat berlangsung lebih cepat. | Anggota memiliki sedikit kesempatan untuk menentukan pekerjaan yang diinginkan. |
-| Anggota memilih sendiri bagian pekerjaan dari beberapa pilihan. | Anggota memiliki kebebasan memilih dan dapat mempertimbangkan kesanggupannya. | Beberapa bagian mungkin lebih diminati daripada bagian lainnya. |
+| Anggota memilih sendiri bagian pekerjaan dari beberapa pilihan. | Anggota memiliki kebebasan memilih dan mempertimbangkan kesanggupannya. | Beberapa bagian mungkin lebih diminati daripada bagian lainnya. |
 | Pembagian dilakukan melalui diskusi bersama. | Setiap anggota dapat menyampaikan pendapat. | Membutuhkan waktu lebih lama untuk mencapai kesepakatan. |
 | Membagikan tugas secara acak. | Pembagian dapat dilakukan dengan cepat. | Hasil pembagian belum tentu sesuai dengan keinginan atau kemampuan anggota. |
 
@@ -109,11 +118,11 @@ Dalam menentukan pembagian tugas, terdapat beberapa pendekatan yang dapat diguna
 
 Dari beberapa pilihan tersebut, saya memilih pendekatan dengan menyediakan beberapa pilihan bagian pekerjaan dan membiarkan setiap anggota menentukan sendiri bagian yang ingin mereka kerjakan.
 
-Menurut saya, cara ini merupakan jalan tengah antara pembagian tugas secara sepihak dan diskusi yang terlalu panjang.
+Menurut saya, cara ini menjadi jalan tengah antara pembagian tugas secara sepihak dan diskusi yang terlalu panjang.
 
-Saya tetap membantu mengatur pilihan pekerjaan agar seluruh bagian memiliki penanggung jawab, tetapi keputusan mengenai bagian yang ingin dikerjakan diberikan kepada masing-masing anggota.
+Saya tetap membantu mengatur pilihan pekerjaan agar seluruh bagian memiliki penanggung jawab. Namun, keputusan mengenai bagian yang ingin dikerjakan diberikan kepada masing-masing anggota.
 
-Dengan demikian, anggota tidak hanya menerima tugas, tetapi juga terlibat dalam proses menentukan tanggung jawabnya sendiri.
+Dengan demikian, anggota tidak hanya menerima tugas, tetapi juga ikut terlibat dalam menentukan tanggung jawabnya sendiri.
 
 ## 6. Negotiation dan Agreement
 
@@ -133,7 +142,7 @@ Proses negosiasi yang saya lakukan dapat dijelaskan melalui beberapa tahapan ber
 2. Saya menyediakan beberapa pilihan bagian pekerjaan.
 3. Saya memberikan kesempatan kepada Akmal, Davin, dan Fawaz untuk memilih sendiri bagian yang ingin mereka kerjakan.
 4. Setiap anggota menentukan bagian pekerjaannya masing-masing.
-5. Saya kemudian ikut mengecek perkembangan pekerjaan untuk memastikan pembagian tersebut berjalan.
+5. Saya ikut mengecek perkembangan pekerjaan untuk melihat apakah pembagian tersebut berjalan.
 
 Dari proses tersebut, pembagian tugas tidak hanya menjadi keputusan saya sendiri, tetapi juga melibatkan pilihan dari masing-masing anggota.
 
@@ -153,7 +162,9 @@ Dalam proses pembagian tersebut, Akmal, Davin, dan Fawaz memberikan respons "oke
 
 Setelah itu, mereka memilih bagian pekerjaan masing-masing. Tidak ada penolakan yang disampaikan terkait pendekatan pembagian tugas tersebut.
 
-Meskipun demikian, saya tidak menganggap respons "oke" sebagai bukti bahwa semua anggota memiliki pendapat atau alasan yang sama. Hal yang dapat saya pastikan adalah setiap anggota mendapatkan kesempatan memilih dan kemudian menjalankan bagian pekerjaan yang telah dipilih.
+Meskipun demikian, saya tidak menganggap respons "oke" sebagai bukti bahwa semua anggota memiliki pendapat atau alasan yang sama.
+
+Saya juga belum dapat menyimpulkan bahwa tidak adanya penolakan berarti seluruh anggota sepenuhnya setuju dengan setiap aspek pembagian tugas. Hal yang dapat saya pastikan adalah mereka mendapatkan kesempatan memilih dan kemudian menjalankan bagian pekerjaan yang telah dipilih.
 
 ## 7. Relationship Review
 
@@ -163,47 +174,71 @@ Dengan memberikan kesempatan kepada anggota untuk memilih pekerjaan sendiri, say
 
 Beberapa hal yang saya pelajari dari pendekatan ini adalah:
 
-1. Memberikan kesempatan kepada anggota untuk menyampaikan pilihan.
+1. Memberikan kesempatan kepada anggota untuk menentukan pilihan.
 2. Menghindari pembagian tugas yang hanya menguntungkan satu pihak.
 3. Menghargai keputusan setiap anggota selama tanggung jawabnya tetap terpenuhi.
 4. Memastikan setiap bagian pekerjaan memiliki penanggung jawab.
 5. Tetap melakukan pengecekan progres tanpa mengambil alih pekerjaan anggota lain.
 
-Menurut saya, pendekatan ini membantu membangun rasa tanggung jawab karena setiap anggota ikut menentukan bagian pekerjaan yang akan mereka selesaikan.
+Menurut saya, pendekatan ini membantu menciptakan pembagian tanggung jawab yang lebih terbuka. Setiap anggota memiliki kesempatan untuk terlibat dalam keputusan yang berkaitan dengan pekerjaannya.
 
-## 8. Adaptation (Pendekatan Lanjutan)
+Namun, hubungan yang baik juga perlu dijaga melalui komunikasi selama pengerjaan, bukan hanya ketika pembagian tugas dilakukan.
+
+## 8. Adaptation dan Follow-up
 
 Apabila pendekatan pembagian tugas seperti ini belum berjalan dengan baik pada pengerjaan berikutnya, saya akan melakukan beberapa penyesuaian.
 
 1. Memastikan pilihan pekerjaan memiliki beban yang relatif seimbang.
 2. Memberikan penjelasan mengenai tingkat kesulitan setiap bagian sebelum anggota memilih.
-3. Membantu membahas ulang pembagian apabila ada bagian yang terlalu berat.
+3. Membahas ulang pembagian apabila terdapat bagian yang terlalu berat.
 4. Melakukan pengecekan progres agar pekerjaan tetap berjalan sesuai rencana.
 5. Mendorong anggota untuk menyampaikan kendala lebih awal apabila mengalami kesulitan.
+6. Menggali alasan dan pertimbangan anggota ketika menentukan bagian pekerjaan.
 
 Saya ingin mempertahankan pendekatan yang memberikan kebebasan kepada anggota, tetapi tetap memastikan seluruh tanggung jawab kelompok dapat diselesaikan.
 
-## 9. Refleksi dan Pembelajaran
+Selain itu, saya ingin meningkatkan kemampuan untuk memahami kepentingan setiap anggota secara langsung, bukan hanya menyimpulkannya dari tindakan yang terlihat.
 
-Dari proses Multi-Person Negotiation Challenge, saya belajar bahwa negosiasi tidak selalu harus dilakukan dengan cara saling berdebat atau mempertahankan pendapat masing-masing. Terkadang, memberikan pilihan dan kesempatan kepada orang lain untuk menentukan keputusan juga merupakan bagian dari proses negosiasi.
+## 9. Analisis Komunikasi
 
-Sebelumnya, saya lebih berfokus pada bagaimana membagi pekerjaan agar tugas kelompok dapat segera dikerjakan. Namun, melalui pengalaman ini saya menyadari bahwa proses pembagian tugas juga perlu memperhatikan keterlibatan anggota.
+| Elemen | Evidence dan Analisis |
+|---|---|
+| Person & Character | Saya mengidentifikasi peran, wewenang, dan tanggung jawab setiap anggota dalam pengerjaan tugas kelompok. |
+| Objective & State | Saya memetakan kondisi TAIDA setiap stakeholder serta membedakan hal yang dapat diamati dan kepentingan yang belum diketahui. |
+| Repertoire & Language | Saya menggunakan pendekatan negosiasi dengan menyediakan beberapa pilihan pekerjaan dan memberikan kesempatan kepada anggota untuk memilih. |
+| Response & Adaptation | Saya memperhatikan respons anggota dan menyesuaikan pendekatan dengan memberikan ruang bagi setiap anggota untuk menentukan tanggung jawabnya. |
+| Agreement & Action | Anggota memberikan respons "oke", memilih bagian pekerjaan, dan menjalankan tanggung jawab masing-masing. |
+| Relationship Outcome | Pembagian tugas menjadi lebih terbuka karena setiap anggota dilibatkan dalam proses menentukan bagian pekerjaan. |
+
+Dari proses ini, saya belajar bahwa keberhasilan negosiasi bukan hanya dilihat dari tercapainya kesepakatan. Saya juga perlu memahami apakah setiap pihak merasa memiliki ruang untuk menyampaikan pilihan dan menjalankan tanggung jawabnya.
+
+## 10. Refleksi dan Pembelajaran
+
+Dari proses Multi-Person Negotiation Challenge, saya belajar bahwa negosiasi tidak selalu harus dilakukan dengan cara saling berdebat atau mempertahankan pendapat masing-masing.
+
+Terkadang, memberikan pilihan dan kesempatan kepada orang lain untuk menentukan keputusan juga merupakan bagian dari proses negosiasi.
+
+Sebelumnya, saya lebih berfokus pada bagaimana membagi pekerjaan agar tugas kelompok dapat segera dikerjakan. Namun, melalui pengalaman ini saya menyadari bahwa proses pembagian tugas juga perlu memperhatikan keterlibatan setiap anggota.
 
 Dengan menyediakan beberapa pilihan pekerjaan, saya tidak harus menentukan seluruh tanggung jawab sendiri. Anggota kelompok juga memiliki kesempatan untuk mengambil keputusan dan bertanggung jawab atas bagian yang mereka pilih.
 
 Saya belajar bahwa koordinasi yang baik bukan berarti satu orang harus mengatur semuanya, tetapi bagaimana setiap anggota dapat terlibat dalam menentukan dan menjalankan tanggung jawab bersama.
 
-## 10. Penggunaan AI
+Hal yang masih perlu saya tingkatkan adalah kemampuan menggali kepentingan setiap anggota secara langsung. Dengan begitu, saya tidak hanya mengetahui bagian pekerjaan yang dipilih, tetapi juga memahami alasan di balik pilihan tersebut.
+
+## 11. Penggunaan AI
 
 AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
 
-AI membantu saya melihat struktur evidence yang masih kurang jelas dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
+AI membantu saya memeriksa struktur evidence dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
+
+AI juga membantu saya membedakan antara fakta yang benar-benar terjadi dengan interpretasi terhadap tindakan anggota. Hal ini penting agar saya tidak menganggap respons singkat sebagai bukti bahwa seluruh anggota memiliki kepentingan dan motivasi yang sama.
 
 Namun, pengalaman pengerjaan tugas besar OOP, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
 
-Saya tidak menggunakan AI untuk membuat pengalaman komunikasi yang tidak saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan fakta dalam portfolio.
+Saya tidak menggunakan AI untuk membuat percakapan atau pengalaman yang tidak pernah saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan sebagai fakta.
 
-## 11. Kesimpulan
+## 12. Kesimpulan
 
 Pada Week 11, saya berfokus menerapkan pendekatan negosiasi yang melibatkan beberapa stakeholder dalam pembagian tugas kelompok.
 
@@ -213,20 +248,30 @@ Pendekatan tersebut membuat pembagian tugas tidak hanya ditentukan oleh saya, te
 
 Dari pengalaman ini, saya memahami bahwa negosiasi yang baik bukan hanya tentang mencapai kesepakatan, tetapi juga memberikan ruang bagi setiap pihak untuk terlibat dalam proses pengambilan keputusan dan bertanggung jawab atas hasilnya.
 
-## 12. Self-Assessment
+Saya juga menyadari bahwa memahami kepentingan setiap stakeholder membutuhkan komunikasi lebih lanjut. Karena itu, saya ingin meningkatkan kemampuan menggali pendapat dan pertimbangan anggota agar proses negosiasi berikutnya dapat berjalan lebih baik.
+
+## 13. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
-|---|---:|---|
+|---|:---:|---|
 | Person & Character | 4 | Mengidentifikasi peran, tujuan, batasan, dan wewenang setiap anggota kelompok. |
 | Objective & State | 4 | Memetakan kondisi TAIDA setiap stakeholder serta membedakan hal yang diketahui dan yang belum dapat dipastikan. |
-| Repertoire, Language & AI | 4 | Menggunakan pendekatan negosiasi melalui pemberian pilihan pekerjaan dan menggunakan AI sebagai alat bantu penyusunan refleksi. |
-| Response & Adaptation | 4 | Memberikan kesempatan kepada anggota untuk memilih pekerjaan serta menyiapkan penyesuaian jika pembagian tugas belum berjalan baik. |
+| Repertoire, Language & AI | 4 | Menggunakan pendekatan negosiasi melalui pemberian pilihan pekerjaan dan menggunakan AI sebagai alat bantu evaluasi evidence. |
+| Response & Adaptation | 3 | Memberikan kesempatan kepada anggota untuk memilih pekerjaan, tetapi penggalian kepentingan dan alasan setiap anggota masih perlu ditingkatkan. |
 | Agreement, Action & Relationship | 4 | Anggota memberikan respons, memilih bagian pekerjaan, dan menjalankan tanggung jawab masing-masing. |
 
-**Total Skor: 20/20 — Lanjut**
+### Total: 19/20 — Lanjut
 
-### Refleksi Self-Assessment
-
-Saya menilai bahwa proses negosiasi yang dilakukan sudah melibatkan seluruh anggota dalam pengambilan keputusan. Saya tidak hanya menentukan pembagian tugas sendiri, tetapi juga memberikan kesempatan kepada setiap anggota untuk memilih tanggung jawabnya.
+Berdasarkan evaluasi tersebut, saya menilai bahwa proses negosiasi yang dilakukan sudah melibatkan seluruh anggota dalam pengambilan keputusan. Saya tidak hanya menentukan pembagian tugas sendiri, tetapi juga memberikan kesempatan kepada setiap anggota untuk memilih tanggung jawabnya.
 
 Namun, saya masih perlu meningkatkan kemampuan dalam menggali kepentingan dan alasan di balik pilihan setiap anggota. Dengan begitu, proses negosiasi berikutnya tidak hanya menghasilkan pembagian tugas, tetapi juga pemahaman yang lebih baik terhadap kebutuhan masing-masing stakeholder.
+
+### Assessment Dosen
+
+**Skor:** — / 20
+
+**Evidence yang mendukung:** —
+
+**Prioritas perbaikan:** —
+
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai

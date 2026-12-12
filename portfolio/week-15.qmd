@@ -1,239 +1,262 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "20"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "-"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
-## Kompetensi target
+# Capstone Performance Portfolio
+
+## Kompetensi Target
 
 Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
 
-## Evidence wajib
+## Evidence Wajib
 
 - Person/character/state map dan performance plan.
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 ## 1. Latar Belakang dan Permasalahan
 
-Permasalahan yang menjadi fokus dalam portofolio ini adalah komunikasi dalam tugas kelompok perkuliahan. Dalam beberapa kesempatan, terdapat anggota kelompok yang kurang aktif memberikan kabar mengenai perkembangan tugas dan terkadang baru menunjukkan perkembangan ketika deadline sudah dekat.
+Permasalahan yang menjadi fokus dalam capstone ini adalah komunikasi dan koordinasi dalam pengerjaan tugas kelompok OOP.
 
-Kondisi tersebut membuat koordinasi menjadi kurang lancar karena anggota lain tidak selalu mengetahui apakah pekerjaan sudah berjalan sesuai rencana atau sedang mengalami kendala.
+Dalam kelompok yang terdiri dari empat orang, termasuk saya, terdapat perbedaan tingkat keaktifan dan kebiasaan dalam menyelesaikan pekerjaan. Akmal cukup aktif dalam koordinasi dan pengerjaan tugas. Fawaz masih berinteraksi di grup dan terkadang bertanya ketika terdapat hal yang belum dipahami, tetapi beberapa revisi dilakukan mendekati deadline. Sementara itu, Davin cenderung jarang berinteraksi dan pernah mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
-Saya biasanya mengambil inisiatif untuk menghubungi anggota kelompok dan menanyakan perkembangan tugas. Saya juga pernah mengingatkan pentingnya komunikasi dan pembaruan progres. Namun, pengingat tersebut belum memberikan perubahan yang berarti.
+Kondisi tersebut membuat saya merasa bahwa koordinasi perlu dilakukan secara lebih aktif. Saya kemudian mengambil inisiatif untuk mengingatkan seluruh anggota melalui grup. Jika terdapat anggota yang belum mengerjakan bagiannya, saya langsung menandai orang tersebut agar pengingat lebih jelas.
 
-Melalui permasalahan ini, saya belajar bahwa komunikasi kelompok tidak cukup hanya dengan membagi tugas. Setiap anggota juga perlu memiliki tanggung jawab, keterbukaan, dan kesadaran untuk menjaga komunikasi.
+Selain itu, ketika terdapat bagian tugas yang belum dipahami, kami membahasnya bersama melalui grup. Jika belum menemukan jawabannya, kami mencoba bertanya kepada asisten dosen.
+
+Dari pengalaman tersebut, saya belajar bahwa komunikasi kelompok bukan hanya tentang membagikan pekerjaan, tetapi juga memastikan setiap anggota dapat mengetahui perkembangan tugas, menyampaikan kesulitan, dan mencari solusi bersama.
 
 ## 2. Person, Character, dan State Map
 
 | Person | Character / Peran | Objective | Current State |
 |---|---|---|---|
-| Saya | Anggota kelompok yang berinisiatif menjaga komunikasi | Memastikan perkembangan tugas diketahui dan koordinasi berjalan baik | Sudah mencoba menghubungi serta mengingatkan anggota |
-| Anggota yang kurang aktif | Anggota kelompok yang belum rutin memberikan kabar | Menyelesaikan tanggung jawabnya dalam kelompok | Alasan dan kendala yang dialami belum diketahui secara pasti |
-| Ketua kelompok | Pihak yang mengoordinasikan pekerjaan kelompok | Memastikan pembagian dan perkembangan tugas berjalan | Belum ada informasi pasti mengenai tindakan khusus yang dilakukan |
-| Anggota lainnya | Anggota yang ikut mengerjakan tugas | Menyelesaikan bagian pekerjaan masing-masing | Pendapat dan kondisi masing-masing belum dapat dipastikan |
+| Saya | Anggota kelompok yang berinisiatif menjaga koordinasi | Memastikan pekerjaan dan komunikasi kelompok berjalan | Mengingatkan anggota, membahas kendala, dan membantu mencari solusi |
+| Akmal | Anggota kelompok yang cukup aktif | Menyelesaikan bagian tugasnya | Berpartisipasi dalam pengerjaan dan koordinasi |
+| Davin | Anggota kelompok | Menyelesaikan bagian tugasnya | Cenderung jarang berinteraksi dan pernah mulai mengerjakan mendekati deadline |
+| Fawaz | Anggota kelompok yang tetap berinteraksi dalam grup | Menyelesaikan bagian tugasnya | Bertanya ketika ada hal yang belum dipahami dan beberapa kali melakukan revisi mendekati deadline |
 
-Dari pemetaan tersebut, saya menyadari bahwa setiap orang memiliki sudut pandang dan kondisi yang berbeda. Oleh karena itu, komunikasi sebaiknya tidak langsung berangkat dari asumsi bahwa anggota yang kurang aktif tidak memiliki tanggung jawab.
+Dari pemetaan tersebut, saya menyadari bahwa setiap anggota memiliki kebiasaan kerja yang berbeda. Saya juga tidak bisa langsung menyimpulkan alasan seseorang kurang aktif karena belum tentu mengetahui kondisi yang sebenarnya.
+
+Oleh karena itu, saya memilih untuk menjaga komunikasi dan mengingatkan anggota secara langsung daripada hanya membuat asumsi mengenai perilaku mereka.
 
 ## 3. Objective dan Desired State
 
-Tujuan utama komunikasi adalah membangun koordinasi kelompok yang lebih teratur dan terbuka.
+Tujuan utama komunikasi dalam kelompok adalah membangun koordinasi yang lebih teratur sehingga seluruh anggota dapat menyelesaikan tanggung jawabnya.
 
-Desired state yang ingin dicapai:
+Desired state yang ingin dicapai adalah:
 
-1. Setiap anggota memahami tugas dan tanggung jawab masing-masing.
-2. Setiap anggota memberikan pembaruan progres secara berkala.
-3. Kendala disampaikan lebih awal agar dapat dicari solusinya bersama.
-4. Pembagian pekerjaan dilakukan secara jelas.
-5. Seluruh anggota merasa memiliki tanggung jawab terhadap hasil akhir kelompok.
+1. Setiap anggota mengetahui pembagian tugas masing-masing.
+2. Setiap anggota memberikan perkembangan pekerjaan.
+3. Kendala dapat disampaikan dan dibahas bersama.
+4. Informasi mengenai tugas dapat dipahami oleh seluruh anggota.
+5. Seluruh anggota dapat bekerja sama tanpa menimbulkan kesalahpahaman yang tidak diperlukan.
 
-Keberhasilan komunikasi tidak hanya diukur dari selesainya tugas, tetapi juga dari bagaimana anggota kelompok dapat bekerja sama dan menjaga hubungan selama proses pengerjaan.
+Keberhasilan komunikasi tidak hanya dilihat dari selesainya tugas, tetapi juga dari bagaimana anggota kelompok dapat bekerja sama selama proses pengerjaan.
 
 ## 4. Communication Performance Plan
 
-Rencana komunikasi disusun agar penyampaian pesan tidak hanya berisi teguran, tetapi juga mengajak anggota kelompok untuk mencari solusi bersama.
+Dalam menjalankan koordinasi, saya menggunakan pendekatan komunikasi langsung melalui grup.
 
-| Tahap | Rencana | Tujuan |
+| Tahap | Tindakan yang Dilakukan | Tujuan |
 |---|---|---|
-| Persiapan | Memahami masalah dan pihak yang terlibat | Menghindari kesimpulan berdasarkan asumsi |
-| Pembukaan | Menggunakan sapaan yang sopan dan menyampaikan tujuan komunikasi | Membuat komunikasi terasa nyaman |
-| Penyampaian masalah | Menjelaskan pentingnya update progres dan komunikasi | Membuat masalah dipahami bersama |
-| Mendengarkan | Memberikan kesempatan kepada anggota untuk menjelaskan kondisinya | Mengetahui kendala yang sebenarnya |
-| Penyusunan solusi | Mengusulkan pembagian tugas dan update progres berkala | Menentukan langkah yang lebih jelas |
-| Penutup | Merangkum usulan dan menentukan tindak lanjut | Mengurangi kesalahpahaman |
+| Persiapan | Memahami pembagian pekerjaan dan kondisi pengerjaan tugas | Mengetahui hal yang perlu dikoordinasikan |
+| Pengingat | Menandai seluruh anggota di grup untuk mengingatkan pengerjaan | Memastikan seluruh anggota mengetahui tanggung jawabnya |
+| Follow-up | Menandai anggota secara langsung jika bagiannya belum dikerjakan | Memperjelas siapa yang perlu menindaklanjuti pekerjaan |
+| Diskusi | Membahas bagian tugas yang belum dipahami melalui grup | Mencari pemahaman bersama |
+| Escalation | Bertanya kepada asisten dosen jika jawaban belum ditemukan | Mendapatkan penjelasan yang lebih tepat |
+| Evaluasi | Memantau perkembangan dan kelanjutan pekerjaan | Memastikan koordinasi tetap berjalan |
+
+Saya memilih pendekatan tersebut karena komunikasi melalui grup memungkinkan seluruh anggota mendapatkan informasi yang sama.
+
+Selain itu, menandai anggota secara langsung membuat pengingat menjadi lebih spesifik tanpa harus menyalahkan anggota tersebut di hadapan kelompok.
 
 ## 5. Language dan Communication Repertoire
 
-Dalam menghadapi permasalahan tersebut, terdapat beberapa cara komunikasi yang dapat digunakan.
+Dalam proses koordinasi, terdapat beberapa bentuk komunikasi yang saya gunakan atau perlukan.
 
-| Communication Repertoire | Contoh Penggunaan | Tujuan |
+| Communication Repertoire | Penerapan | Tujuan |
 |---|---|---|
-| Asking | "Bagaimana perkembangan bagian tugas masing-masing?" | Mengetahui progres pekerjaan |
-| Clarifying | "Berarti bagian ini masih ada kendala, ya?" | Memastikan informasi yang diterima benar |
-| Expressing | "Menurutku kita perlu lebih rutin memberikan update." | Menyampaikan pendapat |
-| Encouraging | "Kalau ada kesulitan, kita bisa coba cari solusinya bersama." | Mendorong keterbukaan |
-| Negotiating | "Bagaimana kalau kita menentukan deadline internal sebelum deadline sebenarnya?" | Mencari kesepakatan |
-| Summarizing | "Jadi, setiap anggota akan memberikan kabar progres secara berkala." | Memastikan pemahaman bersama |
+| Asking | Menanyakan perkembangan bagian tugas anggota | Mengetahui progres pekerjaan |
+| Reminding | Menandai anggota di grup untuk mengingatkan pekerjaan | Mendorong anggota menindaklanjuti tanggung jawab |
+| Clarifying | Membahas bagian yang belum dipahami | Memastikan pemahaman terhadap tugas |
+| Discussing | Mencari jawaban bersama melalui grup | Menyelesaikan kendala secara kolaboratif |
+| Seeking Help | Bertanya kepada asisten dosen ketika belum menemukan jawaban | Memperoleh penjelasan yang lebih tepat |
+| Encouraging | Mengajak anggota untuk tetap berpartisipasi | Menjaga kerja sama kelompok |
 
-Pemilihan bahasa perlu disesuaikan dengan situasi. Kalimat yang terlalu keras dapat membuat anggota merasa disalahkan, sedangkan kalimat yang terlalu umum mungkin tidak cukup jelas untuk menyelesaikan masalah.
+Pemilihan bahasa juga perlu disesuaikan dengan hubungan antaranggota. Saya berusaha menyampaikan pengingat secara langsung dan jelas agar tujuan komunikasi dapat dipahami tanpa membuat suasana kelompok menjadi tidak nyaman.
 
-## 6. Communication Script / Performance Draft
+## 6. Communication Performance dan Evidence
 
-Berikut contoh rancangan komunikasi yang dapat digunakan ketika berdiskusi dengan anggota kelompok.
+Berikut beberapa tindakan nyata yang saya lakukan selama koordinasi kelompok OOP.
 
-**Pembukaan:**
+### A. Mengingatkan Anggota
 
-"Teman-teman, aku mau mengingatkan sedikit tentang perkembangan tugas kita supaya koordinasinya lebih lancar."
+Saya menandai seluruh anggota melalui grup untuk mengingatkan mereka agar mengerjakan bagian masing-masing.
 
-**Penyampaian masalah:**
+Jika terdapat anggota yang belum mengerjakan bagiannya, saya menandai orang tersebut secara langsung agar pengingat lebih jelas dan tidak hanya menjadi pesan umum.
 
-"Menurutku, kita perlu lebih rutin memberikan kabar tentang progres masing-masing. Soalnya, kalau tidak ada update, kita jadi sulit mengetahui apakah pekerjaan sudah berjalan atau masih ada kendala."
+### B. Membahas Kesulitan Bersama
 
-**Mengajak mencari solusi:**
+Ketika terdapat bagian tugas yang belum dipahami, kami membahasnya melalui grup.
 
-"Kalau ada kesulitan dalam mengerjakan bagian tertentu, sebaiknya langsung disampaikan supaya kita bisa bantu mencari solusi bersama."
+Saya tidak langsung menganggap bahwa satu orang harus menyelesaikan semua kesulitan sendiri. Kami mencoba mencari jawaban bersama agar anggota lain juga dapat memahami permasalahan tersebut.
 
-**Usulan tindakan:**
+### C. Meminta Bantuan Asisten Dosen
 
-"Bagaimana kalau kita membuat deadline internal dan memberikan update progres secara berkala di grup?"
+Jika pembahasan bersama belum menghasilkan jawaban, kami bertanya kepada asisten dosen.
 
-**Penutup:**
+Menurut saya, langkah ini penting karena tidak semua masalah harus diselesaikan dengan menebak-nebak. Meminta bantuan kepada pihak yang lebih memahami materi merupakan bagian dari proses koordinasi yang baik.
 
-"Jadi, kita bisa sama-sama mengetahui perkembangan tugas dan tidak perlu menunggu sampai mendekati deadline untuk menyelesaikan semuanya."
+### D. Hasil Koordinasi
 
-Naskah tersebut merupakan performance draft yang dapat disesuaikan dengan situasi sebenarnya. Naskah ini belum dapat dianggap sebagai transcript percakapan yang sudah dilakukan.
+Selama proses tersebut, tidak terdapat protes atau perubahan pembagian tugas yang berarti. Koordinasi kelompok berjalan dengan baik dan setiap anggota mengetahui bagian pekerjaan masing-masing.
 
-## 7. Response, Agreement, dan Action Plan
+Saya juga pernah mengusulkan pembagian tugas dan meminta anggota menentukan bagian yang ingin dikerjakan. Anggota kelompok kemudian mengisi bagian tugas masing-masing dan memberikan persetujuan melalui grup.
 
-Respons anggota kelompok terhadap rancangan komunikasi ini belum dapat dipastikan karena belum ada percakapan lanjutan yang dapat dijadikan dasar evaluasi.
+Dengan demikian, koordinasi tidak hanya dilakukan melalui pengingat, tetapi juga melalui pembagian tanggung jawab dan komunikasi selama pengerjaan.
 
-Namun, terdapat beberapa bentuk kesepakatan yang dapat diusulkan.
+## 7. Decisive Adaptation dan Response
 
-| Aspek | Usulan Kesepakatan | Expected Action |
+Salah satu bentuk penyesuaian komunikasi yang saya lakukan adalah ketika terdapat bagian tugas yang belum dipahami.
+
+Saya tidak langsung memaksakan satu jawaban atau membiarkan anggota mencari solusi sendiri-sendiri. Kami membahas permasalahan tersebut melalui grup terlebih dahulu.
+
+Jika pembahasan belum menghasilkan jawaban, langkah berikutnya adalah bertanya kepada asisten dosen.
+
+### Proses Adaptasi
+
+| Situasi | Respons yang Dilakukan | Tujuan |
 |---|---|---|
-| Pembagian tugas | Setiap anggota memiliki bagian pekerjaan yang jelas | Mengetahui tanggung jawab masing-masing |
-| Update progres | Memberikan kabar secara berkala | Menginformasikan perkembangan pekerjaan |
-| Penyampaian kendala | Kendala disampaikan sedini mungkin | Mencari bantuan atau solusi bersama |
-| Deadline internal | Menentukan batas waktu sebelum deadline utama | Menghindari penumpukan pekerjaan |
-| Evaluasi | Melakukan pengecekan perkembangan tugas | Mengetahui bagian yang masih perlu diperbaiki |
+| Anggota belum mengerjakan bagiannya | Menandai anggota tersebut secara langsung | Memberikan pengingat yang lebih jelas |
+| Perkembangan tugas belum diketahui | Mengingatkan seluruh anggota melalui grup | Memastikan informasi pekerjaan diketahui |
+| Terdapat bagian yang belum dipahami | Membahasnya bersama melalui grup | Mencari pemahaman bersama |
+| Jawaban belum ditemukan | Bertanya kepada asisten dosen | Mendapatkan penjelasan yang lebih tepat |
+| Pembagian tugas perlu diperjelas | Meminta anggota menentukan bagian masing-masing | Memastikan tanggung jawab lebih jelas |
 
-Kesepakatan tersebut masih berupa usulan. Penerapannya membutuhkan persetujuan dan keterlibatan anggota kelompok.
+Dari pengalaman tersebut, saya belajar bahwa strategi komunikasi tidak harus selalu sama untuk setiap situasi. Ketika pengingat saja tidak cukup, komunikasi dapat dilanjutkan melalui diskusi atau meminta bantuan pihak lain.
 
-## 8. Decisive Adaptation dan Relationship Management
+## 8. Agreement, Action, dan Relationship Outcome
 
-Dalam komunikasi kelompok, respons setiap anggota bisa berbeda. Oleh karena itu, strategi komunikasi perlu disesuaikan dengan respons yang muncul.
+Koordinasi yang dilakukan menghasilkan beberapa hal penting.
 
-| Situasi yang Mungkin Terjadi | Adaptasi Komunikasi |
+| Aspek | Evidence | Outcome |
+|---|---|---|
+| Pembagian tugas | Anggota mengisi bagian pekerjaan masing-masing | Tanggung jawab menjadi lebih jelas |
+| Persetujuan | Anggota memberikan respons "oke" terhadap pembagian yang telah disusun | Pembagian dapat dilanjutkan |
+| Pengingat | Saya menandai seluruh anggota dan anggota yang belum mengerjakan | Pekerjaan lebih terpantau |
+| Diskusi | Kesulitan dibahas melalui grup | Anggota dapat mencari pemahaman bersama |
+| Bantuan akademik | Bertanya kepada asisten dosen jika belum menemukan jawaban | Permasalahan dapat dikonsultasikan kepada pihak yang tepat |
+| Hubungan kelompok | Tidak terdapat protes atau perubahan pembagian tugas yang berarti | Koordinasi berlangsung dengan baik |
+
+Menurut saya, hasil tersebut menunjukkan bahwa komunikasi yang jelas dapat membantu menjaga kerja sama kelompok.
+
+Saya juga memahami bahwa setiap anggota tetap memiliki tanggung jawab masing-masing. Menjadi orang yang aktif dalam koordinasi bukan berarti harus mengerjakan seluruh pekerjaan anggota lainnya.
+
+## 9. Observer Feedback dan Evidence Limitation
+
+Dalam proses pengerjaan tugas kelompok OOP, tidak terdapat observer khusus yang memberikan penilaian terhadap cara saya berkomunikasi.
+
+Saya juga tidak memiliki rekaman atau transkrip formal yang dapat digunakan sebagai bukti performa komunikasi secara langsung.
+
+Oleh karena itu, evaluasi pada capstone ini didasarkan pada pengalaman koordinasi, tindakan yang benar-benar saya lakukan, dan hasil kerja sama kelompok.
+
+### Evaluasi Berdasarkan Pengalaman
+
+| Aspek | Evaluasi |
 |---|---|
-| Anggota memberikan respons positif | Melanjutkan pembahasan mengenai pembagian tugas dan progres |
-| Anggota memiliki kendala | Mendengarkan penjelasan dan mencari solusi bersama |
-| Anggota belum memberikan respons | Menghubungi kembali dengan bahasa yang sopan dan tidak memaksa |
-| Anggota merasa tersinggung | Menjelaskan kembali tujuan komunikasi dan menghindari nada menyalahkan |
-| Belum tercapai kesepakatan | Membahas alternatif solusi yang dapat diterima bersama |
+| Clarity | Pengingat dan pembagian tugas disampaikan secara langsung melalui grup. |
+| Initiative | Saya mengambil inisiatif untuk mengingatkan anggota dan memantau pekerjaan. |
+| Collaboration | Kesulitan dibahas bersama sebelum meminta bantuan asisten dosen. |
+| Adaptation | Cara penyelesaian disesuaikan dengan kondisi, mulai dari pengingat hingga diskusi dan meminta bantuan. |
+| Relationship | Koordinasi berjalan baik tanpa protes atau perubahan pembagian tugas yang berarti. |
 
-Adaptasi tersebut merupakan rencana menghadapi kemungkinan respons, bukan catatan bahwa semua situasi tersebut sudah terjadi.
+Keterbatasan bukti ini menjadi hal yang perlu saya perhatikan. Saya memahami bahwa pengalaman pribadi dapat digunakan sebagai refleksi, tetapi penilaian dari observer atau dokumentasi percakapan akan membuat evaluasi performa menjadi lebih kuat.
 
-Saya juga memahami bahwa menjaga hubungan kelompok sama pentingnya dengan menyelesaikan tugas. Karena itu, komunikasi perlu tetap menghargai setiap anggota meskipun terdapat perbedaan pendapat atau tingkat keaktifan.
+## 10. AI Critique dan Human Judgment
 
-## 9. AI Critique dan Human Judgment
+AI digunakan secara terbatas sebagai evaluator untuk membantu meninjau rancangan komunikasi dan kelengkapan analisis portfolio.
 
-AI dapat digunakan sebagai alat bantu untuk mengevaluasi rancangan pesan komunikasi. Namun, hasil evaluasi AI tetap harus diperiksa menggunakan pemahaman manusia terhadap situasi sebenarnya.
+Saya tidak menggunakan AI untuk mengirim pesan, mengingatkan anggota, atau mengambil keputusan dalam kelompok. Koordinasi tetap saya lakukan sendiri karena saya memahami situasi dan hubungan antaranggota secara langsung.
 
-Contoh prompt yang dapat digunakan:
+### Contoh Prompt Evaluasi
 
-> Evaluasi rancangan pesan komunikasi kelompok berikut. Periksa apakah bahasanya terlalu menyalahkan, apakah tujuan pesannya jelas, dan apakah terdapat kalimat yang dapat menimbulkan kesalahpahaman. Berikan saran perbaikan tanpa mengubah tujuan utama pesan.
+> Evaluasi rancangan komunikasi kelompok berikut. Periksa apakah tujuan komunikasinya sudah jelas, apakah pilihan bahasanya cukup sopan, apakah terdapat bagian yang berpotensi menyalahkan anggota, dan apakah tindakan yang dilakukan sudah sesuai dengan permasalahan. Berikan saran perbaikan tanpa mengarang pengalaman atau respons anggota.
 
-**Contoh aspek evaluasi AI:**
+### Aspek Evaluasi AI
 
-| Aspek | Hal yang Perlu Diperiksa | Human Judgment |
+| Aspek | Hal yang Dievaluasi | Human Judgment |
 |---|---|---|
-| Clarity | Apakah tujuan pesan mudah dipahami? | Memastikan permintaan update progres disampaikan secara jelas |
-| Tone | Apakah pesan terdengar menyalahkan? | Menggunakan bahasa yang sopan dan tidak menyerang |
-| Context | Apakah pesan sesuai dengan situasi kelompok? | Menyesuaikan dengan hubungan dan kebiasaan komunikasi anggota |
-| Privacy | Apakah terdapat informasi pribadi yang tidak diperlukan? | Menghindari penyebaran informasi pribadi |
-| Authority | Apakah AI mengambil keputusan atas nama kelompok? | Keputusan tetap dibuat oleh anggota kelompok |
+| Clarity | Apakah tujuan komunikasi sudah jelas? | Memastikan pengingat dan pembagian tugas mudah dipahami |
+| Tone | Apakah bahasa berpotensi menyalahkan anggota? | Menyesuaikan cara menyampaikan pengingat |
+| Context | Apakah strategi sesuai dengan kondisi kelompok? | Mempertimbangkan pengalaman koordinasi secara langsung |
+| Action | Apakah tindakan memiliki tujuan yang jelas? | Memastikan tindakan sesuai dengan kebutuhan kelompok |
+| Accuracy | Apakah analisis sesuai dengan pengalaman? | Memeriksa kembali fakta dan tidak menambahkan kejadian yang tidak dialami |
 
-Saya tidak menggunakan AI untuk menentukan siapa yang salah atau mengambil keputusan mengenai tanggung jawab anggota. AI hanya membantu mengevaluasi bahasa dan memberikan alternatif penyampaian pesan.
-
-## 10. Observer Feedback dan Evidence Evaluation
-
-Belum terdapat observer feedback atau rekaman percakapan yang dapat digunakan untuk menilai performa komunikasi secara langsung.
-
-Oleh karena itu, evaluasi pada bagian ini difokuskan pada kualitas rancangan komunikasi.
-
-| Aspek Evaluasi | Kriteria |
-|---|---|
-| Person-centered | Memahami bahwa setiap anggota memiliki kondisi berbeda |
-| Clarity | Menyampaikan tujuan komunikasi dengan jelas |
-| Empathy | Tidak langsung menyalahkan anggota yang kurang aktif |
-| Listening | Memberikan kesempatan kepada anggota untuk menjelaskan kendala |
-| Negotiation | Mengusulkan solusi yang dapat dibicarakan bersama |
-| Action orientation | Mengarahkan komunikasi pada langkah yang jelas |
-| Relationship | Menjaga komunikasi agar tetap saling menghargai |
-
-Untuk membuktikan performa secara langsung, diperlukan pelaksanaan komunikasi dan evaluasi berdasarkan respons nyata. Rancangan ini belum dapat menggantikan rekaman, transcript, atau feedback observer.
+Hasil evaluasi AI tetap perlu diperiksa. AI dapat membantu melihat kekurangan dalam penyusunan analisis, tetapi tidak mengetahui seluruh konteks hubungan dan komunikasi yang terjadi di dalam kelompok.
 
 ## 11. Reflection dan Learning Outcome
 
-Dari keseluruhan proses pembelajaran, saya memahami bahwa komunikasi interpersonal membutuhkan lebih dari sekadar kemampuan menyampaikan pesan.
+Dari keseluruhan proses pembelajaran, saya memahami bahwa komunikasi kelompok membutuhkan inisiatif, tanggung jawab, dan kemampuan menyesuaikan pendekatan dengan situasi.
 
-Ada beberapa hal penting yang saya pelajari:
+Beberapa pembelajaran yang saya dapatkan adalah:
 
-1. **Memahami orang lain sebelum memberikan penilaian.** Anggota yang kurang aktif belum tentu tidak bertanggung jawab karena mungkin terdapat kendala yang belum diketahui.
-2. **Menentukan tujuan komunikasi.** Pesan harus memiliki tujuan yang jelas agar tidak hanya menjadi teguran tanpa solusi.
-3. **Menggunakan bahasa yang tepat.** Pemilihan kata dan nada komunikasi dapat memengaruhi bagaimana pesan diterima.
-4. **Mendengarkan dan bernegosiasi.** Komunikasi yang baik memberikan kesempatan kepada setiap anggota untuk menyampaikan pendapat.
-5. **Mengubah komunikasi menjadi tindakan.** Solusi perlu diikuti dengan pembagian tanggung jawab dan langkah yang jelas.
-6. **Menggunakan AI secara bijak.** AI dapat membantu menyusun dan mengevaluasi pesan, tetapi tidak dapat menggantikan pemahaman manusia terhadap hubungan sosial.
+1. **Memahami kondisi anggota.** Setiap anggota memiliki kebiasaan dan tingkat keaktifan yang berbeda sehingga tidak seharusnya langsung dinilai berdasarkan asumsi.
+2. **Berani mengambil inisiatif.** Ketika koordinasi belum berjalan, seseorang perlu mengambil langkah untuk mengingatkan dan memastikan pekerjaan tetap berjalan.
+3. **Membangun diskusi.** Kesulitan sebaiknya dibahas bersama agar anggota dapat saling membantu.
+4. **Mengetahui kapan meminta bantuan.** Jika belum menemukan jawaban, bertanya kepada asisten dosen merupakan langkah yang lebih tepat daripada terus menebak.
+5. **Menjaga hubungan.** Koordinasi perlu dilakukan dengan jelas tetapi tetap menghargai anggota lain.
+6. **Menggunakan AI secara bijak.** AI dapat membantu mengevaluasi rancangan komunikasi, tetapi kemampuan berkomunikasi dan mengambil keputusan tetap perlu dikembangkan sendiri.
 
-Saya juga menyadari bahwa menjadi anggota kelompok yang aktif bukan berarti harus menyelesaikan semua masalah sendirian. Setiap anggota perlu memiliki tanggung jawab dan berpartisipasi dalam menjaga kelancaran komunikasi.
+Saya juga menyadari bahwa menjadi anggota kelompok yang aktif bukan berarti harus mengendalikan seluruh pekerjaan. Setiap anggota tetap perlu mengambil tanggung jawab dan berpartisipasi dalam mencapai tujuan bersama.
 
 ## 12. Penggunaan AI
 
-AI digunakan sebagai alat bantu untuk mengevaluasi rancangan komunikasi, memberikan alternatif penyampaian pesan, serta membantu melihat apakah bahasa yang digunakan sudah jelas, sopan, dan tidak menyudutkan pihak tertentu.
+AI digunakan sebagai evaluator atau checker untuk membantu meninjau kejelasan bahasa, tujuan komunikasi, dan kelengkapan analisis portfolio.
 
-AI juga membantu saya memahami beberapa aspek yang perlu diperhatikan dalam komunikasi, seperti clarity, tone, context, privacy, dan authority.
+AI membantu saya melihat apakah rancangan komunikasi sudah cukup jelas, apakah terdapat kalimat yang berpotensi disalahartikan, dan apakah tindakan yang dilakukan sesuai dengan permasalahan.
 
-Namun, hasil dari AI tidak langsung dianggap benar atau digunakan tanpa pemeriksaan. Saya tetap perlu menyesuaikannya dengan kondisi kelompok, kebiasaan komunikasi anggota, dan pengalaman yang benar-benar terjadi.
+Namun, hasil evaluasi AI tidak langsung dianggap benar. Saya tetap mencocokkannya dengan pengalaman koordinasi yang sebenarnya.
 
-AI tidak digunakan untuk membuat percakapan seolah-olah sudah terjadi, menentukan siapa yang bersalah, atau mengambil keputusan atas nama kelompok. Pengalaman, penilaian, keputusan, dan tanggung jawab tetap berada pada manusia.
+AI tidak digunakan untuk menggantikan komunikasi langsung, membuat percakapan seolah-olah sudah terjadi, atau menentukan keputusan atas nama kelompok.
 
-Dengan demikian, penggunaan AI dalam capstone ini berfungsi sebagai alat bantu untuk meningkatkan kualitas perencanaan dan evaluasi komunikasi, bukan sebagai pengganti kemampuan interpersonal.
+Dengan demikian, AI hanya menjadi alat bantu evaluasi, sedangkan seluruh pengalaman, tindakan, dan keputusan komunikasi tetap berasal dari saya dan anggota kelompok.
 
 ## 13. Kesimpulan
 
-Melalui capstone ini, saya memahami bahwa komunikasi yang efektif harus berpusat pada manusia dan mempertimbangkan kondisi setiap pihak yang terlibat.
+Melalui capstone ini, saya memahami bahwa komunikasi yang efektif membutuhkan kemampuan memahami orang lain, menyampaikan pesan dengan jelas, mendengarkan, dan mencari solusi bersama.
 
-Dalam permasalahan tugas kelompok, solusi tidak cukup hanya dengan mengingatkan anggota yang kurang aktif. Diperlukan komunikasi yang jelas, kemampuan mendengarkan, keterbukaan terhadap kendala, serta kesepakatan mengenai tindakan yang perlu dilakukan bersama.
+Dalam pengalaman tugas kelompok OOP, saya belajar mengambil inisiatif untuk mengingatkan anggota, menjaga pembagian tugas, membahas kesulitan, serta meminta bantuan asisten dosen ketika diperlukan.
 
-AI dapat membantu menyusun dan mengevaluasi pesan, tetapi keputusan, tanggung jawab, dan hubungan interpersonal tetap harus dikelola oleh manusia.
+Saya juga memahami bahwa keberhasilan koordinasi tidak hanya ditentukan oleh satu orang. Setiap anggota perlu memiliki tanggung jawab dan berpartisipasi dalam proses pengerjaan.
 
-Pada akhirnya, keberhasilan komunikasi bukan hanya tentang pesan yang berhasil disampaikan, melainkan juga tentang bagaimana setiap anggota dapat memahami satu sama lain dan bekerja sama untuk mencapai tujuan bersama.
+AI dapat membantu mengevaluasi rancangan komunikasi, tetapi kemampuan berpikir, berkomunikasi, dan mengambil keputusan tetap menjadi tanggung jawab manusia.
+
+Pada akhirnya, komunikasi yang baik bukan hanya tentang menyampaikan pesan, tetapi juga tentang bagaimana seluruh anggota dapat bekerja sama untuk mencapai tujuan bersama.
 
 ## 14. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|---:|---|
-| Person & Character | 4 | Memetakan pihak yang terlibat, peran, tujuan, dan kondisi masing-masing tanpa langsung membuat asumsi. |
-| Objective & State | 4 | Menentukan permasalahan komunikasi dan desired state yang ingin dicapai dalam kelompok. |
-| Repertoire, Language & AI | 4 | Menyusun communication script, memilih strategi bahasa, serta menggunakan AI untuk mengevaluasi pesan. |
-| Response & Adaptation | 4 | Mengidentifikasi kemungkinan respons anggota dan menyiapkan alternatif adaptasi komunikasi. |
-| Agreement, Action & Relationship | 4 | Merancang usulan kesepakatan, tindakan, dan cara menjaga hubungan antaranggota kelompok. |
+| Person & Character | 4 | Memetakan karakter dan kondisi anggota berdasarkan pengalaman tanpa langsung membuat asumsi mengenai alasan mereka. |
+| Objective & State | 4 | Menentukan tujuan komunikasi, pembagian tanggung jawab, dan kondisi koordinasi yang ingin dicapai. |
+| Repertoire, Language & AI | 4 | Menggunakan pengingat, diskusi, klarifikasi, dan AI sebagai evaluator rancangan komunikasi. |
+| Response & Adaptation | 3 | Menyesuaikan pendekatan dari pengingat menjadi diskusi bersama dan meminta bantuan asisten dosen, tetapi belum memiliki observer feedback formal. |
+| Agreement, Action & Relationship | 4 | Terdapat pembagian tugas, persetujuan anggota, koordinasi yang berjalan baik, serta tidak adanya protes atau perubahan pembagian tugas yang berarti. |
 
-**Total Skor: 20/20 — Lanjut**
+**Total Skor: 19/20 — Lanjut**
 
 ### Refleksi Self-Assessment
 
-Saya menilai bahwa saya sudah mampu mengintegrasikan berbagai materi komunikasi yang telah dipelajari, mulai dari memahami karakter dan kondisi orang lain, menentukan tujuan komunikasi, memilih bahasa yang tepat, hingga merancang tindakan dan menjaga hubungan.
+Saya menilai bahwa saya sudah mampu mengintegrasikan berbagai materi komunikasi yang dipelajari selama satu semester ke dalam pengalaman tugas kelompok.
 
-Saya juga memahami bahwa rancangan komunikasi yang baik belum tentu membuktikan keberhasilan komunikasi secara langsung. Masih diperlukan pelaksanaan, respons nyata, dan evaluasi untuk mengetahui apakah strategi yang dibuat benar-benar berhasil.
+Saya belajar bahwa komunikasi tidak cukup hanya dengan menyampaikan pengingat. Diperlukan kemampuan memahami kondisi anggota, membahas kesulitan bersama, menyesuaikan tindakan, dan menjaga hubungan selama pengerjaan tugas.
 
-Melalui pembelajaran ini, saya ingin menjadi pribadi yang tidak hanya mampu menyampaikan pendapat, tetapi juga bisa mendengarkan, memahami orang lain, dan mencari solusi bersama. Saya juga belajar bahwa AI dapat membantu proses tersebut, tetapi kemampuan berkomunikasi dan mengambil keputusan tetap harus dikembangkan oleh diri sendiri.
+Saya juga memahami bahwa pengalaman komunikasi perlu dievaluasi berdasarkan bukti yang benar-benar tersedia. Dalam capstone ini, saya belum memiliki observer feedback formal sehingga masih terdapat ruang untuk meningkatkan kualitas dokumentasi dan evaluasi performa komunikasi.
+
+Ke depannya, saya ingin menjadi pribadi yang tidak hanya aktif dalam koordinasi, tetapi juga mampu mendengarkan, memahami orang lain, dan membangun kerja sama yang lebih baik.

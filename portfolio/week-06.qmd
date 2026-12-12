@@ -2,199 +2,124 @@
 title: "Target–Attention Challenge"
 week: 6
 status: "Siap dinilai"
-self_score: "20"
+self_score: "19"
 assessor_score: "-"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Target map, attention pitch, response, state assessment, dan adaptation dalam koordinasi tugas kelompok."
 categories: [TAIDA, Attention]
 ---
 
 # Target–Attention Challenge
 
-## 1. Latar Belakang
+[TAIDA](https://florycasta.github.io/kipp-students/portfolio/index.html#category=TAIDA)
 
-Dalam pengerjaan tugas kelompok, komunikasi dan koordinasi merupakan hal yang penting agar setiap anggota dapat menyelesaikan tanggung jawabnya dengan baik. Setiap anggota perlu memberikan informasi mengenai perkembangan tugas, kendala yang dihadapi, dan bagian pekerjaan yang sudah diselesaikan.
+[Attention](https://florycasta.github.io/kipp-students/portfolio/index.html#category=Attention)
 
-Namun, selama bekerja dalam kelompok, saya menemukan adanya masalah dalam komunikasi dan pembagian tanggung jawab. Beberapa anggota kelompok cukup sulit dihubungi ketika sedang dilakukan koordinasi. Mereka juga cenderung memberikan perkembangan pekerjaan ketika sudah mendekati deadline.
+Target map dan attention pitch kepada anggota kelompok yang sering mengerjakan tugas mendekati deadline, dengan fokus pada kesadaran terhadap dampak keterlambatan bagi koordinasi kelompok.
 
-Kondisi tersebut membuat saya kesulitan mengetahui sejauh mana pekerjaan setiap anggota sudah berjalan. Selain itu, ketika tidak ada perkembangan yang jelas, saya menjadi khawatir karena tugas kelompok harus diselesaikan bersama-sama. Jika ada anggota yang terlambat mengerjakan bagiannya, anggota lain juga dapat terkena dampaknya.
+## Kompetensi target
 
-Awalnya, saya mencoba mengatasi masalah tersebut dengan menghubungi anggota yang bersangkutan dan menanyakan perkembangan pekerjaannya. Akan tetapi, cara tersebut belum memberikan perubahan yang berarti. Masalah yang sama masih sering terjadi pada pengerjaan tugas berikutnya.
+Memilih target person yang paling relevan dan membuat target mengakui bahwa masalah yang dibahas berpengaruh terhadap pekerjaan bersama melalui komunikasi yang didukung pengalaman konkret.
 
-Dari pengalaman tersebut, saya menyadari bahwa masalahnya bukan hanya tentang anggota yang terlambat mengerjakan tugas, tetapi juga kurangnya komunikasi dan kesadaran mengenai dampak keterlambatan terhadap anggota kelompok lainnya.
+## Evidence wajib
 
-## 2. Identifikasi Masalah
+- Target map dan alasan memilih satu target.
+- Problem/opportunity pitch serta evidence.
+- Response, state sesudah pitch, dan adaptation.
 
-Masalah utama yang saya temukan adalah kurang konsistennya komunikasi dan pemberian perkembangan tugas dari beberapa anggota kelompok.
+## Konteks performance
 
-Beberapa kondisi yang sering terjadi antara lain:
+**Setting:** Koordinasi pengerjaan tugas besar kelompok OOP. Kelompok terdiri dari empat orang: saya, Akmal, Davin, dan Fawaz. Dalam proses pengerjaan, pembagian tugas dan koordinasi dilakukan melalui komunikasi kelompok. Masalah yang menjadi perhatian saya adalah perkembangan pekerjaan yang tidak selalu disampaikan sejak awal sehingga anggota lain kesulitan memperkirakan kondisi tugas secara keseluruhan.
 
-1. Anggota kelompok sulit dihubungi ketika sedang dilakukan koordinasi.
-2. Perkembangan pekerjaan tidak disampaikan secara rutin.
-3. Anggota kelompok baru mulai aktif ketika deadline sudah dekat.
-4. Ketika ditanyakan mengenai perkembangan tugas, mereka biasanya menjelaskan bahwa sedang memiliki kesibukan atau tugas lain.
-5. Pekerjaan yang belum selesai terkadang membuat anggota lain harus ikut membantu agar tugas kelompok dapat dikumpulkan tepat waktu.
+**Persons dan relationship:** Saya merupakan anggota kelompok yang ikut menginisiasi pembagian tugas dan koordinasi. Akmal relatif aktif dalam pengerjaan. Davin cenderung baru mulai mengerjakan bagiannya ketika waktu pengumpulan sudah dekat, sedangkan Fawaz masih berinteraksi dan mengajukan pertanyaan, tetapi kontribusi dan penyelesaian bagiannya perlu terus dipantau. Hubungan kami adalah rekan satu kelompok yang perlu bekerja sama untuk menghasilkan satu tugas bersama; saya tidak memiliki kewenangan formal untuk memerintah anggota lain.
 
-Masalah ini cukup mengganggu karena pengerjaan tugas kelompok membutuhkan kontribusi dari semua anggota. Jika satu orang tidak memberikan perkembangan, anggota lain akan kesulitan menyesuaikan pekerjaan dan memperkirakan apakah tugas dapat selesai sesuai jadwal.
+**Objective dan initial state:** Tujuan saya pada tahap ini bukan langsung menyalahkan anggota atau mengambil alih pekerjaan mereka, melainkan membuat target menyadari bahwa memulai pekerjaan terlalu dekat dengan deadline dapat menghambat koordinasi, pemeriksaan hasil, dan integrasi pekerjaan kelompok. Saya ingin membangun pemahaman bersama mengenai pentingnya memulai pekerjaan lebih awal dan memberikan perkembangan secara jelas.
 
-Saya juga menyadari bahwa hanya mengingatkan anggota untuk segera mengerjakan tugas belum tentu cukup. Perlu ada komunikasi yang lebih jelas agar setiap anggota memahami tanggung jawabnya dan mengetahui kapan harus memberikan perkembangan pekerjaan.
+## Evidence
 
-## 3. Target Mapping
+Evidence pada bagian ini disusun berdasarkan pengalaman pengerjaan tugas kelompok yang saya alami. Uraian percakapan ditulis sebagai rekonstruksi/parafrasa dari inti interaksi, bukan transkrip verbatim. Saya tidak mencantumkan kutipan langsung, tanggal, atau media percakapan yang tidak dapat saya pastikan kembali.
 
-Sebelum menentukan target utama, saya mencoba mengidentifikasi beberapa pihak yang berkaitan dengan masalah tersebut.
+**1. Target map sebelum percakapan:**
 
-| Target | Hubungan dengan Masalah | Alasan |
-|---|---|---|
-| Diri sendiri | Salah satu anggota kelompok yang terdampak | Saya perlu memastikan pekerjaan saya sendiri berjalan dan ikut menjaga koordinasi kelompok. |
-| Anggota yang sulit dihubungi | Pihak yang mengalami masalah komunikasi dan keterlambatan pengerjaan | Perkembangan pekerjaannya sering tidak diketahui dan cenderung baru terlihat mendekati deadline. |
-| Ketua kelompok | Pihak yang membantu mengatur koordinasi | Ketua kelompok memiliki peran dalam pembagian tugas dan pemantauan perkembangan pekerjaan. |
-| Anggota kelompok lainnya | Pihak yang ikut terdampak | Keterlambatan satu anggota dapat memengaruhi pembagian pekerjaan dan beban anggota lainnya. |
+| Person / Character | Relevance & dampak yang dialami | Pengaruh | Authority | Current TAIDA state |
+| --- | --- | --- | --- | --- |
+| **Davin** — anggota kelompok | Cenderung mulai mengerjakan bagian tugas mendekati deadline sehingga waktu untuk pemeriksaan dan integrasi menjadi terbatas | Tinggi terhadap kelancaran bagian tugas yang menjadi tanggung jawabnya | Memiliki kendali atas pengaturan waktu dan penyelesaian bagiannya sendiri | **Problem aware awal**: mengakui kebiasaannya mengerjakan mendekati deadline |
+| **Akmal** — anggota kelompok | Relatif aktif dalam pengerjaan dan koordinasi | Berpengaruh terhadap kemajuan tugas bersama | Bertanggung jawab atas bagian tugasnya | **Action** pada bagian pekerjaan yang ditangani |
+| **Fawaz** — anggota kelompok | Masih berinteraksi dan bertanya, tetapi perkembangan penyelesaian tugas perlu dipantau | Berpengaruh terhadap kelengkapan hasil kelompok | Bertanggung jawab atas bagian tugasnya | **Attention / Interest** terhadap koordinasi tugas, berdasarkan interaksi yang terlihat |
+| **Saya** — anggota kelompok | Mengalami dampak ketika perkembangan pekerjaan anggota lain belum jelas dan waktu integrasi semakin sempit | Dapat menginisiasi koordinasi dan mengusulkan pembagian tugas | Tidak memiliki otoritas formal atas anggota lain | **Action** dalam mengupayakan koordinasi dan penyelesaian tugas |
 
-Berdasarkan pemetaan tersebut, saya memilih anggota kelompok yang sulit dihubungi dan sering mengerjakan tugas mendekati deadline sebagai target utama.
+**Alasan memilih satu target awal (Davin):** Saya memilih Davin karena pola memulai pekerjaan mendekati deadline paling jelas berkaitan dengan masalah waktu koordinasi dan integrasi tugas. Ketika suatu bagian baru dikerjakan menjelang pengumpulan, kelompok memiliki lebih sedikit waktu untuk memeriksa hasil, menggabungkan pekerjaan, dan memperbaiki kesalahan. Saya tidak memilih Akmal karena ia relatif aktif dalam pengerjaan. Fawaz tetap perlu diperhatikan, tetapi ia masih berinteraksi dan mengajukan pertanyaan. Karena itu, Davin menjadi target yang paling relevan untuk membahas dampak kebiasaan menunda pengerjaan terhadap proses kelompok.
 
-Saya memilih target tersebut karena masalah yang ingin saya selesaikan berkaitan langsung dengan kebiasaan mereka dalam berkomunikasi dan menyelesaikan tanggung jawab kelompok.
+**2. Attention pitch (inti pesan yang disampaikan):**
 
-Menurut saya, akan lebih efektif jika saya mencoba berkomunikasi langsung dengan pihak yang mengalami masalah tersebut daripada hanya membicarakannya dengan anggota kelompok lainnya.
+Saya mengarahkan pembicaraan pada dampak perilaku terhadap pekerjaan kelompok, bukan pada penilaian pribadi terhadap Davin. Inti pesan yang saya sampaikan adalah bahwa ketika pekerjaan baru dimulai mendekati deadline, anggota lain menjadi sulit mengetahui perkembangan bagian tersebut. Waktu untuk mengecek, mengintegrasikan, dan memperbaiki hasil juga menjadi lebih sempit.
 
-## 4. Attention Pitch
+Saya juga menekankan bahwa memberikan kabar perkembangan, meskipun pekerjaan belum selesai, akan membantu anggota lain memahami kondisi tugas dan menyesuaikan pekerjaan masing-masing. Dengan begitu, koordinasi tidak hanya terjadi ketika deadline sudah dekat.
 
-Setelah menentukan target, saya mencoba mengajak anggota kelompok yang bersangkutan untuk lebih memperhatikan masalah komunikasi dan keterlambatan pengerjaan tugas.
+**3. Rekonstruksi respons dan adaptation:**
 
-Saya menyampaikan bahwa ketika mereka tidak memberikan perkembangan pekerjaan, anggota kelompok lain menjadi kesulitan mengetahui kondisi tugas secara keseluruhan. Kami juga tidak dapat memastikan apakah pekerjaan mereka sudah berjalan atau masih mengalami kendala.
+Dalam interaksi mengenai kebiasaan pengerjaan tersebut, Davin mengakui bahwa dirinya memang sering mengerjakan tugas mendekati deadline. Pengakuan ini penting karena menunjukkan bahwa masalah yang saya sampaikan bukan hanya penilaian sepihak dari saya; target juga mengenali pola perilaku yang sedang dibicarakan.
 
-Saya tidak hanya meminta mereka untuk segera menyelesaikan tugas, tetapi juga menjelaskan pentingnya memberikan kabar secara rutin. Menurut saya, memberikan informasi singkat mengenai perkembangan pekerjaan jauh lebih baik daripada tidak memberikan kabar sama sekali.
+Saya kemudian mengarahkan koordinasi pada pembagian pekerjaan yang lebih jelas dan pengaturan waktu pengerjaan. Saya mengusulkan pembagian bagian tugas serta jadwal agar setiap anggota mengetahui tanggung jawabnya. Anggota kelompok menyetujui usulan pembagian tersebut dengan memberikan respons "oke". Saya juga memberi ruang bagi anggota untuk memilih bagian yang akan dikerjakan agar pembagian tugas dapat diterima dan dipahami bersama.
 
-Saya juga mengusulkan dua hal sebagai solusi:
+Saya tidak menganggap persetujuan tersebut sebagai bukti bahwa kebiasaan menunda sudah berubah. Persetujuan menunjukkan bahwa usulan pembagian tugas diterima, sedangkan konsistensi pelaksanaannya tetap perlu dilihat dari perkembangan pekerjaan berikutnya.
 
-1. **Pembagian tugas yang lebih jelas.** Setiap anggota perlu mengetahui bagian pekerjaan yang menjadi tanggung jawabnya sehingga tidak terjadi kebingungan mengenai siapa yang harus mengerjakan suatu bagian.
-2. **Jadwal update perkembangan tugas.** Setiap anggota diharapkan memberikan informasi mengenai progres pekerjaannya secara berkala, sehingga anggota lain dapat mengetahui apakah pekerjaan berjalan sesuai rencana atau mengalami kendala.
+**4. Perubahan Target Map / State sesudah percakapan:**
 
-Dengan cara tersebut, saya berharap anggota kelompok dapat memahami bahwa komunikasi bukan hanya diperlukan ketika tugas sudah hampir selesai, tetapi juga selama proses pengerjaan berlangsung.
+- **State Davin sebelum pembahasan:** Pola pengerjaan mendekati deadline sudah terlihat dari pengalaman koordinasi kelompok, tetapi tingkat kesadarannya terhadap dampak bagi anggota lain belum dapat dipastikan.
+- **State Davin sesudah pembahasan:** **Attention / problem awareness lebih jelas.** Davin mengakui bahwa ia memang sering mengerjakan tugas mendekati deadline. Pengakuan ini menunjukkan bahwa ia mengenali perilaku yang dibicarakan, tetapi belum otomatis membuktikan perubahan kebiasaan.
+- **Tindakan kelompok setelah pembahasan:** Pembagian tugas dan jadwal pengerjaan diusulkan agar tanggung jawab setiap anggota lebih jelas. Anggota menyetujui pembagian tersebut.
+- **Batas kesimpulan:** Saya belum dapat menyatakan bahwa masalah keterlambatan selesai sepenuhnya hanya berdasarkan pengakuan dan persetujuan. Perubahan perilaku perlu dinilai dari pelaksanaan tugas berikutnya.
 
-## 5. Respons Target
+## Analisis komunikasi
 
-Ketika saya menanyakan perkembangan pekerjaan, beberapa anggota yang bersangkutan biasanya mengakui bahwa mereka memang belum memberikan update. Mereka juga menjelaskan bahwa terkadang sedang memiliki tugas lain atau kesibukan sehingga belum sempat mengerjakan bagian tugas kelompok.
+| Elemen | Evidence dan analisis |
+| --- | --- |
+| **Person & character** | Saya memetakan anggota berdasarkan peran dan pola kontribusi yang saya amati. Davin dipilih karena kebiasaan memulai pekerjaan mendekati deadline berdampak langsung pada waktu integrasi. Saya juga mempertimbangkan bahwa saya adalah rekan setara, bukan atasan, sehingga pendekatan yang digunakan perlu berupa ajakan koordinasi dan pembahasan dampak, bukan perintah. |
+| **Objective & state** | Tujuan komunikasi dibatasi pada tahap Target–Attention: membuat masalah keterlambatan dan dampaknya menjadi perhatian target. Pengakuan Davin bahwa ia sering mengerjakan tugas mendekati deadline merupakan indikasi kesadaran terhadap perilaku tersebut. Namun, saya tidak menyamakan kesadaran dengan perubahan perilaku atau komitmen jangka panjang. |
+| **Repertoire & language** | Saya menggunakan pendekatan yang berfokus pada dampak terhadap pekerjaan bersama. Pesan diarahkan pada keterbatasan waktu pemeriksaan, integrasi, dan perbaikan ketika pekerjaan dimulai terlalu dekat dengan deadline. Saya menghindari menjadikan pembicaraan sebagai serangan terhadap karakter Davin. |
+| **Response & adaptation** | Respons penting dari Davin adalah pengakuan bahwa ia memang sering mengerjakan tugas mendekati deadline. Setelah itu, saya mengarahkan pembicaraan pada pembagian tugas dan jadwal yang lebih jelas. Adaptasi ini mengubah pembicaraan dari sekadar mengingatkan menjadi upaya mengatur proses kerja bersama. |
+| **Agreement/action** | Usulan pembagian tugas dan jadwal disetujui anggota kelompok. Persetujuan ini memberi dasar koordinasi yang lebih jelas. Namun, kesepakatan tersebut masih perlu dibuktikan melalui pelaksanaan dan ketepatan waktu setiap bagian; saya tidak mengklaim bahwa seluruh masalah langsung terselesaikan. |
+| **Relationship outcome** | Saya berusaha menjaga hubungan kerja dengan membahas perilaku dan dampaknya, bukan memberi label negatif kepada anggota. Memberi kesempatan anggota memilih bagian tugas juga membantu membangun rasa memiliki terhadap pembagian pekerjaan. Pada saat yang sama, saya belajar bahwa menjaga hubungan tidak berarti mengabaikan tanggung jawab dan tenggat. |
 
-Dari respons tersebut, saya mengetahui bahwa mereka bukan sepenuhnya tidak menyadari adanya keterlambatan. Mereka mengetahui bahwa belum memberikan perkembangan pekerjaan, tetapi kesibukan lain menjadi salah satu alasan yang mereka sampaikan.
+## Penggunaan AI
 
-Ketika saya mengusulkan pembagian tugas yang lebih jelas dan jadwal update, mereka biasanya memberikan respons seperti "oke". Respons tersebut menunjukkan bahwa mereka menerima usulan yang saya sampaikan.
+AI digunakan sebagai alat bantu sebelum dan sesudah proses komunikasi untuk mengevaluasi kualitas pendekatan yang saya gunakan dalam menghadapi masalah koordinasi kelompok.
 
-Namun, saya menyadari bahwa persetujuan secara lisan belum tentu berarti solusi tersebut benar-benar diterapkan. Dalam praktiknya, setelah menyetujui usulan tersebut, beberapa anggota masih belum konsisten memberikan perkembangan pekerjaan.
+1. **Peran AI yang dipilih:** AI berperan sebagai *Coach/Checker* untuk membantu mengevaluasi cara saya menyampaikan masalah kepada Davin, terutama agar pesan yang disampaikan tidak terkesan menyalahkan anggota kelompok secara personal.
 
-Mereka tetap cenderung baru aktif ketika deadline sudah dekat. Akibatnya, saya masih harus menghubungi dan mengingatkan mereka agar segera menyelesaikan bagian tugas masing-masing.
+2. **Mengapa menggunakan AI:** AI digunakan untuk memeriksa apakah pendekatan komunikasi saya sudah berfokus pada masalah dan dampaknya terhadap kelompok, bukan sekadar menuntut anggota menyelesaikan pekerjaan lebih cepat. AI juga membantu mengevaluasi apakah pembagian tugas dan jadwal pengerjaan sudah dijelaskan secara cukup jelas.
 
-## 6. State Assessment
+3. **Data dan authority yang diberikan:** Saya memberikan konteks umum mengenai dinamika kelompok, pembagian tugas, serta kendala koordinasi yang terjadi selama pengerjaan tugas OOP. AI tidak diberikan kewenangan untuk menentukan siapa yang bersalah, menilai kontribusi anggota secara sepihak, ataupun mengambil keputusan atas nama kelompok.
 
-Berdasarkan respons yang saya terima, saya mencoba menilai apakah target sudah mulai menyadari pentingnya masalah yang saya sampaikan.
+4. **Apa yang diterima dan ditolak manusia:** Saya menggunakan masukan AI untuk memperjelas penyampaian masalah dan menyusun refleksi berdasarkan pengalaman. Namun, saya tidak menjadikan seluruh saran AI sebagai fakta. Pengakuan Davin mengenai kebiasaannya mengerjakan tugas mendekati deadline dan persetujuan anggota terhadap pembagian tugas tetap merujuk pada pengalaman komunikasi yang saya alami sendiri.
 
-Ada beberapa hal yang dapat saya amati:
+5. **Siapa yang bertanggung jawab:** Saya tetap bertanggung jawab atas seluruh isi portfolio, termasuk keakuratan pengalaman, interpretasi respons anggota, dan keputusan komunikasi yang diambil. AI hanya menjadi alat bantu evaluasi, bukan pengganti penilaian dan tanggung jawab saya sebagai anggota kelompok.
 
-- Target mengakui bahwa mereka belum memberikan perkembangan pekerjaan.
-- Target menjelaskan alasan keterlambatan, seperti adanya tugas lain atau kesibukan.
-- Target memberikan respons positif ketika saya mengusulkan pembagian tugas dan jadwal update.
-- Namun, kebiasaan memberikan perkembangan pekerjaan secara rutin belum berubah secara konsisten.
+## Feedback dan tindak lanjut
 
-Dari hal tersebut, saya menilai bahwa target sudah menunjukkan respons terhadap masalah yang saya sampaikan. Mereka mengetahui bahwa kurangnya update menjadi salah satu masalah dalam koordinasi kelompok.
+**Pembelajaran dari respons target:** Pengakuan Davin bahwa ia sering mengerjakan tugas mendekati deadline membantu saya melihat bahwa pembicaraan sudah menyentuh perilaku yang relevan. Namun, pengakuan tersebut belum cukup untuk menyimpulkan bahwa ia telah mengubah kebiasaannya.
 
-Akan tetapi, saya belum dapat menyimpulkan bahwa mereka benar-benar memahami dampak masalah tersebut atau sudah memiliki komitmen yang kuat untuk mengubah kebiasaannya.
+**Adaptation/tindak lanjut:** Saya mengarahkan koordinasi pada pembagian tugas dan jadwal pengerjaan yang lebih jelas. Pada pengerjaan berikutnya, saya perlu memantau perkembangan secara bertahap, bukan hanya menanyakan hasil ketika deadline sudah dekat. Jika ada bagian yang belum berjalan, saya perlu menanyakan kendalanya lebih awal dan menyepakati langkah berikutnya bersama anggota yang bersangkutan.
 
-Hal ini terlihat dari perilaku mereka setelah menyetujui usulan saya. Walaupun sudah mengatakan "oke", mereka masih sering mengerjakan tugas mendekati deadline.
+**Next practice:** Sejak awal pengerjaan, saya akan mengajak kelompok menetapkan tenggat internal sebelum tenggat pengumpulan, meminta update singkat pada titik-titik yang disepakati, dan menyediakan waktu khusus untuk integrasi serta pemeriksaan hasil. Saya juga akan membedakan antara anggota yang belum memahami tugas, anggota yang mengalami kendala, dan anggota yang menunda pengerjaan agar respons saya sesuai dengan penyebab masalahnya.
 
-Dengan demikian, terdapat perbedaan antara respons yang diberikan secara lisan dengan tindakan yang dilakukan setelahnya. Bagi saya, hal ini menjadi pengingat bahwa keberhasilan komunikasi tidak cukup dinilai dari apakah seseorang menyetujui suatu usulan, tetapi juga perlu dilihat dari perubahan perilakunya.
+## Self-assessment
 
-## 7. Adaptation
+| Dimensi | Skor 1–4 | Evidence singkat |
+| --- | :---: | --- |
+| **Person & Character** | 4 | Saya memetakan peran dan pola kontribusi anggota, lalu memilih Davin berdasarkan relevansi perilakunya terhadap koordinasi kelompok. |
+| **Objective & State** | 4 | Tujuan komunikasi dibatasi pada tahap Attention. Pengakuan Davin digunakan sebagai indikasi kesadaran, tanpa mengklaim bahwa perubahan perilaku sudah terjadi. |
+| **Repertoire, Language & AI** | 4 | Saya menggunakan pesan yang berfokus pada dampak pekerjaan, menghindari pelabelan personal, dan menggunakan AI sebatas alat bantu pemeriksaan struktur serta kejelasan analisis. |
+| **Response & Adaptation** | 4 | Saya memperhatikan pengakuan Davin dan mengarahkan tindak lanjut pada pembagian tugas serta jadwal pengerjaan yang lebih jelas. |
+| **Agreement, Action & Relationship** | 3 | Pembagian tugas dan jadwal disetujui anggota serta hubungan kerja tetap dijaga. Namun, bukti tindak lanjut dan konsistensi pelaksanaan kesepakatan masih terbatas. |
 
-### 7.1 Menyesuaikan Cara Koordinasi
+**Total: 19 / 20 — Lanjut.**
 
-Ketika saya melihat bahwa usulan awal belum berjalan dengan baik, saya mencoba menyesuaikan cara koordinasi.
+Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah mampu memilih target yang relevan, menyampaikan masalah dengan berfokus pada dampaknya, dan menggunakan respons target untuk menyesuaikan pendekatan. Saya juga memahami bahwa pengakuan terhadap masalah dan persetujuan atas pembagian tugas belum otomatis menghasilkan perubahan perilaku. Hal yang masih perlu saya tingkatkan adalah memastikan kesepakatan dijalankan secara konsisten dan mengevaluasi perkembangan pekerjaan sebelum mendekati deadline.
 
-Saya tidak hanya menunggu anggota kelompok memberikan perkembangan pekerjaan, tetapi juga mulai lebih aktif menghubungi mereka melalui grup chat. Saya menandai anggota yang belum memberikan update agar mereka mengetahui bahwa bagian pekerjaannya masih perlu diselesaikan.
+### Assessment dosen
 
-Saya juga kembali mengingatkan agar pekerjaan tidak ditunda sampai mendekati deadline. Menurut saya, menyelesaikan pekerjaan lebih awal akan memberikan waktu bagi anggota lain untuk memeriksa hasilnya dan memperbaiki bagian yang masih kurang.
-
-### 7.2 Mengingatkan Secara Langsung
-
-Ketika anggota kelompok masih belum menunjukkan perkembangan, saya mencoba mengingatkan mereka secara langsung melalui grup chat.
-
-Saya melakukan hal tersebut karena jika hanya menunggu, ada kemungkinan pekerjaan baru diselesaikan ketika waktu pengumpulan sudah semakin dekat.
-
-Meskipun begitu, saya berusaha agar pengingat yang diberikan tetap berfokus pada penyelesaian tugas dan tanggung jawab masing-masing anggota, bukan sekadar menyalahkan mereka.
-
-### 7.3 Membantu Penyelesaian Pekerjaan
-
-Dalam beberapa kondisi, anggota kelompok tetap belum menyelesaikan pekerjaannya sampai mendekati deadline. Akhirnya, saya ikut membantu menyelesaikan bagian yang belum selesai agar tugas kelompok tetap dapat dikumpulkan.
-
-Saya melakukan hal tersebut karena hasil akhir tugas merupakan tanggung jawab kelompok. Jika pekerjaan tidak selesai, seluruh anggota dapat terkena dampaknya.
-
-Namun, saya juga menyadari bahwa tindakan tersebut bukan solusi jangka panjang. Jika saya terus mengambil alih pekerjaan anggota lain, masalah pembagian tanggung jawab dan keterlambatan tidak akan benar-benar terselesaikan.
-
-### 7.4 Evaluasi melalui Peer Evaluation
-
-Pada akhir kegiatan, asdos/aslab memberikan form peer evaluation yang harus diisi oleh masing-masing anggota kelompok untuk menilai kontribusi anggota lainnya.
-
-Setiap anggota mengisi penilaiannya sendiri-sendiri. Hasil penilaian tersebut tidak dibagikan oleh asdos/aslab kepada anggota kelompok.
-
-Berdasarkan pengalaman saya selama bekerja dalam kelompok, saya memberikan penilaian 2 dari 5 kepada anggota yang kontribusinya kurang memuaskan. Penilaian tersebut saya berikan karena anggota yang bersangkutan kurang konsisten dalam memberikan perkembangan pekerjaan dan cenderung menyelesaikan tanggung jawabnya mendekati deadline.
-
-Penilaian ini merupakan evaluasi pribadi saya berdasarkan pengalaman selama proses pengerjaan tugas kelompok. Saya tidak menganggapnya sebagai satu-satunya ukuran kinerja seseorang, tetapi sebagai bentuk penilaian terhadap kontribusi yang saya amati selama bekerja bersama.
-
-## 8. Hasil dan Dampak
-
-Setelah mencoba beberapa cara tersebut, saya melihat bahwa masalah koordinasi belum sepenuhnya terselesaikan.
-
-Anggota yang bersangkutan memang memberikan respons ketika dihubungi dan biasanya menyetujui usulan pembagian tugas serta jadwal update. Namun, dalam pelaksanaannya, mereka masih sering kembali pada kebiasaan lama, yaitu baru aktif ketika deadline sudah dekat.
-
-Akibatnya, saya masih perlu menandai mereka di grup chat, memberikan pengingat, dan terkadang membantu menyelesaikan pekerjaan yang belum selesai.
-
-Dari sisi pengerjaan tugas, bantuan tersebut membuat pekerjaan kelompok tetap dapat diselesaikan. Namun, dari sisi pembagian tanggung jawab, kondisi tersebut belum ideal karena beban pekerjaan menjadi kurang seimbang.
-
-Saya menyadari bahwa perubahan perilaku anggota kelompok tidak dapat terjadi hanya melalui satu kali percakapan. Dibutuhkan komunikasi yang konsisten dan kesediaan setiap anggota untuk menjalankan kesepakatan yang sudah dibuat.
-
-## 9. Refleksi Pribadi
-
-Dari pengalaman ini, saya belajar bahwa menyampaikan masalah kepada orang lain membutuhkan cara komunikasi yang tepat. Saya tidak bisa hanya mengatakan bahwa seseorang kurang aktif atau terlambat mengerjakan tugas tanpa menjelaskan dampaknya terhadap pekerjaan kelompok.
-
-Saya juga belajar bahwa solusi yang disepakati secara lisan belum tentu langsung diterapkan. Ketika anggota kelompok mengatakan "oke", saya sempat berharap bahwa mereka akan mulai memberikan perkembangan pekerjaan secara rutin. Namun, kenyataannya kebiasaan tersebut masih sering terulang.
-
-Hal ini membuat saya memahami bahwa dalam proses komunikasi, saya perlu memperhatikan respons dan tindakan target setelah percakapan berlangsung. Persetujuan saja belum cukup untuk menunjukkan bahwa masalah sudah benar-benar dipahami dan diselesaikan.
-
-Selain itu, saya menyadari bahwa terlalu sering membantu menyelesaikan pekerjaan anggota lain juga dapat menjadi kebiasaan yang kurang baik. Walaupun tujuan saya adalah memastikan tugas kelompok selesai, saya tetap perlu menjaga agar setiap anggota bertanggung jawab terhadap bagian pekerjaannya sendiri.
-
-Ke depannya, saya ingin melakukan koordinasi sejak awal pengerjaan tugas, menetapkan pembagian pekerjaan dan tenggat internal yang lebih jelas, serta meminta setiap anggota memberikan update secara berkala. Saya juga perlu lebih tegas dalam mengingatkan tanggung jawab masing-masing anggota tanpa harus selalu mengambil alih pekerjaan mereka.
-
-Menurut saya, pengalaman ini mengajarkan bahwa komunikasi kelompok bukan hanya tentang menyampaikan informasi, tetapi juga memastikan bahwa setiap anggota memahami tanggung jawabnya dan menjalankan kesepakatan yang telah dibuat.
-
-## 10. Penggunaan AI
-
-AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
-
-AI membantu saya melihat struktur evidence yang masih kurang jelas dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
-
-Namun, pengalaman TPB Cup 2025, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
-
-Saya tidak menggunakan AI untuk membuat pengalaman komunikasi yang tidak saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan fakta dalam portfolio.
-
-## 11. Kesimpulan
-
-Dalam pengalaman pengerjaan tugas kelompok ini, saya menghadapi masalah berupa kurangnya komunikasi dan keterlambatan beberapa anggota dalam menyelesaikan tanggung jawabnya.
-
-Saya memilih anggota yang sulit dihubungi sebagai target utama karena perilaku mereka berpengaruh langsung terhadap koordinasi kelompok. Saya mencoba menjelaskan dampak kurangnya update dan mengusulkan pembagian tugas serta jadwal perkembangan pekerjaan yang lebih jelas.
-
-Target memberikan respons positif dan mengakui bahwa mereka belum rutin memberikan update. Namun, perubahan perilaku belum berjalan sesuai harapan karena mereka masih sering mengerjakan tugas mendekati deadline.
-
-Saya kemudian menyesuaikan pendekatan dengan memberikan pengingat secara langsung melalui grup chat dan membantu penyelesaian pekerjaan ketika diperlukan. Dari pengalaman tersebut, saya belajar bahwa membuat seseorang menyadari suatu masalah tidak selalu langsung menghasilkan perubahan perilaku.
-
-Ke depannya, saya perlu mengembangkan cara komunikasi yang lebih konsisten, memastikan kesepakatan benar-benar dijalankan, dan tetap menjaga tanggung jawab setiap anggota kelompok.
-
-## 12. Self-Assessment
-
-| **Dimensi** | **Skor 1–4** | **Evidence singkat** |
-|---|:---:|---|
-| Person & Character | 4 | Saya berusaha menjaga komunikasi dengan anggota kelompok dan tetap membantu agar tugas dapat diselesaikan bersama. |
-| Objective & State | 4 | Saya dapat mengidentifikasi masalah kurangnya komunikasi, mengetahui respons target, serta membedakan persetujuan secara lisan dengan perubahan perilaku. |
-| Repertoire, Language & AI | 4 | Repertoire disesuaikan dengan kebutuhan komunikasi, terdapat contoh perubahan language ketika character berubah, dan penggunaan AI dibatasi sebagai alat bantu refleksi serta penyusunan evidence. |
-| Response & Adaptation | 4 | Saya menyesuaikan cara koordinasi dengan memberikan pengingat secara langsung dan membantu penyelesaian pekerjaan ketika diperlukan. |
-| Agreement, Action & Relationship | 4 | Saya mengusulkan pembagian tugas dan jadwal update agar tanggung jawab setiap anggota lebih jelas, meskipun pelaksanaannya belum konsisten. |
-
-### **Total: 20/20 — Lanjut**
-
-Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengenali masalah, menentukan target, menyampaikan pesan, dan menyesuaikan pendekatan ketika solusi awal belum berjalan sesuai harapan. Saya juga menyadari bahwa masih ada hal yang perlu diperbaiki, terutama dalam memastikan kesepakatan benar-benar dijalankan dan menjaga batas tanggung jawab setiap anggota kelompok.
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
