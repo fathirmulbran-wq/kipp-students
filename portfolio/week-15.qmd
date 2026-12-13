@@ -30,6 +30,8 @@ Kondisi tersebut membuat saya merasa bahwa koordinasi perlu dilakukan secara leb
 
 Selain itu, ketika terdapat bagian tugas yang belum dipahami, kami membahasnya bersama melalui grup. Jika belum menemukan jawabannya, kami mencoba bertanya kepada asisten dosen.
 
+Dalam proses pembagian tugas, saya juga menyusun dokumen Google Docs yang berisi pembagian tanggung jawab setiap anggota. Dokumen tersebut kemudian saya tunjukkan kepada asisten dosen saat asistensi sambil menjelaskan pembagian tugas yang telah disusun.
+
 Dari pengalaman tersebut, saya belajar bahwa komunikasi kelompok bukan hanya tentang membagikan pekerjaan, tetapi juga memastikan setiap anggota dapat mengetahui perkembangan tugas, menyampaikan kesulitan, dan mencari solusi bersama.
 
 ## 2. Person, Character, dan State Map
@@ -61,11 +63,13 @@ Keberhasilan komunikasi tidak hanya dilihat dari selesainya tugas, tetapi juga d
 
 ## 4. Communication Performance Plan
 
-Dalam menjalankan koordinasi, saya menggunakan pendekatan komunikasi langsung melalui grup.
+Dalam menjalankan koordinasi, saya menggunakan pendekatan komunikasi langsung melalui grup dan dokumen pembagian tugas.
 
 | Tahap | Tindakan yang Dilakukan | Tujuan |
 |---|---|---|
 | Persiapan | Memahami pembagian pekerjaan dan kondisi pengerjaan tugas | Mengetahui hal yang perlu dikoordinasikan |
+| Pembagian tugas | Menyusun dokumen Google Docs yang berisi tanggung jawab setiap anggota | Memperjelas pembagian pekerjaan |
+| Validasi | Menunjukkan dokumen dan menjelaskan pembagian tugas kepada asisten dosen saat asistensi | Memastikan perencanaan pembagian tugas sudah cukup jelas |
 | Pengingat | Menandai seluruh anggota di grup untuk mengingatkan pengerjaan | Memastikan seluruh anggota mengetahui tanggung jawabnya |
 | Follow-up | Menandai anggota secara langsung jika bagiannya belum dikerjakan | Memperjelas siapa yang perlu menindaklanjuti pekerjaan |
 | Diskusi | Membahas bagian tugas yang belum dipahami melalui grup | Mencari pemahaman bersama |
@@ -75,6 +79,8 @@ Dalam menjalankan koordinasi, saya menggunakan pendekatan komunikasi langsung me
 Saya memilih pendekatan tersebut karena komunikasi melalui grup memungkinkan seluruh anggota mendapatkan informasi yang sama.
 
 Selain itu, menandai anggota secara langsung membuat pengingat menjadi lebih spesifik tanpa harus menyalahkan anggota tersebut di hadapan kelompok.
+
+Saya juga menggunakan dokumen pembagian tugas agar tanggung jawab setiap anggota dapat dilihat dengan lebih jelas. Ketika dokumen tersebut ditunjukkan kepada asisten dosen, saya sekaligus menjelaskan bagaimana pembagian pekerjaan dilakukan.
 
 ## 5. Language dan Communication Repertoire
 
@@ -87,9 +93,12 @@ Dalam proses koordinasi, terdapat beberapa bentuk komunikasi yang saya gunakan a
 | Clarifying | Membahas bagian yang belum dipahami | Memastikan pemahaman terhadap tugas |
 | Discussing | Mencari jawaban bersama melalui grup | Menyelesaikan kendala secara kolaboratif |
 | Seeking Help | Bertanya kepada asisten dosen ketika belum menemukan jawaban | Memperoleh penjelasan yang lebih tepat |
+| Explaining | Menjelaskan pembagian tugas kepada asisten dosen dengan menunjukkan Google Docs | Memperjelas alasan dan susunan pembagian pekerjaan |
 | Encouraging | Mengajak anggota untuk tetap berpartisipasi | Menjaga kerja sama kelompok |
 
 Pemilihan bahasa juga perlu disesuaikan dengan hubungan antaranggota. Saya berusaha menyampaikan pengingat secara langsung dan jelas agar tujuan komunikasi dapat dipahami tanpa membuat suasana kelompok menjadi tidak nyaman.
+
+Ketika berkomunikasi dengan asisten dosen, saya menjelaskan pembagian tugas dengan menunjukkan dokumen yang telah disusun agar penjelasannya lebih konkret dan mudah dipahami.
 
 ## 6. Communication Performance dan Evidence
 
@@ -101,25 +110,35 @@ Saya menandai seluruh anggota melalui grup untuk mengingatkan mereka agar menger
 
 Jika terdapat anggota yang belum mengerjakan bagiannya, saya menandai orang tersebut secara langsung agar pengingat lebih jelas dan tidak hanya menjadi pesan umum.
 
-### B. Membahas Kesulitan Bersama
+### B. Menyusun dan Menjelaskan Pembagian Tugas
+
+Saya menyusun dokumen Google Docs yang berisi pembagian tugas dan tanggung jawab setiap anggota kelompok.
+
+Dokumen tersebut tidak hanya digunakan sebagai panduan internal, tetapi juga saya tunjukkan kepada asisten dosen ketika sesi asistensi. Saya menjelaskan bagaimana pekerjaan dibagi kepada masing-masing anggota agar asisten dosen dapat memahami susunan pembagian tugas tersebut.
+
+Setelah melihat dokumen dan mendengarkan penjelasan saya, asisten dosen memberikan tanggapan bahwa pembagian tugas kelompok sudah bagus dan tinggal dieksekusi.
+
+Feedback tersebut menjadi masukan eksternal bahwa perencanaan pembagian tanggung jawab yang kami susun sudah cukup jelas untuk dilanjutkan ke tahap pengerjaan.
+
+### C. Membahas Kesulitan Bersama
 
 Ketika terdapat bagian tugas yang belum dipahami, kami membahasnya melalui grup.
 
 Saya tidak langsung menganggap bahwa satu orang harus menyelesaikan semua kesulitan sendiri. Kami mencoba mencari jawaban bersama agar anggota lain juga dapat memahami permasalahan tersebut.
 
-### C. Meminta Bantuan Asisten Dosen
+### D. Meminta Bantuan Asisten Dosen
 
 Jika pembahasan bersama belum menghasilkan jawaban, kami bertanya kepada asisten dosen.
 
 Menurut saya, langkah ini penting karena tidak semua masalah harus diselesaikan dengan menebak-nebak. Meminta bantuan kepada pihak yang lebih memahami materi merupakan bagian dari proses koordinasi yang baik.
 
-### D. Hasil Koordinasi
+### E. Hasil Koordinasi
 
 Selama proses tersebut, tidak terdapat protes atau perubahan pembagian tugas yang berarti. Koordinasi kelompok berjalan dengan baik dan setiap anggota mengetahui bagian pekerjaan masing-masing.
 
 Saya juga pernah mengusulkan pembagian tugas dan meminta anggota menentukan bagian yang ingin dikerjakan. Anggota kelompok kemudian mengisi bagian tugas masing-masing dan memberikan persetujuan melalui grup.
 
-Dengan demikian, koordinasi tidak hanya dilakukan melalui pengingat, tetapi juga melalui pembagian tanggung jawab dan komunikasi selama pengerjaan.
+Dengan demikian, koordinasi tidak hanya dilakukan melalui pengingat, tetapi juga melalui pembagian tanggung jawab, penjelasan kepada asisten dosen, dan komunikasi selama pengerjaan.
 
 ## 7. Decisive Adaptation dan Response
 
@@ -128,6 +147,8 @@ Salah satu bentuk penyesuaian komunikasi yang saya lakukan adalah ketika terdapa
 Saya tidak langsung memaksakan satu jawaban atau membiarkan anggota mencari solusi sendiri-sendiri. Kami membahas permasalahan tersebut melalui grup terlebih dahulu.
 
 Jika pembahasan belum menghasilkan jawaban, langkah berikutnya adalah bertanya kepada asisten dosen.
+
+Selain itu, saya juga menyesuaikan cara menyampaikan informasi berdasarkan pihak yang diajak berkomunikasi. Kepada anggota kelompok, saya menggunakan grup untuk mengingatkan dan membahas kendala. Sementara itu, ketika berkomunikasi dengan asisten dosen, saya menunjukkan dokumen pembagian tugas sekaligus menjelaskan susunannya agar dapat memperoleh masukan terhadap perencanaan yang telah dibuat.
 
 ### Proses Adaptasi
 
@@ -138,8 +159,11 @@ Jika pembahasan belum menghasilkan jawaban, langkah berikutnya adalah bertanya k
 | Terdapat bagian yang belum dipahami | Membahasnya bersama melalui grup | Mencari pemahaman bersama |
 | Jawaban belum ditemukan | Bertanya kepada asisten dosen | Mendapatkan penjelasan yang lebih tepat |
 | Pembagian tugas perlu diperjelas | Meminta anggota menentukan bagian masing-masing | Memastikan tanggung jawab lebih jelas |
+| Perencanaan pembagian tugas perlu mendapatkan masukan | Menunjukkan Google Docs dan menjelaskan pembagian kepada asisten dosen | Mendapatkan validasi terhadap susunan pembagian tugas |
 
 Dari pengalaman tersebut, saya belajar bahwa strategi komunikasi tidak harus selalu sama untuk setiap situasi. Ketika pengingat saja tidak cukup, komunikasi dapat dilanjutkan melalui diskusi atau meminta bantuan pihak lain.
+
+Saya juga memahami bahwa masukan dari pihak lain dapat membantu memastikan bahwa perencanaan yang dibuat sudah cukup jelas sebelum dilanjutkan ke tahap pengerjaan.
 
 ## 8. Agreement, Action, dan Relationship Outcome
 
@@ -150,33 +174,46 @@ Koordinasi yang dilakukan menghasilkan beberapa hal penting.
 | Pembagian tugas | Anggota mengisi bagian pekerjaan masing-masing | Tanggung jawab menjadi lebih jelas |
 | Persetujuan | Anggota memberikan respons "oke" terhadap pembagian yang telah disusun | Pembagian dapat dilanjutkan |
 | Pengingat | Saya menandai seluruh anggota dan anggota yang belum mengerjakan | Pekerjaan lebih terpantau |
+| Validasi pembagian tugas | Saya menunjukkan Google Docs dan menjelaskan pembagian kepada asisten dosen | Asisten dosen menilai pembagian sudah bagus dan tinggal dieksekusi |
 | Diskusi | Kesulitan dibahas melalui grup | Anggota dapat mencari pemahaman bersama |
 | Bantuan akademik | Bertanya kepada asisten dosen jika belum menemukan jawaban | Permasalahan dapat dikonsultasikan kepada pihak yang tepat |
 | Hubungan kelompok | Tidak terdapat protes atau perubahan pembagian tugas yang berarti | Koordinasi berlangsung dengan baik |
 
 Menurut saya, hasil tersebut menunjukkan bahwa komunikasi yang jelas dapat membantu menjaga kerja sama kelompok.
 
+Feedback asisten dosen juga memberikan validasi terhadap perencanaan pembagian tugas yang telah disusun. Namun, keputusan untuk melaksanakan pekerjaan tetap menjadi tanggung jawab anggota kelompok.
+
 Saya juga memahami bahwa setiap anggota tetap memiliki tanggung jawab masing-masing. Menjadi orang yang aktif dalam koordinasi bukan berarti harus mengerjakan seluruh pekerjaan anggota lainnya.
 
 ## 9. Observer Feedback dan Evidence Limitation
 
-Dalam proses pengerjaan tugas kelompok OOP, tidak terdapat observer khusus yang memberikan penilaian terhadap cara saya berkomunikasi.
+Dalam proses pengerjaan tugas kelompok OOP, tidak terdapat observer khusus yang mengamati seluruh proses komunikasi saya dan memberikan penilaian secara menyeluruh.
 
-Saya juga tidak memiliki rekaman atau transkrip formal yang dapat digunakan sebagai bukti performa komunikasi secara langsung.
+Meskipun demikian, saya memperoleh feedback dari asisten dosen ketika sesi asistensi. Pada saat itu, saya menunjukkan dokumen Google Docs yang berisi pembagian tugas kelompok sekaligus menjelaskan bagaimana tanggung jawab dibagi kepada setiap anggota.
 
-Oleh karena itu, evaluasi pada capstone ini didasarkan pada pengalaman koordinasi, tindakan yang benar-benar saya lakukan, dan hasil kerja sama kelompok.
+Setelah melihat dokumen dan mendengarkan penjelasan tersebut, asisten dosen menyampaikan bahwa pembagian tugas kelompok sudah bagus dan tinggal dieksekusi.
 
-### Evaluasi Berdasarkan Pengalaman
+Masukan tersebut menjadi validasi eksternal bahwa pembagian tanggung jawab yang telah kami susun sudah cukup jelas dan dapat dilanjutkan ke tahap pengerjaan.
 
-| Aspek | Evaluasi |
-|---|---|
-| Clarity | Pengingat dan pembagian tugas disampaikan secara langsung melalui grup. |
-| Initiative | Saya mengambil inisiatif untuk mengingatkan anggota dan memantau pekerjaan. |
-| Collaboration | Kesulitan dibahas bersama sebelum meminta bantuan asisten dosen. |
-| Adaptation | Cara penyelesaian disesuaikan dengan kondisi, mulai dari pengingat hingga diskusi dan meminta bantuan. |
-| Relationship | Koordinasi berjalan baik tanpa protes atau perubahan pembagian tugas yang berarti. |
+Selain itu, anggota kelompok juga tidak menyampaikan keberatan terhadap pembagian tugas yang telah disepakati. Hal ini menjadi bagian dari evaluasi internal terhadap penerimaan pembagian tanggung jawab oleh anggota kelompok.
 
-Keterbatasan bukti ini menjadi hal yang perlu saya perhatikan. Saya memahami bahwa pengalaman pribadi dapat digunakan sebagai refleksi, tetapi penilaian dari observer atau dokumentasi percakapan akan membuat evaluasi performa menjadi lebih kuat.
+### Evaluasi Berdasarkan Feedback dan Pengalaman
+
+| Aspek | Evidence | Evaluasi |
+|---|---|---|
+| Clarity | Saya menunjukkan Google Docs dan menjelaskan pembagian tugas kepada asisten dosen | Pembagian tugas dinilai sudah bagus dan tinggal dieksekusi |
+| Initiative | Saya mengambil inisiatif untuk mengingatkan anggota dan memantau pekerjaan | Menunjukkan tanggung jawab dalam menjaga koordinasi |
+| Collaboration | Kesulitan dibahas bersama sebelum meminta bantuan asisten dosen | Menunjukkan upaya menyelesaikan masalah secara kolaboratif |
+| Adaptation | Cara penyelesaian disesuaikan dengan kondisi, mulai dari pengingat hingga diskusi dan meminta bantuan | Menunjukkan kemampuan menyesuaikan pendekatan |
+| Relationship | Anggota tidak menyampaikan keberatan terhadap pembagian tugas | Koordinasi berlangsung tanpa protes terhadap pembagian pekerjaan |
+
+Saya memahami bahwa feedback asisten dosen tersebut secara khusus menilai kualitas pembagian tugas dan perencanaannya, bukan keseluruhan performa komunikasi saya selama koordinasi.
+
+Saya juga belum memiliki rekaman atau transkrip formal yang dapat digunakan sebagai bukti percakapan secara langsung, serta belum memiliki observer khusus yang mengevaluasi respons dan penyesuaian komunikasi selama proses pengerjaan.
+
+Oleh karena itu, saya menggunakan feedback asisten dosen sebagai bukti validasi eksternal terhadap perencanaan koordinasi, sedangkan evaluasi terhadap proses komunikasi lainnya tetap didasarkan pada pengalaman dan tindakan yang benar-benar saya lakukan.
+
+Keterbatasan ini menjadi hal yang perlu saya perhatikan. Saya memahami bahwa pengalaman pribadi dapat digunakan sebagai refleksi, tetapi dokumentasi percakapan dan pengamatan langsung dari observer akan membuat evaluasi performa komunikasi menjadi lebih lengkap.
 
 ## 10. AI Critique dan Human Judgment
 
@@ -211,7 +248,8 @@ Beberapa pembelajaran yang saya dapatkan adalah:
 3. **Membangun diskusi.** Kesulitan sebaiknya dibahas bersama agar anggota dapat saling membantu.
 4. **Mengetahui kapan meminta bantuan.** Jika belum menemukan jawaban, bertanya kepada asisten dosen merupakan langkah yang lebih tepat daripada terus menebak.
 5. **Menjaga hubungan.** Koordinasi perlu dilakukan dengan jelas tetapi tetap menghargai anggota lain.
-6. **Menggunakan AI secara bijak.** AI dapat membantu mengevaluasi rancangan komunikasi, tetapi kemampuan berkomunikasi dan mengambil keputusan tetap perlu dikembangkan sendiri.
+6. **Menerima masukan.** Feedback dari asisten dosen membantu saya memahami bahwa pembagian tugas yang jelas merupakan bagian penting dari koordinasi kelompok.
+7. **Menggunakan AI secara bijak.** AI dapat membantu mengevaluasi rancangan komunikasi, tetapi kemampuan berkomunikasi dan mengambil keputusan tetap perlu dikembangkan sendiri.
 
 Saya juga menyadari bahwa menjadi anggota kelompok yang aktif bukan berarti harus mengendalikan seluruh pekerjaan. Setiap anggota tetap perlu mengambil tanggung jawab dan berpartisipasi dalam mencapai tujuan bersama.
 
@@ -233,6 +271,10 @@ Melalui capstone ini, saya memahami bahwa komunikasi yang efektif membutuhkan ke
 
 Dalam pengalaman tugas kelompok OOP, saya belajar mengambil inisiatif untuk mengingatkan anggota, menjaga pembagian tugas, membahas kesulitan, serta meminta bantuan asisten dosen ketika diperlukan.
 
+Saya juga memperoleh masukan dari asisten dosen yang menilai pembagian tugas kelompok sudah bagus dan tinggal dieksekusi setelah saya menunjukkan dokumen Google Docs sekaligus menjelaskan pembagian tanggung jawab setiap anggota.
+
+Pengalaman tersebut mengajarkan saya bahwa koordinasi yang baik tidak hanya membutuhkan pembagian pekerjaan, tetapi juga kemampuan menjelaskan rencana, menerima masukan, dan memastikan setiap anggota memahami tanggung jawabnya.
+
 Saya juga memahami bahwa keberhasilan koordinasi tidak hanya ditentukan oleh satu orang. Setiap anggota perlu memiliki tanggung jawab dan berpartisipasi dalam proses pengerjaan.
 
 AI dapat membantu mengevaluasi rancangan komunikasi, tetapi kemampuan berpikir, berkomunikasi, dan mengambil keputusan tetap menjadi tanggung jawab manusia.
@@ -245,9 +287,9 @@ Pada akhirnya, komunikasi yang baik bukan hanya tentang menyampaikan pesan, teta
 |---|---:|---|
 | Person & Character | 4 | Memetakan karakter dan kondisi anggota berdasarkan pengalaman tanpa langsung membuat asumsi mengenai alasan mereka. |
 | Objective & State | 4 | Menentukan tujuan komunikasi, pembagian tanggung jawab, dan kondisi koordinasi yang ingin dicapai. |
-| Repertoire, Language & AI | 4 | Menggunakan pengingat, diskusi, klarifikasi, dan AI sebagai evaluator rancangan komunikasi. |
-| Response & Adaptation | 3 | Menyesuaikan pendekatan dari pengingat menjadi diskusi bersama dan meminta bantuan asisten dosen, tetapi belum memiliki observer feedback formal. |
-| Agreement, Action & Relationship | 4 | Terdapat pembagian tugas, persetujuan anggota, koordinasi yang berjalan baik, serta tidak adanya protes atau perubahan pembagian tugas yang berarti. |
+| Repertoire, Language & AI | 4 | Menggunakan pengingat, diskusi, klarifikasi, penjelasan pembagian tugas, dan AI sebagai evaluator rancangan komunikasi. |
+| Response & Adaptation | 3 | Menyesuaikan pendekatan dari pengingat menjadi diskusi bersama dan meminta bantuan asisten dosen. Terdapat feedback asdos terhadap pembagian tugas, tetapi belum ada observer feedback yang menilai keseluruhan respons komunikasi. |
+| Agreement, Action & Relationship | 4 | Terdapat pembagian tugas, persetujuan anggota, validasi asisten dosen terhadap perencanaan pembagian tugas, koordinasi yang berjalan baik, serta tidak adanya protes atau perubahan pembagian tugas yang berarti. |
 
 **Total Skor: 19/20 — Lanjut**
 
@@ -257,6 +299,8 @@ Saya menilai bahwa saya sudah mampu mengintegrasikan berbagai materi komunikasi 
 
 Saya belajar bahwa komunikasi tidak cukup hanya dengan menyampaikan pengingat. Diperlukan kemampuan memahami kondisi anggota, membahas kesulitan bersama, menyesuaikan tindakan, dan menjaga hubungan selama pengerjaan tugas.
 
-Saya juga memahami bahwa pengalaman komunikasi perlu dievaluasi berdasarkan bukti yang benar-benar tersedia. Dalam capstone ini, saya belum memiliki observer feedback formal sehingga masih terdapat ruang untuk meningkatkan kualitas dokumentasi dan evaluasi performa komunikasi.
+Feedback dari asisten dosen juga membantu saya mengetahui bahwa pembagian tanggung jawab yang telah disusun sudah cukup jelas untuk dilaksanakan. Namun, saya memahami bahwa penilaian terhadap pembagian tugas belum tentu menggambarkan seluruh kemampuan saya dalam merespons situasi komunikasi.
+
+Saya juga memahami bahwa pengalaman komunikasi perlu dievaluasi berdasarkan bukti yang benar-benar tersedia. Dalam capstone ini, saya belum memiliki observer feedback formal yang mengamati keseluruhan proses komunikasi sehingga masih terdapat ruang untuk meningkatkan kualitas dokumentasi dan evaluasi performa komunikasi.
 
 Ke depannya, saya ingin menjadi pribadi yang tidak hanya aktif dalam koordinasi, tetapi juga mampu mendengarkan, memahami orang lain, dan membangun kerja sama yang lebih baik.
