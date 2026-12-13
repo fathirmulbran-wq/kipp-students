@@ -5,7 +5,7 @@ week: 9
 status: "Siap dinilai"
 self_score: "18"
 assessor_score: "-"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Mengidentifikasi current state, memvalidasi desired state bersama anggota, dan membangun solusi koordinasi berdasarkan kebutuhan kelompok."
 categories: [TAIDA, Desire]
 ---
 
@@ -15,11 +15,11 @@ categories: [TAIDA, Desire]
 
 [Desire](https://florycasta.github.io/kipp-students/portfolio/index.html#category=Desire)
 
-Membangun desired state bersama anggota kelompok melalui identifikasi kondisi saat ini, kondisi yang ingin dicapai, dan solusi koordinasi yang sesuai dengan kebutuhan kelompok.
+Pada Week 9, saya belajar bahwa menawarkan solusi dalam komunikasi kelompok tidak cukup hanya berdasarkan keinginan sendiri. Saya perlu memahami kondisi yang sedang dialami anggota, menggali kebutuhan mereka, dan memastikan bahwa kondisi yang ingin dicapai memang sesuai dengan harapan bersama.
 
 ## Kompetensi Target
 
-Membangun *desired state* bersama target dan menghubungkannya dengan *solution* secara kredibel.
+Membangun *desired state* bersama target dan menghubungkannya dengan solusi yang sesuai dengan kebutuhan target.
 
 ## Evidence Wajib
 
@@ -29,421 +29,425 @@ Membangun *desired state* bersama target dan menghubungkannya dengan *solution* 
 
 ## Konteks Performance
 
-**Situasi:** Pengalaman ini berasal dari pengerjaan tugas besar OOP bersama tiga anggota kelompok lainnya, yaitu Akmal, Davin, dan Fawaz.
+**Situasi:** Pengalaman ini berasal dari pengerjaan tugas besar OOP bersama tiga anggota kelompok lainnya, yaitu Akmal, Davin, dan Fawwaz.
 
-**Persons dan relationship:** Saya berperan sebagai anggota kelompok yang ikut mengatur pembagian pekerjaan dan menjaga koordinasi. Setiap anggota memiliki pola komunikasi dan tingkat keterlibatan yang berbeda selama pengerjaan tugas.
+**Peran:** Saya ikut mengatur pembagian pekerjaan, menginisiasi koordinasi, dan menjaga komunikasi selama pengerjaan tugas.
 
-**Objective dan initial state:** Kondisi awal kelompok menunjukkan bahwa komunikasi dan keterlibatan anggota belum berjalan secara konsisten. Akmal cukup aktif dalam menjawab pesan dan mengerjakan tugas. Fawaz masih berinteraksi dan mengajukan pertanyaan, tetapi pengerjaan revisinya cenderung mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi di grup dan pernah baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
+**Kondisi awal:** Setiap anggota memiliki pola komunikasi dan tingkat keterlibatan yang berbeda. Akmal cukup aktif dalam menjawab pesan dan mengerjakan tugas. Fawwaz masih berinteraksi serta mengajukan pertanyaan, tetapi beberapa revisinya cenderung dilakukan mendekati deadline. Sementara itu, Davin lebih jarang berinteraksi dan pernah mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
-Tujuan saya adalah membangun pola koordinasi yang lebih teratur. Namun, saya juga ingin memastikan bahwa kondisi ideal yang saya tawarkan tidak hanya berdasarkan keinginan saya sendiri. Saya perlu melihat apakah anggota kelompok memahami manfaat koordinasi tersebut dan apakah mereka bersedia terlibat dalam prosesnya.
+**Tujuan:** Saya ingin membangun koordinasi yang lebih teratur, tetapi tidak ingin membuat sistem yang justru membebani anggota. Karena itu, saya perlu mengetahui pola kerja yang nyaman bagi setiap anggota dan menemukan solusi yang dapat diterima bersama.
 
-## Evidence
-
-Evidence yang digunakan berasal dari pengalaman pengerjaan tugas besar OOP, pertemuan Zoom saat pembagian tugas Milestone 1, daftar pembagian pekerjaan yang diisi melalui WhatsApp, respons anggota ketika saya memastikan kembali pembagian tugas, serta komunikasi selama proses pengerjaan dan pemeriksaan hasil pekerjaan.
-
-Kontribusi saya dalam proses tersebut adalah mengidentifikasi masalah koordinasi, menjelaskan pembagian tugas, melibatkan anggota dalam menentukan bagian pekerjaan masing-masing, dan ikut menjaga komunikasi selama pengerjaan tugas.
-
-Saya membedakan antara fakta yang benar-benar terjadi, kondisi ideal yang saya harapkan, dan perubahan yang masih perlu dibuktikan.
+## Evidence dan Analisis
 
 ### 1. Current State Berdasarkan Pengalaman Pengerjaan Tugas Besar OOP
 
-Selama pengerjaan tugas, saya menemukan bahwa tingkat keterlibatan setiap anggota berbeda. Akmal cukup aktif dalam menjawab pesan dan ikut mengerjakan tugas. Fawaz masih berinteraksi di grup dan terkadang mengajukan pertanyaan, tetapi pengerjaan revisinya cenderung dilakukan mendekati deadline. Sementara itu, Davin sangat jarang berinteraksi di grup dan pernah baru mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
+Selama pengerjaan tugas besar OOP, saya melihat bahwa koordinasi kelompok belum berjalan secara konsisten. Setiap anggota memiliki kebiasaan yang berbeda dalam memberikan informasi mengenai perkembangan pekerjaan.
 
-Kondisi tersebut membuat koordinasi kelompok menjadi kurang seimbang. Saya sering harus mengambil inisiatif untuk menghubungi anggota dan menanyakan perkembangan pekerjaan mereka. Ketika tidak ada update, saya menjadi kesulitan mengetahui apakah tugas sudah dikerjakan atau masih mengalami kendala.
+Akmal cukup aktif dalam menjawab pesan dan mengerjakan tugas. Fawwaz masih berinteraksi di grup dan terkadang mengajukan pertanyaan, tetapi pengerjaan revisinya cenderung mendekati deadline. Davin lebih jarang memberikan kabar dan pernah mulai mengerjakan bagiannya sekitar dua jam sebelum deadline.
 
-Saya juga menyadari bahwa keterlambatan satu anggota dapat memengaruhi anggota lainnya. Ketika pekerjaan baru diselesaikan menjelang deadline, waktu untuk memeriksa hasil dan melakukan revisi menjadi lebih terbatas.
+Perbedaan tersebut membuat perkembangan pekerjaan tidak selalu mudah dipantau. Ketika anggota belum memberikan informasi, saya tidak selalu mengetahui apakah pekerjaan sedang berjalan, mengalami kendala, atau belum dimulai.
 
-Beberapa kondisi yang menggambarkan *current state* tersebut adalah:
+Selain masalah komunikasi, terdapat kebutuhan koordinasi teknis yang juga perlu diperhatikan. Dalam evaluasi setelah pengerjaan tugas, Fawwaz menjelaskan bahwa pembagian class pada awalnya sudah cukup baik, tetapi sinkronisasi ketika integrasi belum sepenuhnya terjaga. Beberapa hal seperti *input validation*, *exception handling*, dan kesepakatan antar-class perlu diperjelas sejak awal.
 
-- Tidak semua anggota rutin memberikan informasi mengenai perkembangan tugas.
-- Tingkat interaksi setiap anggota dalam grup berbeda.
-- Ada anggota yang baru mulai mengerjakan tugas ketika deadline sudah sangat dekat.
-- Anggota lain harus berinisiatif untuk menanyakan perkembangan pekerjaan.
-- Pekerjaan yang belum selesai dapat memengaruhi waktu pemeriksaan dan penyelesaian tugas kelompok.
+Hal ini menunjukkan bahwa pembagian tugas saja belum tentu cukup. Setiap anggota memang dapat mengerjakan bagian masing-masing, tetapi hasilnya tetap harus saling terhubung ketika digabungkan.
 
-Dari kondisi tersebut, saya melihat bahwa koordinasi kelompok masih belum berjalan secara konsisten dan belum semua anggota menunjukkan tingkat keterlibatan yang sama.
+Beberapa masalah yang dapat diidentifikasi dari kondisi tersebut adalah:
+
+- Informasi perkembangan pekerjaan belum selalu disampaikan secara konsisten.
+- Anggota memiliki tingkat interaksi yang berbeda.
+- Pekerjaan yang terlambat diketahui dapat mengurangi waktu pemeriksaan.
+- Informasi penting berpotensi tertimbun oleh percakapan lain di grup.
+- Kesepakatan teknis antarbagian perlu diperjelas sebelum proses integrasi.
+- Perubahan pada satu bagian dapat memengaruhi pekerjaan anggota lain.
+
+Dari kondisi tersebut, saya menyadari bahwa masalah koordinasi bukan hanya tentang seberapa sering anggota mengirim pesan. Hal yang lebih penting adalah apakah informasi yang dibutuhkan tersedia pada waktu yang tepat dan dapat dipahami oleh semua anggota.
 
 ### 2. Desired State
 
-*Desired state* merupakan kondisi yang ingin dicapai setelah masalah berhasil diatasi.
+*Desired state* merupakan kondisi ideal yang ingin dicapai setelah masalah pada kondisi awal berhasil diatasi.
 
-Kondisi yang saya harapkan adalah seluruh anggota kelompok dapat lebih aktif berkomunikasi dan bertanggung jawab terhadap tugas masing-masing sejak awal pengerjaan.
+Awalnya, saya berpikir bahwa koordinasi yang lebih baik dapat dibangun dengan membuat pembagian tugas lebih jelas dan meminta anggota memberikan update secara berkala.
 
-Saya ingin membangun kebiasaan koordinasi yang lebih teratur. Dengan begitu, setiap anggota tidak perlu menunggu ditanya terlebih dahulu untuk memberikan perkembangan pekerjaannya.
+Namun, saya menyadari bahwa solusi tersebut belum tentu nyaman bagi semua orang. Update yang terlalu sering dapat mengganggu waktu fokus, sedangkan komunikasi yang terlalu jarang dapat membuat kendala dan perubahan pekerjaan terlambat diketahui.
 
-Beberapa kondisi yang ingin dicapai adalah:
-
-1. Setiap anggota memahami pembagian tugas dan tanggung jawabnya.
-2. Anggota memberikan update progres secara berkala.
-3. Kendala dapat disampaikan lebih awal sebelum mendekati deadline.
-4. Setiap anggota dapat saling membantu ketika mengalami kesulitan.
-5. Pekerjaan kelompok dapat diselesaikan secara lebih terencana.
-6. Koordinasi tidak hanya bergantung pada satu orang yang terus-menerus mengingatkan anggota lainnya.
-
-Menurut saya, kondisi tersebut akan membuat pengerjaan tugas kelompok menjadi lebih nyaman. Setiap anggota dapat mengetahui perkembangan pekerjaan dan memiliki waktu yang cukup untuk memeriksa serta memperbaiki bagian yang masih kurang.
-
-Namun, saya menyadari bahwa kondisi ideal menurut saya belum tentu sepenuhnya sama dengan kondisi yang diinginkan anggota lainnya. Karena itu, saya perlu membedakan antara *desired state* yang saya usulkan dan *desired state* yang benar-benar telah disepakati bersama.
+Karena itu, saya perlu menggali kebutuhan anggota sebelum menentukan pola koordinasi yang akan digunakan.
 
 #### 2.1 Perbandingan Current State dan Desired State
 
 | Aspek | Current State | Desired State |
 |---|---|---|
-| Komunikasi | Anggota kurang rutin memberikan kabar. | Anggota aktif memberikan update. |
-| Pembagian tugas | Perkembangan tugas sulit dipantau. | Setiap anggota memahami tanggung jawabnya. |
-| Penyampaian kendala | Kendala berpotensi diketahui ketika deadline dekat. | Kendala disampaikan sejak awal. |
-| Koordinasi | Sering bergantung pada inisiatif satu orang. | Setiap anggota ikut menjaga komunikasi. |
-| Pengerjaan tugas | Pekerjaan berisiko menumpuk menjelang deadline. | Pekerjaan lebih terencana dan terkontrol. |
-| Pemeriksaan | Waktu pemeriksaan dapat menjadi terbatas. | Anggota memiliki kesempatan memeriksa dan memperbaiki hasil pekerjaan. |
+| Komunikasi | Informasi perkembangan belum selalu disampaikan secara konsisten. | Komunikasi tetap terbuka tanpa kewajiban laporan harian. |
+| Dokumentasi | Informasi penting dapat tertimbun dalam percakapan grup. | Keputusan teknis penting dicatat dalam satu pegangan bersama. |
+| Pembagian tugas | Setiap anggota mengerjakan bagian masing-masing. | Task dibagi lebih kecil dan tanggung jawabnya jelas. |
+| Update progres | Perkembangan pekerjaan tidak selalu diketahui anggota lain. | Update dilakukan setiap beberapa hari dan ketika ada perkembangan penting. |
+| Penyampaian kendala | Kendala berisiko baru diketahui ketika deadline mendekat. | Blocker dan perubahan yang berdampak pada anggota lain segera disampaikan. |
+| Integrasi | Kesepakatan teknis antarbagian belum selalu jelas sejak awal. | Struktur class, relasi objek, dan method signature disepakati sebelum pengerjaan terpisah. |
+| Pertemuan | Koordinasi berpotensi membutuhkan banyak percakapan atau rapat. | Call singkat dilakukan seperlunya, terutama sebelum memasuki fase baru. |
 
-#### 2.2 Menguji Desired State Milik Target
+#### 2.2 Menggali Kebutuhan Anggota
 
-Saya menyadari bahwa *desired state* tidak seharusnya hanya ditentukan berdasarkan asumsi saya sendiri.
+Untuk memahami *desired state* milik anggota, saya menggali pendapat mereka mengenai pola koordinasi yang paling nyaman, frekuensi update, dan hal-hal yang perlu diperbaiki dari pengalaman sebelumnya.
 
-Salah satu proses yang saya lakukan adalah membahas pembagian tugas Milestone 1 melalui Zoom. Pada pertemuan tersebut, saya menjelaskan pembagian pekerjaan kepada anggota kelompok. Akmal kemudian meminta penjelasan lebih detail mengenai pembagian tersebut. Saya langsung menjelaskan kembali bagian-bagian pekerjaan dengan lebih terperinci agar pembagian tugas dapat dipahami.
+Dari masukan Fawwaz, ia lebih nyaman apabila kelompok memiliki satu referensi teknis yang jelas dan terdokumentasi. Referensi tersebut dapat berupa pinned message atau dokumen singkat yang berisi struktur class, relasi objek, serta method signature yang telah disepakati.
 
-Setelah itu, saya membuat daftar pembagian tugas di grup WhatsApp dan memberikan kesempatan kepada anggota untuk mengisi sendiri bagian yang ingin mereka kerjakan. Akmal, Davin, dan Fawaz memilih bagian masing-masing, kemudian saya mengisi bagian yang tersisa.
+Fawwaz juga menginginkan update setiap dua sampai tiga hari dan pemberitahuan lebih cepat apabila terdapat perubahan yang memengaruhi modul anggota lain. Menurutnya, integrasi dapat menjadi kurang sinkron apabila setiap anggota menggunakan implementasi yang berbeda dari kesepakatan awal.
 
-Setelah daftar tersebut terisi, saya bertanya:
+Sementara itu, Davin dan Akmal menyampaikan bahwa mereka lebih nyaman menggunakan chat yang santai dan langsung pada inti pembahasan. Mereka juga menganggap call singkat sekitar 15 menit sebelum memasuki fase baru dapat membantu menjaga kesamaan konteks tanpa harus mengadakan rapat panjang.
 
-> "Gimana guys, aman nggak pembagiannya?"
+Untuk update progres, Davin dan Akmal lebih menyukai informasi setiap beberapa hari atau ketika terdapat perkembangan penting maupun kendala. Mereka ingin tetap memiliki waktu untuk fokus mengerjakan tugas tanpa terbebani laporan harian.
 
-Anggota kelompok merespons bahwa pembagian tersebut aman. Akmal juga menyampaikan bahwa jika ada yang masih bingung, anggota dapat bertanya melalui grup. Saya kemudian menegaskan bahwa jika ada bagian yang belum dipahami, anggota dapat menanyakannya di grup.
+Dari masukan tersebut, saya menemukan beberapa kebutuhan yang berbeda:
 
-Fawaz dan Davin juga menyampaikan persetujuan terhadap pembagian tersebut.
+| Anggota | Kebutuhan Utama | Alasan |
+|---|---|---|
+| Fawwaz | Dokumentasi teknis yang jelas dan update setiap 2–3 hari. | Mengurangi ketidakjelasan implementasi ketika integrasi. |
+| Davin | Waktu fokus coding, task kecil, dan informasi blocker yang jelas. | Menghindari laporan harian yang mengganggu pengerjaan. |
+| Akmal | Komunikasi santai, call singkat seperlunya, dan transparansi jadwal. | Menjaga kesamaan konteks tanpa membuat koordinasi terlalu kaku. |
 
-Dari kejadian ini, saya memperoleh bukti bahwa anggota diberi kesempatan untuk memilih bagian pekerjaan, memperoleh penjelasan tambahan, dan mengonfirmasi pembagian tugas yang telah dibuat.
+Selain itu, Davin dan Akmal menyampaikan bahwa informasi penting terkadang tertimbun dalam percakapan grup. Mereka juga menyebut adanya rasa sungkan untuk menyampaikan lebih awal ketika sedang terbebani tugas lain.
 
-Namun, saya tidak ingin langsung menyimpulkan bahwa semua anggota memiliki *desired state* yang sama mengenai seluruh pola koordinasi, khususnya mengenai kewajiban memberikan update progres secara berkala. Bukti yang saya miliki lebih jelas menunjukkan persetujuan terhadap pembagian tugas dan kesediaan untuk bertanya ketika ada bagian yang belum dipahami.
+Masukan tersebut membuat saya memahami bahwa anggota tidak selalu membutuhkan lebih banyak komunikasi. Mereka membutuhkan komunikasi yang lebih terarah, informasi yang mudah ditemukan, serta ruang untuk menyampaikan kendala tanpa merasa terbebani.
 
-Untuk menggali kebutuhan anggota secara lebih mendalam, saya masih perlu mengajukan pertanyaan terbuka seperti:
+#### 2.3 Validasi Desired State dan Persetujuan Anggota
 
-- Menurut kalian, pola koordinasi seperti apa yang paling nyaman selama pengerjaan tugas?
-- Apakah jadwal update progres tertentu akan membantu atau justru terasa merepotkan?
-- Apa yang biasanya membuat pekerjaan sulit diselesaikan lebih awal?
-- Apakah pembagian tugas yang sudah dibuat sudah sesuai dengan kemampuan dan waktu masing-masing?
+Setelah memperoleh masukan, saya merangkum usulan pola koordinasi yang menggabungkan kebutuhan seluruh anggota.
 
-Pertanyaan tersebut merupakan pendekatan lanjutan yang perlu saya lakukan untuk memperoleh konfirmasi eksplisit mengenai kondisi ideal yang benar-benar diinginkan setiap anggota.
+Usulan tersebut terdiri atas:
+
+1. Chat santai untuk komunikasi sehari-hari.
+2. Keputusan teknis penting, seperti struktur class, relasi objek, dan method signature, dicatat dalam satu dokumen atau pinned message.
+3. Update progres setiap beberapa hari, sekitar dua sampai tiga hari sekali, dengan fleksibilitas sesuai perkembangan pekerjaan.
+4. Blocker atau perubahan yang berdampak pada pekerjaan anggota lain segera disampaikan.
+5. Call singkat sekitar 15 menit sebelum memasuki fase baru apabila diperlukan.
+6. Task dipecah menjadi bagian yang lebih kecil.
+7. Setiap anggota menyampaikan kesibukan atau keterbatasan jadwal sejak awal.
+
+Setelah rangkuman tersebut disampaikan, masing-masing anggota memberikan respons.
+
+**Fawwaz:**
+
+> Gue setuju banget sama poin-poin ini. Udah pas jadi titik tengah karena kontrak teknis dan struktur class tetap tercatat rapi tanpa harus kaku, jadi aman banget pas nanti masuk tahap integrasi. Gas pakai pola ini.
+
+Respons Fawwaz menunjukkan bahwa dokumentasi teknis tetap menjadi kebutuhan penting, terutama untuk menjaga kesesuaian implementasi ketika memasuki tahap integrasi.
+
+**Davin:**
+
+> Aman, gue sepakat. Pola ini udah enak banget karena tetep ngasih ruang fokus ngoding tanpa ribet laporan tiap hari, tapi task kecil dan info blocker-nya jelas. Cocok buat diterapin bareng.
+
+Davin menyetujui pola tersebut karena tetap memberikan waktu untuk fokus mengerjakan tugas. Ia juga menilai pembagian task yang lebih kecil dan informasi blocker yang jelas dapat membantu koordinasi.
+
+**Akmal:**
+
+> Gue juga setuju, ini udah jadi titik tengah yang nyaman buat semuanya. Komunikasi tetap cair, call singkat seperlunya bikin konteks aman, dan transparan soal jadwal dari awal pasti bikin kerja bareng jauh lebih ringan.
+
+Akmal menyetujui pola koordinasi yang fleksibel dengan komunikasi yang tetap cair, call singkat ketika diperlukan, dan keterbukaan mengenai jadwal masing-masing anggota.
+
+Ketiga respons tersebut menunjukkan bahwa usulan yang saya rangkum telah memperoleh persetujuan eksplisit dari seluruh anggota.
+
+Dengan demikian, *desired state* tidak lagi hanya berdasarkan pandangan saya sendiri. Kebutuhan Fawwaz mengenai dokumentasi teknis, kebutuhan Davin mengenai waktu fokus, dan kebutuhan Akmal mengenai fleksibilitas komunikasi dapat dipertemukan dalam satu pola koordinasi yang disepakati bersama.
+
+Kesepakatan ini ditujukan untuk diterapkan pada tugas berikutnya. Oleh karena itu, saya membedakan antara keberhasilan mencapai kesepakatan dan keberhasilan penerapan pola tersebut. Hasil penerapannya masih perlu dievaluasi ketika kelompok mengerjakan tugas berikutnya.
 
 ### 3. Feature–Benefit–Value–Outcome Chain
 
-Untuk mencapai *desired state* tersebut, saya menawarkan sistem koordinasi sederhana melalui pembagian tugas yang jelas dan update progres secara berkala.
+Berdasarkan kebutuhan yang telah digali, saya mengembangkan solusi koordinasi yang tidak hanya berfokus pada update progres, tetapi juga memperhatikan dokumentasi teknis, pembagian pekerjaan, dan penyampaian kendala.
 
-Solusi ini dihubungkan dengan kebutuhan anggota kelompok agar manfaatnya dapat dirasakan secara langsung.
-
-| Feature | Benefit | Value | Outcome |
+| Feature | Benefit | Value | Outcome yang Diharapkan |
 |---|---|---|---|
-| Pembagian tugas yang jelas. | Setiap anggota mengetahui tanggung jawabnya. | Tanggung jawab menjadi lebih terarah. | Pekerjaan lebih mudah dibagi dan dipantau. |
-| Update progres melalui grup. | Perkembangan pekerjaan dapat diketahui anggota lain. | Koordinasi menjadi lebih transparan. | Risiko keterlambatan dapat diketahui lebih awal. |
-| Pemeriksaan pekerjaan bersama. | Kesalahan dapat ditemukan sebelum tugas diselesaikan. | Hasil pekerjaan lebih terjaga. | Anggota memiliki kesempatan melakukan perbaikan. |
-| Penyampaian kendala sejak awal. | Anggota lain dapat membantu mencari solusi. | Anggota merasa lebih terbantu. | Masalah tidak menumpuk menjelang deadline. |
-| Evaluasi dan revisi. | Kesalahan dapat diperbaiki berdasarkan masukan. | Tanggung jawab bersama meningkat. | Hasil pekerjaan menjadi lebih baik. |
+| Dokumen atau pinned message untuk keputusan teknis. | Semua anggota memiliki referensi yang sama. | Kejelasan dan konsistensi implementasi. | Risiko perbedaan struktur class ketika integrasi berkurang. |
+| Update progres setiap beberapa hari. | Perkembangan pekerjaan tetap dapat diketahui. | Transparansi tanpa membebani anggota. | Kelompok dapat mengetahui kondisi pekerjaan secara berkala. |
+| Pemberitahuan segera ketika ada blocker atau perubahan penting. | Anggota lain dapat menyesuaikan pekerjaan lebih awal. | Kecepatan respons dan tanggung jawab bersama. | Risiko keterlambatan akibat kendala yang tidak diketahui lebih awal dapat dikurangi. |
+| Pembagian task menjadi bagian kecil. | Pekerjaan lebih mudah dikelola dan diperiksa. | Kejelasan tanggung jawab. | Perkembangan setiap bagian lebih mudah dipantau. |
+| Call singkat sebelum fase baru jika diperlukan. | Anggota dapat menyamakan pemahaman. | Efisiensi komunikasi. | Risiko perbedaan pemahaman sebelum memasuki tahap berikutnya berkurang. |
+| Keterbukaan mengenai jadwal dan kesibukan. | Anggota dapat mengetahui keterbatasan masing-masing. | Saling memahami dan fleksibilitas. | Pembagian pekerjaan dapat disesuaikan lebih awal. |
 
 #### 3.1 Penjelasan Value yang Ditawarkan
 
-Menurut saya, manfaat utama dari solusi ini bukan sekadar membuat anggota lebih sering mengirim pesan di grup, tetapi membangun rasa tanggung jawab bersama.
+Menurut saya, nilai utama dari solusi ini adalah keseimbangan antara kejelasan koordinasi dan kebebasan anggota dalam mengerjakan tugas.
 
-Setiap anggota diharapkan memiliki kesadaran bahwa komunikasi merupakan bagian penting dari kerja kelompok. Dengan begitu, koordinasi tidak hanya bergantung pada satu orang yang paling aktif.
+Dokumentasi teknis membantu anggota menghindari ketergantungan pada percakapan grup yang panjang. Update berkala menjaga agar perkembangan pekerjaan tetap terlihat, tetapi tidak mengharuskan setiap anggota memberikan laporan setiap hari.
 
-Solusi ini juga tidak membutuhkan aplikasi khusus karena dapat diterapkan menggunakan grup komunikasi yang sudah biasa digunakan oleh anggota kelompok.
+Penyampaian blocker secara langsung juga penting karena satu masalah dapat memengaruhi pekerjaan anggota lain. Dengan mengetahui kendala lebih awal, kelompok memiliki kesempatan untuk menyesuaikan pembagian tugas atau mencari solusi sebelum masalah semakin besar.
 
-Bagi saya, nilai yang paling penting adalah setiap anggota bisa mengetahui kondisi pekerjaan kelompok tanpa harus terus-menerus menanyakan perkembangan kepada anggota lainnya.
+Sementara itu, call singkat hanya dilakukan ketika diperlukan agar anggota tetap memiliki kesamaan pemahaman tanpa harus menghabiskan terlalu banyak waktu untuk rapat.
 
-#### 3.2 Menguji Hubungan Feature dan Value
+#### 3.2 Hubungan Feature dengan Kebutuhan Anggota
 
-Saya melihat bahwa setiap fitur yang ditawarkan harus memiliki manfaat yang jelas bagi kelompok.
+Solusi yang ditawarkan memiliki hubungan langsung dengan kebutuhan setiap anggota.
 
-Pembagian tugas yang jelas membantu anggota mengetahui apa yang harus dikerjakan. Update progres membantu kelompok mengetahui perkembangan pekerjaan. Sementara itu, pemeriksaan dan penyampaian koreksi memberikan kesempatan kepada anggota untuk memperbaiki hasil pekerjaan sebelum tugas diselesaikan.
+- Fawwaz memperoleh pegangan teknis yang lebih jelas melalui dokumentasi struktur class, relasi objek, dan method signature.
+- Davin tetap memiliki waktu untuk fokus coding karena tidak diwajibkan membuat laporan harian.
+- Akmal memperoleh pola komunikasi yang tetap fleksibel dengan call singkat ketika diperlukan.
+- Seluruh anggota memperoleh manfaat dari pembagian task yang lebih kecil dan keterbukaan mengenai jadwal.
 
-Namun, saya tidak dapat langsung memastikan bahwa semua fitur tersebut akan memberikan hasil yang sama bagi setiap anggota.
-
-Misalnya, update progres dapat membantu sebagian anggota, tetapi mungkin terasa merepotkan bagi anggota yang memiliki kesibukan lain.
-
-Karena itu, solusi tersebut perlu tetap terbuka terhadap masukan dan penyesuaian dari anggota kelompok.
+Saya belajar bahwa solusi yang baik tidak harus membuat semua anggota memiliki kebiasaan kerja yang sama. Solusi justru perlu mengakomodasi perbedaan kebutuhan tanpa menghilangkan tujuan bersama.
 
 ### 4. Desire-State Communication
 
 #### 4.1 Pesan yang Ingin Disampaikan
 
-Saya ingin mengajak anggota kelompok untuk membangun pola kerja yang lebih teratur, sehingga setiap orang dapat mengetahui perkembangan tugas tanpa harus terus-menerus diingatkan.
+Saya ingin mengajak anggota kelompok membangun koordinasi yang lebih jelas tanpa membuat proses pengerjaan menjadi terlalu kaku.
 
-Saya juga ingin agar setiap anggota memahami bahwa keterlambatan dalam menyelesaikan satu bagian pekerjaan dapat memengaruhi pekerjaan anggota lainnya.
+Saya tidak ingin setiap anggota merasa harus terus-menerus melaporkan pekerjaan. Namun, saya juga ingin memastikan bahwa informasi penting tetap diketahui oleh anggota lain, terutama ketika ada kendala atau perubahan yang dapat memengaruhi pekerjaan bersama.
 
-Saya ingin menunjukkan bahwa koordinasi yang baik bukan hanya menguntungkan satu orang, tetapi membantu seluruh anggota menyelesaikan tugas dengan lebih nyaman.
+Selain itu, saya ingin menekankan pentingnya dokumentasi teknis agar setiap anggota memiliki acuan yang sama sebelum mulai mengerjakan bagian masing-masing.
 
 #### 4.2 Desire Pitch
 
-Berikut inti pesan yang ingin saya sampaikan kepada anggota kelompok:
+Berikut inti pesan yang menjadi dasar usulan koordinasi saya:
 
-> Menurut saya, pengerjaan tugas besar OOP akan terasa lebih mudah apabila setiap anggota mengetahui tanggung jawabnya dan rutin memberikan kabar mengenai perkembangan pekerjaan.
+> Menurut saya, kita perlu punya pola koordinasi yang tetap jelas, tetapi tidak terlalu membebani setiap anggota.
 >
-> Saya tidak ingin koordinasi hanya berjalan ketika deadline sudah dekat. Akan lebih baik jika sejak awal kita sudah memiliki pembagian tugas yang jelas dan waktu untuk memberikan update progres.
+> Keputusan teknis seperti struktur class, relasi objek, dan method signature sebaiknya dicatat supaya ketika masuk tahap integrasi kita punya acuan yang sama.
 >
-> Dengan cara tersebut, kita bisa mengetahui apabila ada pekerjaan yang belum selesai atau anggota yang sedang mengalami kesulitan. Jadi, kita dapat saling membantu lebih awal tanpa harus terburu-buru ketika deadline semakin dekat.
+> Untuk update progres, menurut saya cukup setiap beberapa hari atau ketika ada perkembangan penting. Kalau ada blocker atau perubahan yang berdampak ke pekerjaan anggota lain, kita bisa langsung memberi kabar.
 >
-> Saya berharap melalui kebiasaan sederhana ini, setiap anggota bisa merasa lebih bertanggung jawab dan proses pengerjaan tugas menjadi lebih nyaman bagi semua orang.
+> Kita juga bisa memecah task menjadi bagian yang lebih kecil dan melakukan call singkat kalau memang diperlukan sebelum masuk fase baru.
+>
+> Dengan cara ini, kita tetap bisa fokus mengerjakan bagian masing-masing, tetapi koordinasi dan integrasi juga tetap terjaga.
 
-Pesan tersebut berfokus pada kondisi yang ingin dicapai bersama, bukan hanya menekankan kekurangan anggota tertentu.
+Pitch tersebut berfokus pada kebutuhan kelompok dan manfaat bersama, bukan menyalahkan anggota tertentu atas perbedaan pola kerja.
 
-#### 4.3 Respons Anggota Kelompok dan Bukti Koordinasi
+#### 4.3 Respons dan Agreement
 
-Dalam proses pembagian tugas Milestone 1, Akmal, Davin, dan Fawaz ikut mengisi dan menentukan bagian pekerjaan yang menjadi tanggung jawab masing-masing.
+Respons dari Fawwaz, Davin, dan Akmal menunjukkan bahwa ketiganya menerima pola koordinasi yang dirangkum.
 
-Sebelum pembagian dilakukan melalui WhatsApp, saya menjelaskan pembagian tugas melalui Zoom. Ketika Akmal meminta penjelasan lebih detail, saya menjelaskan kembali bagian pekerjaan tersebut agar lebih mudah dipahami.
+Fawwaz menekankan pentingnya kontrak teknis yang tercatat. Davin menilai bahwa pola tersebut tetap memberikan ruang untuk fokus coding tanpa laporan harian. Akmal menilai bahwa komunikasi yang fleksibel dan call singkat seperlunya dapat menjaga konteks kerja kelompok.
 
-Setelah daftar pembagian tugas diisi, saya memastikan kembali dengan bertanya:
+Ketiga anggota tidak hanya memberikan respons positif secara umum, tetapi juga menjelaskan alasan mengapa pola tersebut nyaman bagi mereka.
 
-> "Gimana guys, aman nggak pembagiannya?"
-
-Anggota kelompok menjawab bahwa pembagian tersebut aman. Akmal juga menyampaikan bahwa jika ada yang masih bingung, anggota dapat bertanya melalui grup. Saya menyetujui hal tersebut dan menegaskan bahwa grup dapat digunakan untuk menanyakan bagian yang belum dipahami. Fawaz dan Davin juga menyampaikan persetujuan.
-
-Komunikasi kemudian berlanjut selama proses pengerjaan tugas. Akmal dan Fawaz biasanya memberikan informasi mengenai perkembangan pekerjaan, meminta anggota lain memeriksa hasil pekerjaan, serta memberikan konfirmasi setelah melakukan revisi.
-
-Setelah hasil pekerjaan diperiksa, anggota lain biasanya memberikan konfirmasi seperti "aman". Apabila ditemukan kesalahan atau bagian yang perlu diperbaiki, koreksi disampaikan melalui grup.
-
-Anggota yang menerima masukan biasanya merespons dengan mengatakan "oke, nanti bakal gw cek dan revisi". Setelah perbaikan selesai, mereka kembali memberikan informasi di grup bahwa pekerjaannya sudah diselesaikan.
-
-Saya juga berusaha menerapkan pola komunikasi yang sama ketika memberikan masukan kepada anggota lainnya. Koreksi disampaikan dengan bahasa yang ramah dan tidak kasar, sehingga pembahasan tetap berfokus pada perbaikan pekerjaan, bukan menyalahkan individu.
-
-Namun, pola komunikasi tersebut tidak sepenuhnya dilakukan oleh semua anggota. Davin memiliki kebiasaan mengerjakan tugas mendekati deadline sehingga keterlibatannya dalam memberikan update progres tidak sekonsisten Akmal dan Fawaz.
-
-Dari pengalaman tersebut, saya melihat bahwa kelompok sudah memiliki praktik komunikasi dua arah melalui update pekerjaan, pemeriksaan, pemberian koreksi, dan tindak lanjut revisi.
-
-Meskipun demikian, saya tetap membedakan antara kenyamanan yang terlihat dari pola interaksi dengan persetujuan eksplisit mengenai *desired state*. Respons positif dan tindakan koordinasi merupakan bukti perilaku yang mendukung hubungan baik, tetapi belum sepenuhnya membuktikan bahwa seluruh anggota menginginkan kondisi ideal yang sama dengan saya.
+Hal ini menjadi bukti bahwa solusi yang ditawarkan mempertimbangkan kebutuhan yang berbeda dan memperoleh persetujuan dari seluruh anggota.
 
 ### 5. Risk dan Mitigation
 
-Dalam menerapkan solusi tersebut, terdapat beberapa risiko yang mungkin muncul.
+Dalam menerapkan pola koordinasi tersebut, terdapat beberapa risiko yang perlu diperhatikan.
 
 | Risk | Dampak | Mitigation |
 |---|---|---|
-| Anggota lupa memberikan update. | Perkembangan pekerjaan kembali sulit dipantau. | Membuat pengingat pada waktu yang telah disepakati. |
-| Jadwal update dianggap terlalu merepotkan. | Anggota kurang nyaman mengikuti sistem koordinasi. | Membuat jadwal yang sederhana dan tidak terlalu sering. |
-| Anggota tetap kurang aktif. | Koordinasi masih bergantung pada beberapa orang. | Melakukan komunikasi personal untuk mengetahui kendalanya. |
-| Pembagian tugas tidak sesuai kemampuan. | Pekerjaan dapat mengalami keterlambatan. | Membahas ulang pembagian tugas bersama anggota. |
-| Komunikasi hanya berjalan pada awal pengerjaan. | Kebiasaan koordinasi tidak bertahan lama. | Melakukan evaluasi singkat secara berkala. |
-| Anggota hanya menyetujui usulan tanpa menjalankannya. | Perubahan yang diharapkan tidak terjadi. | Memastikan kesepakatan melalui tindakan dan perkembangan pekerjaan. |
-| Koreksi disalahartikan sebagai kritik personal. | Anggota merasa tidak nyaman ketika menerima masukan. | Menyampaikan koreksi dengan bahasa yang ramah dan berfokus pada pekerjaan. |
+| Informasi teknis tidak dicatat. | Anggota dapat menggunakan acuan implementasi yang berbeda. | Mencatat keputusan teknis penting dalam dokumen atau pinned message. |
+| Update progres terlalu jarang. | Perkembangan pekerjaan dan kendala terlambat diketahui. | Menjaga update berkala dan menyampaikan blocker segera. |
+| Update terlalu sering. | Waktu fokus coding terganggu. | Menggunakan update setiap beberapa hari, bukan laporan harian. |
+| Informasi penting tertimbun chat. | Anggota kesulitan menemukan keputusan sebelumnya. | Menyimpan keputusan akhir pada satu referensi bersama. |
+| Blocker tidak disampaikan lebih awal. | Pekerjaan anggota lain dapat ikut terhambat. | Membiasakan anggota memberi kabar segera ketika mengalami kendala. |
+| Pembagian task terlalu besar. | Perkembangan pekerjaan sulit dipantau dan risiko keterlambatan meningkat. | Memecah pekerjaan menjadi bagian yang lebih kecil. |
+| Jadwal anggota tidak diketahui. | Koordinasi dan penyelesaian pekerjaan dapat terganggu. | Menyampaikan kesibukan dan keterbatasan jadwal sejak awal. |
+| Call terlalu sering atau terlalu panjang. | Waktu pengerjaan berkurang dan koordinasi terasa kaku. | Mengadakan call singkat hanya ketika diperlukan. |
+| Kontrak antar-class belum jelas. | Integrasi dapat mengalami ketidaksesuaian implementasi. | Menyepakati struktur class, relasi objek, method signature, dan aturan teknis penting sebelum coding terpisah. |
 
-Saya menyadari bahwa setiap anggota memiliki kesibukan dan cara kerja yang berbeda. Oleh karena itu, solusi yang ditawarkan perlu disesuaikan dengan kondisi kelompok dan tidak boleh membuat anggota merasa terbebani.
+#### 5.1 Risiko Utama
 
-Selain itu, saya juga perlu memperhatikan apakah anggota benar-benar menjalankan kesepakatan yang telah dibuat, bukan hanya melihat respons mereka ketika diajak berkomunikasi.
+Menurut saya, terdapat dua risiko utama yang perlu diperhatikan.
 
-#### 5.1 Risiko yang Perlu Diperhatikan
+Pertama adalah ketidakjelasan informasi teknis. Dalam pengerjaan OOP, setiap bagian program saling berhubungan. Apabila anggota menggunakan struktur class atau method signature yang berbeda, pekerjaan yang awalnya dapat diselesaikan secara terpisah berpotensi mengalami kendala ketika digabungkan.
 
-Menurut saya, risiko yang paling penting adalah anggota hanya memberikan persetujuan di awal tanpa benar-benar menerapkan kesepakatan tersebut.
+Kedua adalah keterlambatan penyampaian kendala. Anggota mungkin memiliki kesibukan lain atau mengalami kesulitan dalam mengerjakan bagian tertentu. Apabila hal tersebut tidak disampaikan sejak awal, anggota lain dapat terlambat mengetahui dampaknya terhadap pekerjaan bersama.
 
-Hal ini dapat terjadi karena persetujuan secara lisan tidak selalu menunjukkan bahwa anggota memiliki waktu, motivasi, atau kesiapan untuk menjalankan sistem koordinasi yang ditawarkan.
-
-Karena itu, saya tidak ingin menganggap solusi sudah berhasil hanya karena seluruh anggota memberikan respons positif.
-
-Saya perlu melihat perkembangan pekerjaan, konsistensi komunikasi, dan kesediaan anggota untuk menindaklanjuti masukan setelah kesepakatan dibuat.
+Karena itu, solusi yang disepakati tidak hanya mengatur frekuensi komunikasi, tetapi juga memastikan informasi penting dapat ditemukan dan disampaikan pada waktu yang tepat.
 
 ### 6. Evidence Threshold
 
-Untuk mengetahui apakah solusi yang ditawarkan benar-benar membantu, saya perlu menentukan indikator keberhasilan yang dapat diamati.
+Untuk mengetahui apakah pola koordinasi yang disepakati benar-benar membantu, saya perlu menentukan indikator keberhasilan yang dapat diamati.
+
+Indikator tersebut harus sesuai dengan kebutuhan anggota, bukan sekadar mengukur seberapa sering mereka mengirim pesan.
 
 Beberapa indikator yang dapat digunakan adalah:
 
-1. Setiap anggota mengetahui dan memahami tugas yang menjadi tanggung jawabnya.
-2. Anggota mulai memberikan update tanpa harus selalu diingatkan.
-3. Kendala pengerjaan dapat disampaikan sebelum mendekati deadline.
-4. Perkembangan tugas dapat diketahui melalui komunikasi kelompok.
-5. Koordinasi tidak hanya bergantung pada satu orang.
-6. Anggota menunjukkan keterlibatan yang lebih konsisten selama pengerjaan tugas.
-7. Setiap anggota ikut mengisi dan menentukan pembagian tugas yang menjadi tanggung jawab masing-masing.
-8. Anggota memberikan respons ketika dilakukan konfirmasi terhadap pembagian tugas.
-9. Anggota bersedia memeriksa pekerjaan dan memberikan koreksi secara konstruktif.
-10. Anggota menindaklanjuti masukan dengan melakukan perbaikan.
+1. Setiap anggota memahami pembagian tugas dan tanggung jawabnya.
+2. Keputusan teknis penting tercatat dalam satu dokumen atau pinned message.
+3. Struktur class, relasi objek, dan method signature memiliki acuan yang disepakati.
+4. Update progres dilakukan setiap beberapa hari sesuai kesepakatan.
+5. Blocker atau perubahan yang berdampak pada pekerjaan anggota lain segera disampaikan.
+6. Anggota menyampaikan kesibukan atau keterbatasan jadwal sejak awal.
+7. Task dibagi menjadi bagian yang lebih kecil dan dapat diperiksa.
+8. Call singkat dilakukan ketika diperlukan untuk menyamakan pemahaman.
+9. Kesalahan atau ketidaksesuaian implementasi dapat diketahui sebelum tahap integrasi akhir.
+10. Anggota merasa pola koordinasi tidak mengganggu waktu fokus pengerjaan.
 
 #### 6.1 Ambang Bukti Keberhasilan
 
-Menurut saya, solusi dapat dikatakan mulai berhasil apabila anggota sudah menunjukkan keterlibatan yang lebih konsisten dan perkembangan pekerjaan dapat dipantau dengan lebih mudah.
-
-Untuk menilai hal tersebut, saya perlu melihat beberapa bukti berikut:
+Saya membedakan antara bukti bahwa anggota sudah menyetujui solusi dan bukti bahwa solusi tersebut benar-benar berhasil diterapkan.
 
 | Indikator | Bukti yang Diharapkan | Status Evidence |
 |---|---|---|
-| Pemahaman tanggung jawab | Setiap anggota mengetahui bagian pekerjaan masing-masing. | Ada bukti partisipasi dalam pembagian tugas. |
-| Persetujuan awal | Anggota memberikan respons terhadap pembagian tugas. | Ada respons bahwa pembagian aman. |
-| Update progres | Anggota memberikan perkembangan pekerjaan secara berkala. | Terlihat pada komunikasi Akmal dan Fawaz. |
-| Pemeriksaan pekerjaan | Anggota memeriksa hasil pekerjaan anggota lainnya. | Ada konfirmasi dan pemeriksaan melalui grup. |
-| Penyampaian kendala | Anggota menyampaikan masalah sebelum mendekati deadline. | Masih perlu diamati secara konsisten. |
-| Tindak lanjut koreksi | Anggota menerima masukan dan melakukan revisi. | Terlihat dari respons dan konfirmasi setelah revisi. |
-| Kenyamanan komunikasi | Anggota memberikan dan menerima koreksi dengan baik. | Terlihat dari respons dan cara komunikasi yang ramah. |
-| Desired state bersama | Anggota menyampaikan kondisi ideal yang mereka inginkan. | Persetujuan pembagian tugas sudah ada, tetapi kesepakatan mengenai seluruh pola koordinasi belum terbukti. |
+| Pemahaman kebutuhan anggota | Anggota menjelaskan pola koordinasi yang nyaman. | Ada masukan dari Fawwaz, Davin, dan Akmal. |
+| Persetujuan pola koordinasi | Anggota memberikan persetujuan terhadap usulan gabungan. | Ada respons eksplisit dari ketiga anggota. |
+| Dokumentasi teknis | Keputusan struktur class dan method signature dicatat. | Sudah menjadi bagian dari kesepakatan; penerapan berikutnya perlu diamati. |
+| Update progres | Perkembangan pekerjaan disampaikan setiap beberapa hari. | Frekuensi telah disepakati; konsistensi penerapan belum dievaluasi. |
+| Penyampaian blocker | Kendala disampaikan segera ketika muncul. | Sudah menjadi bagian dari kesepakatan; penerapan perlu diamati. |
+| Pembagian task | Pekerjaan dipecah menjadi bagian lebih kecil. | Sudah menjadi bagian dari kesepakatan; hasil penerapan belum dievaluasi. |
+| Transparansi jadwal | Anggota menyampaikan kesibukan sejak awal. | Sudah disetujui; konsistensi penerapan belum dievaluasi. |
+| Efisiensi komunikasi | Call dilakukan seperlunya dan tidak membebani anggota. | Sudah menjadi bagian dari kesepakatan; hasilnya belum diukur. |
+| Kualitas integrasi | Ketidaksesuaian antarbagian dapat ditemukan lebih awal. | Perlu diamati pada tugas berikutnya. |
+| Kenyamanan anggota | Anggota tetap dapat fokus mengerjakan tugas. | Terdapat persetujuan terhadap pola tersebut, tetapi pengalaman penerapannya belum dievaluasi. |
 
-Saya membedakan antara persetujuan secara lisan, tindakan nyata, dan kesepakatan mengenai kondisi ideal.
+Menurut saya, pola koordinasi dapat dinilai berhasil apabila kesepakatan tidak hanya berhenti pada persetujuan, tetapi juga terlihat dalam tindakan selama pengerjaan tugas berikutnya.
 
-Partisipasi dalam pembagian tugas dan respons anggota merupakan bukti keterlibatan awal. Sementara itu, update progres, pemeriksaan, dan tindak lanjut revisi merupakan bukti tindakan koordinasi yang benar-benar terlihat.
+Saya perlu melihat apakah dokumentasi benar-benar digunakan, blocker disampaikan tepat waktu, dan anggota tetap dapat fokus mengerjakan bagian masing-masing.
 
-Namun, bukti tersebut belum cukup untuk menyimpulkan bahwa seluruh anggota memiliki *desired state* yang sama, khususnya mengenai update progres secara berkala.
-
-Indikator tersebut menjadi dasar untuk mengevaluasi apakah solusi yang ditawarkan benar-benar membantu kelompok mencapai kondisi yang lebih teratur.
+Dengan demikian, persetujuan anggota merupakan bukti tercapainya kesepakatan, sedangkan keberhasilan penerapan tetap membutuhkan bukti lanjutan.
 
 ### 7. Response dan State Assessment
 
-Berdasarkan komunikasi yang saya lakukan, Akmal, Davin, dan Fawaz ikut berpartisipasi dalam pembagian tugas dengan mengisi bagian pekerjaan yang menjadi tanggung jawab masing-masing.
+Respons anggota terhadap usulan koordinasi memberikan informasi yang lebih jelas mengenai kebutuhan mereka.
 
-Sebelum pembagian dilakukan melalui WhatsApp, saya menjelaskan pembagian tugas melalui Zoom. Ketika Akmal meminta penjelasan lebih detail, saya langsung memberikan penjelasan tambahan.
+Fawwaz menyetujui pola tersebut karena dokumentasi kontrak teknis dan struktur class tetap diperhatikan. Davin menyetujui karena sistem tersebut tidak mengharuskan laporan harian dan tetap memberikan waktu untuk fokus coding. Akmal menyetujui karena komunikasi tetap fleksibel dan call dapat dilakukan seperlunya.
 
-Setelah pembagian tugas tersebut diisi, saya menanyakan kembali apakah pembagian tersebut sudah aman. Anggota memberikan respons positif dan tidak menyampaikan keberatan terhadap pembagian tugas yang telah dibuat.
+Ketiga respons tersebut menunjukkan bahwa solusi yang dirangkum telah mempertimbangkan kebutuhan masing-masing anggota.
 
-Selama proses pengerjaan, Akmal dan Fawaz juga menunjukkan pola komunikasi berupa update progres, permintaan pemeriksaan, penerimaan koreksi, serta pemberitahuan setelah revisi selesai.
-
-Ketika terdapat kesalahan, anggota dapat menyampaikan koreksi secara langsung melalui grup. Anggota yang menerima masukan biasanya merespons dengan mengatakan "oke, nanti bakal gw cek dan revisi", kemudian memberikan informasi kembali setelah pekerjaan selesai diperbaiki.
-
-Namun, keterlibatan Davin memiliki pola yang berbeda. Ia cenderung mengerjakan tugas mendekati deadline dan tidak sekonsisten Akmal serta Fawaz dalam memberikan update progres.
-
-Hal tersebut menunjukkan bahwa meskipun sudah terdapat praktik koordinasi yang berjalan, konsistensi keterlibatan seluruh anggota masih menjadi tantangan.
+Hal ini berbeda dengan kondisi ketika saya hanya mengusulkan update progres secara berkala. Pada awalnya, saya lebih berfokus pada keteraturan komunikasi. Setelah mendengarkan masukan anggota, saya menyadari bahwa kebutuhan kelompok juga mencakup dokumentasi teknis, efisiensi komunikasi, dan keterbukaan mengenai jadwal.
 
 #### 7.1 State Assessment
 
 | Aspek | Hasil Penilaian |
 |---|---|
-| Current State | Komunikasi belum konsisten dan keterlibatan anggota berbeda-beda. |
-| Desired State | Seluruh anggota lebih aktif berkomunikasi dan bertanggung jawab terhadap tugasnya. |
-| Solution | Pembagian tugas yang jelas, update progres, pemeriksaan, dan revisi bersama. |
-| Value | Koordinasi lebih teratur, transparansi pekerjaan, dan tanggung jawab bersama. |
-| Response | Anggota berpartisipasi dalam pembagian tugas. Akmal dan Fawaz juga melakukan update, meminta pemeriksaan, menerima koreksi, serta menginformasikan hasil revisi. |
-| Evidence | Terdapat partisipasi dalam pembagian tugas, konfirmasi bahwa pembagian aman, update progres, pemeriksaan pekerjaan, dan tindak lanjut koreksi. |
-| State Assessment | Praktik koordinasi dua arah sudah terlihat, tetapi konsistensi seluruh anggota dan kesamaan desired state belum sepenuhnya terbukti. |
+| Current State | Komunikasi belum konsisten, tingkat keterlibatan berbeda, dan terdapat kebutuhan sinkronisasi teknis ketika integrasi. |
+| Desired State | Koordinasi fleksibel, keputusan teknis terdokumentasi, update berkala, dan kendala disampaikan lebih awal. |
+| Solution | Dokumentasi teknis, update setiap beberapa hari, pemberitahuan blocker, pembagian task kecil, call seperlunya, dan transparansi jadwal. |
+| Value | Kejelasan implementasi, efisiensi komunikasi, waktu fokus, dan tanggung jawab bersama. |
+| Response | Fawwaz, Davin, dan Akmal memberikan persetujuan eksplisit terhadap pola koordinasi gabungan. |
+| Agreement | Ketiga anggota menyatakan nyaman dan setuju menerapkan pola tersebut pada tugas berikutnya. |
+| Outcome | Kesepakatan bersama telah diperoleh. Efektivitas penerapan dan hasil integrasi masih perlu dievaluasi. |
 
 #### 7.2 Analisis State
 
-Menurut saya, solusi yang ditawarkan sudah memiliki hubungan dengan masalah yang dialami kelompok. Pembagian tugas yang jelas dan update progres dapat membantu mengurangi kesulitan dalam memantau pekerjaan.
+Menurut saya, solusi yang dikembangkan sudah lebih sesuai dengan masalah dan kebutuhan kelompok dibandingkan usulan awal.
 
-Saya juga melihat bahwa keterlibatan anggota dalam mengisi pembagian tugas merupakan hal positif. Mereka tidak hanya menerima pembagian yang saya buat, tetapi ikut menentukan bagian pekerjaan yang menjadi tanggung jawab masing-masing.
+Pada awalnya, saya menganggap bahwa koordinasi yang lebih baik terutama membutuhkan update progres yang lebih teratur. Namun, masukan anggota menunjukkan bahwa kebutuhan mereka tidak sama.
 
-Selain itu, pola update, pemeriksaan, dan revisi menunjukkan bahwa komunikasi kelompok tidak hanya berlangsung satu arah. Anggota dapat memberikan masukan dan menindaklanjutinya tanpa harus menjadikan kesalahan sebagai persoalan pribadi.
+Fawwaz membutuhkan dokumentasi teknis agar implementasi setiap bagian tetap selaras. Davin membutuhkan ruang untuk fokus coding tanpa laporan harian. Akmal menginginkan komunikasi yang fleksibel dengan call singkat ketika diperlukan.
 
-Namun, saya menyadari bahwa *desired state* yang saya sampaikan masih lebih banyak berasal dari sudut pandang saya sendiri.
+Dari perbedaan tersebut, saya belajar bahwa membangun *desired state* bersama bukan berarti memaksakan satu pola kerja kepada semua anggota. Saya perlu mencari titik tengah yang dapat memenuhi kebutuhan utama masing-masing.
 
-Walaupun terdapat partisipasi dan pola komunikasi yang baik, saya belum dapat memastikan bahwa seluruh anggota benar-benar memiliki keinginan yang sama terhadap pola koordinasi yang ingin dibangun.
+Persetujuan ketiga anggota menjadi bukti bahwa solusi tersebut telah diterima bersama. Namun, saya tetap tidak menyamakan persetujuan dengan keberhasilan penerapan.
 
-Karena itu, saya belum dapat menyimpulkan bahwa seluruh anggota sudah mencapai kondisi yang diharapkan.
+Pola koordinasi tersebut masih perlu dibuktikan melalui tindakan pada tugas berikutnya. Saya perlu mengevaluasi apakah dokumentasi teknis benar-benar digunakan, komunikasi berjalan sesuai kesepakatan, dan proses integrasi menjadi lebih terarah.
 
-Saya belajar bahwa membangun *desired state* bersama membutuhkan komunikasi dua arah. Saya tidak cukup hanya menjelaskan kondisi ideal menurut saya, tetapi juga perlu mendengarkan pendapat dan kebutuhan setiap anggota.
+### 8. Adaptation
 
-### 8. Adaptation (Pendekatan Lanjutan)
+Setelah memperoleh masukan dari anggota, saya menyadari bahwa pendekatan awal saya perlu dikembangkan.
 
-Berdasarkan respons yang saya terima, saya menyadari bahwa pendekatan selanjutnya perlu lebih berfokus pada menggali pendapat anggota, bukan hanya menyampaikan usulan.
+Sebelumnya, saya lebih menekankan pembagian tugas yang jelas dan update progres secara berkala. Namun, pendekatan tersebut belum sepenuhnya mempertimbangkan kebutuhan teknis dan kenyamanan setiap anggota.
 
-#### 8.1 Menggali Pendapat Anggota
+Karena itu, saya mengembangkan solusi menjadi pola koordinasi yang lebih seimbang.
 
-Saya perlu mengajak setiap anggota berdiskusi mengenai kondisi kerja kelompok yang menurut mereka paling nyaman.
+#### 8.1 Mengubah Fokus dari Frekuensi Komunikasi ke Kualitas Informasi
 
-Misalnya, saya dapat menanyakan apakah jadwal update progres tertentu terasa terlalu sering atau apakah pembagian tugas yang sudah dibuat sesuai dengan kemampuan masing-masing.
+Saya memahami bahwa semakin sering anggota mengirim pesan belum tentu membuat koordinasi semakin baik.
 
-Dengan cara tersebut, anggota memiliki kesempatan untuk menyampaikan pendapat dan ikut menentukan kondisi yang ingin dicapai.
+Hal yang lebih penting adalah memastikan informasi yang disampaikan relevan dan dapat digunakan oleh anggota lain.
 
-#### 8.2 Menyesuaikan Sistem Koordinasi
+Karena itu, update dilakukan setiap beberapa hari, sedangkan blocker dan perubahan yang berdampak pada anggota lain harus segera disampaikan.
 
-Apabila terdapat anggota yang merasa jadwal update terlalu merepotkan, saya dapat menyesuaikannya agar tetap sederhana dan mudah dilakukan.
+#### 8.2 Menambahkan Dokumentasi Teknis
 
-Tujuannya bukan membuat anggota terus-menerus mengirim pesan, tetapi memastikan perkembangan pekerjaan tetap dapat diketahui oleh seluruh kelompok.
+Masukan Fawwaz membuat saya menyadari bahwa koordinasi teknis perlu mendapatkan perhatian lebih.
 
-#### 8.3 Melakukan Follow-up Lebih Awal
+Untuk tugas berikutnya, keputusan penting seperti struktur class, relasi objek, dan method signature perlu dicatat dalam satu referensi bersama.
 
-Untuk anggota yang jarang memberikan respons, saya perlu melakukan *follow-up* lebih awal dan tidak hanya menunggu sampai mendekati deadline.
+Dengan cara tersebut, anggota tidak hanya mengandalkan ingatan atau percakapan grup ketika mengerjakan bagian masing-masing.
 
-Saya juga perlu memastikan apakah pembagian tugas sudah dipahami dan apakah terdapat kendala yang membuat pekerjaan belum dimulai.
+#### 8.3 Menyesuaikan Koordinasi dengan Kebutuhan Anggota
 
-#### 8.4 Memastikan Kesepakatan Dijalankan
+Saya juga mempertimbangkan kebutuhan Davin dan Akmal mengenai waktu fokus dan fleksibilitas komunikasi.
 
-Setelah anggota menyetujui sistem koordinasi, saya perlu memperhatikan apakah kesepakatan tersebut benar-benar diterapkan.
+Karena itu, saya tidak menjadikan laporan harian sebagai kewajiban. Update dilakukan setiap beberapa hari atau ketika terdapat perkembangan penting.
 
-Jika masih ada anggota yang belum memberikan update, saya dapat mengingatkan dan menanyakan kendala yang dihadapi.
+Call singkat juga tidak harus dilakukan setiap saat, tetapi digunakan ketika kelompok membutuhkan penyamaan pemahaman sebelum memasuki fase baru.
 
-Dengan begitu, saya tidak hanya berfokus pada persetujuan awal, tetapi juga pada tindakan nyata setelahnya.
+#### 8.4 Membuat Pembagian Pekerjaan Lebih Terarah
 
-#### 8.5 Menjaga Komunikasi yang Konstruktif
+Pembagian task menjadi bagian yang lebih kecil dapat membantu anggota memahami pekerjaan yang harus diselesaikan.
 
-Saya juga ingin mempertahankan cara komunikasi yang sudah berjalan dengan baik, yaitu menyampaikan koreksi menggunakan bahasa yang ramah dan tidak menyudutkan anggota lain.
+Selain itu, keterbukaan mengenai jadwal dan kesibukan perlu dibangun sejak awal agar pembagian pekerjaan dapat disesuaikan apabila terdapat keterbatasan waktu.
 
-Menurut saya, hal tersebut penting agar setiap anggota tetap merasa nyaman ketika memberikan maupun menerima masukan.
+#### 8.5 Mengevaluasi Penerapan Kesepakatan
 
-Dengan demikian, proses pemeriksaan dan revisi dapat menjadi bagian dari kerja sama kelompok, bukan sesuatu yang membuat anggota merasa disalahkan.
+Meskipun ketiga anggota telah menyetujui pola koordinasi tersebut, saya belum dapat menyimpulkan bahwa solusi sudah berhasil.
+
+Pada tugas berikutnya, saya perlu mengevaluasi apakah pola tersebut benar-benar dijalankan dan apakah terdapat perubahan dalam proses komunikasi serta integrasi.
+
+Dengan demikian, adaptation tidak berhenti pada perubahan usulan, tetapi juga mencakup evaluasi terhadap hasil penerapannya.
 
 ### 9. Analisis Komunikasi
 
 | Elemen | Evidence dan Analisis |
 |---|---|
-| Person & Character | Saya mengenali bahwa setiap anggota memiliki pola komunikasi dan tingkat keterlibatan yang berbeda. Saya berusaha memahami perbedaan tersebut tanpa langsung memberikan penilaian negatif kepada anggota yang jarang berkomunikasi. |
-| Objective & State | Saya dapat mengidentifikasi current state, merumuskan desired state, serta membedakan kondisi ideal menurut saya dengan kondisi yang sudah benar-benar disepakati anggota. |
-| Repertoire, Language & AI | Saya menggunakan pendekatan yang berfokus pada masalah bersama dan manfaat solusi, bukan menyalahkan individu. Saya juga memperhatikan penggunaan bahasa yang ramah ketika menyampaikan koreksi. |
-| Response & Adaptation | Saya memperhatikan partisipasi anggota dalam pembagian tugas, update progres, pemeriksaan, dan tindak lanjut revisi. Saya juga merencanakan pendekatan lanjutan untuk menggali kebutuhan masing-masing anggota. |
-| Agreement & Action | Anggota ikut mengisi pembagian tugas dan mengonfirmasi bahwa pembagian tersebut aman. Akmal dan Fawaz juga menunjukkan tindakan melalui update progres, pemeriksaan, dan revisi. Namun, bukti kesamaan desired state seluruh anggota masih terbatas. |
-| Relationship Outcome | Komunikasi berlangsung dengan cukup baik karena anggota dapat memberikan koreksi dan menerima masukan dengan bahasa yang ramah. Hal ini membantu menjaga hubungan kelompok selama pengerjaan tugas. |
+| Person & Character | Saya mengenali bahwa setiap anggota memiliki kebutuhan dan pola komunikasi yang berbeda. Saya berusaha memahami perbedaan tersebut tanpa langsung memberikan penilaian negatif. |
+| Objective & State | Saya mengidentifikasi masalah koordinasi dan kebutuhan integrasi, kemudian menggali desired state melalui pendapat masing-masing anggota. |
+| Repertoire, Language & AI | Saya menggunakan komunikasi yang berfokus pada kebutuhan bersama, mempertahankan bahasa yang santai, dan menggunakan AI sebagai alat bantu refleksi serta pemeriksaan evidence. |
+| Response & Adaptation | Saya mengembangkan solusi awal setelah menerima masukan mengenai dokumentasi teknis, waktu fokus, frekuensi update, call singkat, dan transparansi jadwal. |
+| Agreement & Action | Fawwaz, Davin, dan Akmal memberikan persetujuan eksplisit terhadap pola koordinasi gabungan. Penerapan kesepakatan masih perlu dievaluasi pada tugas berikutnya. |
+| Relationship Outcome | Ketiga anggota dapat menyampaikan kebutuhan dan memberikan persetujuan tanpa harus menggunakan satu pola kerja yang sama. Solusi akhir mempertimbangkan kebutuhan setiap anggota. |
 
 ### 10. Refleksi dan Pembelajaran
 
-Dari proses *Desire-State Communication*, saya belajar bahwa menawarkan solusi saja belum cukup. Saya juga perlu memahami kondisi yang ingin dicapai oleh orang lain dan memastikan bahwa solusi tersebut benar-benar sesuai dengan kebutuhan mereka.
+Dari proses *Desire-State Communication*, saya belajar bahwa menawarkan solusi tidak cukup hanya berdasarkan masalah yang saya lihat sendiri.
 
-Dalam pengalaman tugas besar OOP, ketiga anggota kelompok ikut mengisi pembagian tugas masing-masing. Ketika saya memastikan apakah pembagian tugas sudah aman, mereka memberikan respons positif.
+Pada awalnya, saya menganggap bahwa masalah utama kelompok adalah kurangnya update progres. Karena itu, solusi yang saya pikirkan lebih berfokus pada pembagian tugas dan komunikasi yang lebih rutin.
 
-Selama pengerjaan tugas, Akmal dan Fawaz juga menunjukkan keterlibatan melalui update progres, pemeriksaan pekerjaan, penerimaan koreksi, dan pemberitahuan setelah revisi selesai.
+Namun, setelah menggali pendapat anggota, saya menemukan bahwa kebutuhan mereka lebih beragam.
 
-Hal tersebut menunjukkan bahwa sudah terdapat pola koordinasi dua arah dalam kelompok. Saya juga belajar bahwa cara menyampaikan koreksi memiliki pengaruh terhadap kenyamanan komunikasi. Ketika masukan disampaikan dengan baik dan tidak menyudutkan seseorang, anggota dapat lebih terbuka untuk memperbaiki pekerjaannya.
+Fawwaz membutuhkan dokumentasi teknis yang jelas agar proses integrasi lebih terarah. Davin ingin tetap memiliki waktu untuk fokus coding tanpa laporan harian. Akmal menginginkan komunikasi yang fleksibel dan call singkat seperlunya.
 
-Namun, saya menyadari bahwa keterlibatan dalam pembagian tugas dan pola komunikasi yang baik belum tentu menunjukkan bahwa seluruh anggota memiliki keinginan yang sama terhadap kondisi ideal yang ingin dicapai.
+Saya belajar bahwa perbedaan kebutuhan tersebut tidak harus dipertentangkan. Saya justru perlu mencari pola yang dapat mengakomodasi semuanya.
 
-Saya juga belajar bahwa setiap anggota memiliki cara kerja dan kesibukan yang berbeda. Karena itu, komunikasi yang baik harus dibangun melalui kesepakatan bersama, bukan hanya melalui instruksi atau pengingat dari satu orang.
+Kesepakatan yang diperoleh menunjukkan bahwa solusi yang baik tidak selalu menjadi solusi yang paling ketat atau paling sering dilakukan. Solusi yang baik adalah solusi yang dapat diterima oleh anggota dan sesuai dengan kebutuhan pekerjaan.
 
-Selain itu, saya memahami bahwa keberhasilan suatu solusi perlu dilihat dari perubahan yang dapat diamati. Tidak cukup hanya merasa bahwa solusi tersebut sudah baik, tetapi perlu ada indikator yang menunjukkan bahwa kondisi kelompok benar-benar mengalami perbaikan.
+Saya juga memahami bahwa persetujuan belum tentu membuktikan keberhasilan. Walaupun ketiga anggota sudah menyetujui pola koordinasi, efektivitasnya tetap perlu dilihat dari penerapan nyata.
 
-Hal terpenting yang saya pelajari adalah *desired state* tidak boleh hanya menjadi keinginan saya sebagai pengusul solusi. Saya perlu memberikan ruang bagi anggota lain untuk menyampaikan kondisi ideal menurut mereka sendiri.
+Ke depannya, saya ingin lebih memperhatikan kualitas informasi, dokumentasi keputusan, keterbukaan mengenai kendala, dan evaluasi hasil kerja kelompok.
 
-Ke depannya, saya ingin lebih aktif menggali pendapat anggota, mendengarkan kebutuhan mereka, dan memastikan bahwa kondisi yang ingin dicapai memang disepakati bersama.
+Hal terpenting yang saya pelajari adalah membangun *desired state* bersama membutuhkan kemampuan untuk mendengarkan, menyesuaikan pendekatan, dan menemukan titik tengah yang dapat diterima semua pihak.
 
 ### 11. Penggunaan AI
 
 AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portofolio, bukan sebagai pengganti pengalaman komunikasi yang saya alami.
 
-**Peran AI:** AI berperan sebagai *reflection partner* dan *evidence checker* untuk membantu saya mengevaluasi apakah hubungan antara current state, desired state, feature, benefit, value, outcome, response, dan adaptation sudah dijelaskan secara runtut.
+**Peran AI:** AI berperan sebagai *reflection partner* dan *evidence checker* untuk membantu saya mengevaluasi hubungan antara current state, desired state, feature, benefit, value, outcome, response, dan adaptation.
 
-**Alasan penggunaan:** Saya menggunakan AI untuk memeriksa apakah kondisi yang saya rumuskan benar-benar didukung oleh pengalaman, apakah partisipasi anggota sudah cukup untuk menunjukkan *Desire*, serta apakah risiko dan indikator keberhasilan sudah dijelaskan secara jelas.
+**Alasan penggunaan:** Saya menggunakan AI untuk memeriksa apakah solusi yang ditawarkan sudah sesuai dengan kebutuhan anggota, apakah persetujuan mereka didukung oleh respons yang jelas, serta apakah indikator keberhasilan dapat diamati.
 
-**Output yang digunakan:** Saya menggunakan masukan AI untuk memperjelas perbedaan antara persetujuan awal dan keinginan yang benar-benar dimiliki target. Saya juga memperbaiki bagian *desired state* agar tidak seolah-olah seluruh anggota sudah menyepakati kondisi ideal yang saya rumuskan.
+**Output yang digunakan:** Masukan AI membantu saya memperjelas perbedaan antara kondisi awal, kebutuhan masing-masing anggota, kesepakatan bersama, dan hasil penerapan yang masih perlu dievaluasi.
 
-**Pemeriksaan accuracy dan authority:** AI tidak memiliki akses langsung terhadap seluruh percakapan dan proses pengerjaan tugas kelompok. Oleh karena itu, fakta mengenai Akmal, Davin, Fawaz, partisipasi pembagian tugas, pola update progres, respons koreksi, dan tindak lanjut revisi tetap mengacu pada pengalaman saya sendiri. AI tidak digunakan untuk membuat dialog atau kejadian baru.
+**Pemeriksaan accuracy dan authority:** AI tidak memiliki akses langsung terhadap seluruh percakapan dan proses pengerjaan tugas kelompok. Oleh karena itu, fakta mengenai Akmal, Davin, Fawwaz, pengalaman pengerjaan OOP, serta respons masing-masing anggota tetap mengacu pada pengalaman dan informasi yang saya berikan. AI tidak digunakan untuk menggantikan atau membuat pengalaman komunikasi baru.
 
 **Tanggung jawab manusia:** Saya tetap bertanggung jawab memastikan isi portofolio sesuai dengan pengalaman yang benar-benar terjadi. AI hanya membantu menyusun, memeriksa, dan memperjelas refleksi.
 
 ### 12. Kesimpulan
 
-Pada Week 9, saya berfokus membangun hubungan antara kondisi kelompok saat ini dengan kondisi yang ingin dicapai.
+Pada Week 9, saya berfokus membangun *desired state* bersama anggota kelompok berdasarkan kondisi yang dialami selama pengerjaan tugas besar OOP.
 
-*Current state* yang ditemukan adalah kurangnya konsistensi komunikasi dan perbedaan tingkat keterlibatan anggota selama pengerjaan tugas besar OOP. Sementara itu, *desired state* yang ingin dicapai adalah terbentuknya koordinasi yang lebih teratur, pembagian tugas yang jelas, dan keterlibatan setiap anggota sejak awal pengerjaan.
+Kondisi awal menunjukkan bahwa pola komunikasi dan tingkat keterlibatan anggota belum konsisten. Selain itu, terdapat kebutuhan untuk memperjelas koordinasi teknis agar setiap bagian pekerjaan dapat terhubung dengan baik ketika memasuki tahap integrasi.
 
-Untuk mencapai kondisi tersebut, saya menawarkan sistem koordinasi sederhana melalui pembagian tugas, update progres, pemeriksaan pekerjaan, dan penyampaian koreksi sejak awal.
+Awalnya, saya menawarkan pembagian tugas yang jelas dan update progres secara berkala. Namun, setelah menggali kebutuhan anggota, saya menyadari bahwa solusi tersebut perlu dikembangkan.
 
-Dalam prosesnya, saya menjelaskan pembagian tugas Milestone 1 melalui Zoom. Setelah Akmal meminta penjelasan lebih detail, saya menjelaskan kembali pembagian tersebut. Selanjutnya, saya memberikan daftar pilihan pekerjaan melalui WhatsApp agar setiap anggota dapat memilih bagian masing-masing.
+Fawwaz membutuhkan dokumentasi teknis yang jelas. Davin ingin tetap memiliki waktu untuk fokus coding tanpa laporan harian. Akmal menginginkan komunikasi yang fleksibel dan call singkat ketika diperlukan.
 
-Setelah daftar terisi, saya memastikan kembali apakah pembagian tersebut aman. Anggota memberikan respons positif dan menyetujui pembagian tugas. Akmal juga menyampaikan bahwa anggota dapat bertanya melalui grup apabila masih ada bagian yang belum dipahami.
+Berdasarkan kebutuhan tersebut, saya merangkum pola koordinasi yang mencakup dokumentasi keputusan teknis, update setiap beberapa hari, penyampaian blocker secara langsung, pembagian task menjadi bagian kecil, call seperlunya, dan transparansi jadwal.
 
-Selama pengerjaan, Akmal dan Fawaz menunjukkan pola komunikasi berupa update progres, permintaan pemeriksaan, penerimaan koreksi, dan pemberitahuan setelah revisi selesai. Namun, Davin memiliki pola keterlibatan yang berbeda karena cenderung mengerjakan tugas mendekati deadline.
+Ketiga anggota memberikan persetujuan eksplisit terhadap pola tersebut. Hal ini menunjukkan bahwa desired state yang saya rumuskan telah memperoleh kesepakatan bersama, bukan hanya berdasarkan asumsi pribadi.
 
-Dari pengalaman tersebut, saya belajar bahwa membangun *desired state* bersama tidak cukup hanya dengan mendapatkan persetujuan pembagian tugas atau melihat adanya aktivitas koordinasi. Saya juga perlu memastikan bahwa setiap anggota memiliki kesempatan untuk menyampaikan kondisi ideal yang mereka inginkan.
+Namun, saya tetap membedakan antara kesepakatan dan keberhasilan penerapan. Pola koordinasi tersebut akan digunakan pada tugas berikutnya dan efektivitasnya masih perlu dievaluasi.
 
-Dengan demikian, saya memahami bahwa koordinasi yang baik bukan hanya tentang menyelesaikan pekerjaan, tetapi juga membangun komunikasi yang terbuka, saling menghargai, dan memiliki tujuan bersama.
+Dari pengalaman ini, saya belajar bahwa komunikasi yang baik bukan hanya tentang membuat orang lain mengikuti pola yang saya inginkan, tetapi memahami kebutuhan mereka dan membangun solusi yang dapat diterima bersama.
 
 ### 13. Self-Assessment
 
 | **Dimensi** | **Skor 1–4** | **Evidence singkat** |
 |---|:---:|---|
-| Person & Character | 4 | Saya berusaha menjaga komunikasi dengan anggota kelompok dan memahami perbedaan tingkat keterlibatan setiap anggota selama pengerjaan tugas besar OOP. |
-| Objective & State | 3 | Saya dapat mengidentifikasi current state dan merumuskan desired state, tetapi bukti bahwa kondisi ideal tersebut telah dikonfirmasi oleh seluruh anggota masih terbatas. |
-| Repertoire, Language & AI | 4 | Saya menggunakan pendekatan yang berfokus pada kebutuhan kelompok, menjaga bahasa komunikasi tetap ramah, dan menggunakan AI sebagai alat bantu refleksi serta pemeriksaan evidence. |
-| Response & Adaptation | 4 | Saya menganalisis respons anggota melalui pembagian tugas, update progres, pemeriksaan, dan tindak lanjut revisi serta merencanakan pendekatan lanjutan untuk menggali kebutuhan mereka. |
-| Agreement, Action & Relationship | 3 | Saya melibatkan anggota dalam pembagian tugas dan menemukan bukti tindakan koordinasi serta komunikasi yang saling menghargai. Namun, bukti bahwa seluruh anggota memiliki desired state yang sama masih terbatas. |
+| Person & Character | 4 | Saya memahami perbedaan pola komunikasi dan kebutuhan anggota, serta berusaha membangun solusi tanpa menyalahkan individu. |
+| Objective & State | 4 | Saya mengidentifikasi current state, menggali kebutuhan anggota, dan memperoleh persetujuan eksplisit terhadap desired state bersama. |
+| Repertoire, Language & AI | 4 | Saya menggunakan pendekatan yang berfokus pada kebutuhan kelompok, menjaga komunikasi tetap terbuka, dan menggunakan AI sebagai alat bantu refleksi serta pemeriksaan evidence. |
+| Response & Adaptation | 3 | Saya mengembangkan solusi awal berdasarkan masukan anggota, tetapi keberhasilan penerapan pola baru masih perlu diamati pada tugas berikutnya. |
+| Agreement, Action & Relationship | 3 | Ketiga anggota menyetujui pola koordinasi yang dirangkum dan menjelaskan alasan persetujuan mereka. Namun, penerapan serta hasil jangka lanjutnya belum dapat dibuktikan. |
 
 ### **Total: 18/20 — Lanjut**
 
-Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengenali kondisi saat ini, merumuskan kondisi yang ingin dicapai, menghubungkan solusi dengan kebutuhan kelompok, dan menganalisis respons anggota.
+Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah mampu mengidentifikasi kondisi kelompok, menggali kebutuhan anggota, mengembangkan solusi berdasarkan masukan, dan memperoleh persetujuan bersama.
 
-Namun, saya belum memberikan skor penuh pada dimensi *Objective & State* dan *Agreement, Action & Relationship* karena meskipun terdapat partisipasi, tindakan koordinasi, dan hubungan komunikasi yang baik, persetujuan eksplisit mengenai kondisi ideal yang diinginkan seluruh anggota masih belum terbukti.
+Saya belum memberikan skor penuh pada dimensi *Response & Adaptation* serta *Agreement, Action & Relationship* karena pola koordinasi yang disepakati masih perlu dibuktikan melalui penerapan nyata.
 
-Hal tersebut menjadi bagian yang perlu saya tingkatkan pada pengalaman komunikasi berikutnya.
+Hal tersebut menjadi kesempatan bagi saya untuk meningkatkan kemampuan mengevaluasi hasil komunikasi, bukan hanya menilai keberhasilan dari persetujuan yang diperoleh.
 
 ## Assessment Dosen
 

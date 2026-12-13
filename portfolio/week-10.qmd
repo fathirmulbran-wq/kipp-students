@@ -70,7 +70,7 @@ Authority map membantu saya memahami siapa saja yang memiliki kendali terhadap p
 | Saya sendiri | Dapat mengusulkan pembagian tugas dan memulai koordinasi. | Menginisiasi pembagian pekerjaan, mengisi log activity, dan membantu memantau progres. |
 | Akmal | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Ikut menentukan dan mengerjakan bagian tugas serta mencatat aktivitasnya. |
 | Davin | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Ikut menentukan dan mengerjakan bagian tugas serta mencatat aktivitasnya. |
-| Fawaz | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Ikut menentukan dan mengerjakan bagian tugas serta mencatat aktivitasnya. |
+| Fawwaz | Memiliki kendali atas pekerjaan yang menjadi tanggung jawabnya. | Ikut menentukan dan mengerjakan bagian tugas serta mencatat aktivitasnya. |
 
 ### Analisis Authority
 
@@ -78,7 +78,7 @@ Saya menyadari bahwa meskipun saya dapat memulai koordinasi, saya tidak memiliki
 
 Setiap anggota tetap memiliki tanggung jawab untuk mengerjakan bagian masing-masing. Oleh karena itu, kesepakatan perlu melibatkan seluruh anggota, bukan hanya ditentukan oleh saya sendiri.
 
-Dengan memberikan kesempatan kepada Akmal, Davin, dan Fawaz untuk ikut mengisi pembagian tugas, saya berusaha membangun rasa tanggung jawab bersama terhadap pekerjaan kelompok.
+Dengan memberikan kesempatan kepada Akmal, Davin, dan Fawwaz untuk ikut mengisi pembagian tugas, saya berusaha membangun rasa tanggung jawab bersama terhadap pekerjaan kelompok.
 
 ## 4. Options dan Trade-off
 
@@ -108,7 +108,7 @@ Dengan pendekatan ini, koordinasi tidak hanya berhenti pada pembicaraan, tetapi 
 
 Dalam proses pembagian tugas, saya tidak ingin langsung memberikan aturan kepada anggota kelompok. Saya memilih untuk mengusulkan pembagian pekerjaan yang lebih terstruktur dan melibatkan anggota dalam menentukan tanggung jawab masing-masing.
 
-Akmal, Davin, dan Fawaz ikut mengisi bagian pekerjaan yang menjadi tanggung jawab mereka. Dengan demikian, pembagian tugas tidak sepenuhnya ditentukan oleh saya sendiri.
+Akmal, Davin, dan Fawwaz ikut mengisi bagian pekerjaan yang menjadi tanggung jawab mereka. Dengan demikian, pembagian tugas tidak sepenuhnya ditentukan oleh saya sendiri.
 
 Setelah pembagian tersebut diisi, saya memastikan kembali apakah semua bagian sudah selesai. Ketika saya melakukan konfirmasi, anggota kelompok memberikan respons "oke". Tidak ada anggota yang menyampaikan keberatan terhadap pembagian yang telah dibuat.
 
@@ -121,7 +121,7 @@ Kesepakatan yang dibangun dalam kelompok berfokus pada pembagian tanggung jawab,
 | Agreement | Owner | Pelaksanaan |
 |---|---|---|
 | Menentukan pembagian tugas. | Saya bersama seluruh anggota. | Dilakukan sebelum setiap anggota mengerjakan bagiannya. |
-| Mengisi bagian pekerjaan masing-masing. | Saya, Akmal, Davin, dan Fawaz. | Setiap anggota mengisi tanggung jawabnya dalam dokumen pembagian tugas. |
+| Mengisi bagian pekerjaan masing-masing. | Saya, Akmal, Davin, dan Fawwaz. | Setiap anggota mengisi tanggung jawabnya dalam dokumen pembagian tugas. |
 | Mencatat aktivitas pengerjaan. | Seluruh anggota. | Setiap anggota mengisi log activity berdasarkan pekerjaan yang dilakukan setiap hari. |
 | Menyelesaikan pekerjaan sesuai pembagian. | Seluruh anggota. | Selama pengerjaan tugas besar OOP. |
 | Memeriksa hasil pengerjaan. | Anggota kelompok. | Dilakukan dengan menjalankan dan memainkan game melalui GUI. |
@@ -169,7 +169,7 @@ Pada tahap pelaksanaan, saya berusaha memastikan bahwa solusi yang diusulkan tid
 
 ### 7.1 Bukti Pembagian Tugas
 
-Pembagian pekerjaan kelompok dibuat dalam dokumen Google Docs yang berisi bagian pekerjaan dan tanggung jawab seluruh anggota, yaitu saya, Akmal, Davin, dan Fawaz.
+Pembagian pekerjaan kelompok dibuat dalam dokumen Google Docs yang berisi bagian pekerjaan dan tanggung jawab seluruh anggota, yaitu saya, Akmal, Davin, dan Fawwaz.
 
 Setiap anggota memiliki bagian pekerjaan masing-masing yang menjadi acuan selama pengerjaan. Dokumen tersebut juga merupakan salah satu berkas yang memang diwajibkan untuk dikumpulkan dalam tugas besar OOP.
 
@@ -191,17 +191,59 @@ Bagi saya, pencatatan ini juga membantu meningkatkan transparansi karena perkemb
 
 Namun, dalam portofolio ini saya belum menyertakan tautan atau lampiran log activity yang dapat diperiksa secara langsung oleh evaluator. Karena itu, bagian ini saya jelaskan sebagai praktik yang dilakukan selama pengerjaan, bukan sebagai artefak yang sudah dapat diverifikasi melalui portofolio.
 
-### 7.3 Bukti Pengujian melalui GUI
+### 7.3 Pengujian GUI, Temuan Bug, dan Perbaikan
 
 Selain memantau perkembangan pekerjaan melalui log activity, kelompok juga melakukan pemeriksaan terhadap hasil pengerjaan secara langsung melalui GUI.
 
-Karena proyek yang dibuat berupa game, pengujian dilakukan dengan menjalankan dan memainkan game tersebut. Melalui proses ini, kami dapat melihat apakah fitur yang telah dibuat berjalan sesuai dengan yang diharapkan.
+Karena proyek yang dibuat berupa game, pengujian dilakukan dengan menjalankan dan memainkan game tersebut. Pengujian ini tidak hanya dilakukan oleh saya, tetapi juga oleh Fawwaz, Davin, dan Akmal.
 
-Pemeriksaan melalui GUI menjadi bagian penting karena kode yang sudah selesai ditulis belum tentu menghasilkan program yang berjalan dengan baik ketika digunakan.
+**Pengujian awal**
 
-Jika ditemukan bug atau kekurangan ketika game dimainkan, temuan tersebut disampaikan melalui grup. Dengan begitu, anggota yang bertanggung jawab terhadap bagian kode terkait dapat mengetahui masalah yang ditemukan dan melakukan pemeriksaan atau perbaikan.
+Berikut konfirmasi dari masing-masing anggota setelah mencoba game:
 
-Dalam proses tersebut, temuan dan konfirmasi perbaikan disampaikan melalui chat grup. Saya tidak menyertakan screenshot atau rekaman GUI dalam portofolio ini, sehingga pengujian tersebut masih dijelaskan berdasarkan pengalaman pelaksanaan, bukan melalui lampiran visual yang dapat diperiksa langsung oleh evaluator.
+| Anggota | Hasil Pengujian |
+|---|---|
+| Fawwaz | "Barusan udah gue test jalanin semua fiturnya, sejauh ini aman dan stabil, nggak ada bug atau crash yang ganggu alur main." |
+| Davin | "Aman kok, barusan udah gue coba mainin dari awal sampai beres, jalannya mulus dan nggak ada kendala." |
+| Akmal | "Gue juga udah nyobain main tadi, flow-nya oke sih, cuma nemu satu bug kecil pas bagian audio—suara musik di lobby-nya masih lanjut dan nabrak sama musik pas menang atau kalah. Mending langsung di-fix aja biar nggak ganggu." |
+
+Dari pengujian tersebut, Fawwaz dan Davin tidak menemukan kendala yang mengganggu permainan. Sementara itu, Akmal menemukan satu bug pada sistem audio, yaitu musik di lobby masih terus berjalan ketika pemain masuk ke layar kemenangan atau kekalahan. Akibatnya, musik lobby bertumpuk dengan musik pada layar tersebut.
+
+**Tindak lanjut dan perbaikan**
+
+Setelah menerima laporan Akmal, saya langsung merespons dan menindaklanjuti masalah tersebut. Saat itu saya baru pulang dari kegiatan di luar kos. Sekitar 3–6 jam setelah menerima laporan, saya memperbaiki bagian audio agar musik lobby berhenti terlebih dahulu ketika permainan berpindah ke layar kemenangan atau kekalahan.
+
+Berikut respons saya ketika menerima laporan tersebut:
+
+> "Oke siap, thanks infonya Mal. Tadi gue baru pulang kegiatan di luar kos, dan sekitar 3–6 jam setelah lo kabarin langsung gue fix bagian audionya biar musik lobby-nya berhenti dulu pas masuk layar menang atau kalah."
+
+Perbaikan ini dilakukan berdasarkan masalah spesifik yang ditemukan Akmal. Jadi, laporan tersebut tidak hanya diterima sebagai masukan, tetapi juga ditindaklanjuti melalui perubahan pada bagian audio game.
+
+**Pengujian ulang setelah perbaikan**
+
+Setelah perbaikan dilakukan, Fawwaz, Davin, dan Akmal kembali mencoba game untuk memastikan apakah masalah audio masih terjadi.
+
+Berikut konfirmasi mereka setelah melakukan pengujian ulang:
+
+| Anggota | Hasil Pengujian Ulang |
+|---|---|
+| Fawwaz | "Wah, baru ngeh ada bug kecil di audio gitu. Barusan udah gue coba test ulang lagi setelah di-fix, dan sekarang udah aman, nggak ada tabrakan musik lagi." |
+| Davin | "Eh, kirain tadi nggak ada apa-apa di audio, baru sadar pas lo sebut. Barusan udah gue coba mainin lagi dan udah beneran nggak ada bug-nya kok, aman." |
+| Akmal | "Nah, sudah mantap! Barusan udah gue coba cek lagi juga dan musiknya udah nggak nabrak lagi." |
+
+Saya juga menyampaikan apresiasi kepada anggota kelompok setelah mereka membantu melakukan pengecekan ulang:
+
+> "Thank you ya, Waz, Vin, Mal, udah bantuin ngecek sampe beres!"
+
+**Evaluasi hasil pengujian**
+
+Berdasarkan rangkaian pengujian tersebut, proses pemeriksaan game menghasilkan satu temuan bug pada sistem audio. Bug tersebut dilaporkan oleh Akmal, kemudian saya tindak lanjuti dengan memperbaiki mekanisme pemutaran musik ketika game berpindah dari lobby ke layar kemenangan atau kekalahan.
+
+Setelah perbaikan dilakukan, ketiga anggota kelompok kembali mencoba game dan mengonfirmasi bahwa musik sudah tidak bertabrakan lagi. Dengan demikian, hasil perbaikan tidak hanya dinilai berdasarkan pemeriksaan saya sendiri, tetapi juga diperiksa kembali oleh anggota lain.
+
+Pengujian ini menunjukkan bahwa proses pengecekan game tidak cukup hanya memastikan program dapat dijalankan. Detail seperti perpindahan musik dan kenyamanan alur permainan juga perlu diperhatikan.
+
+Saya belajar bahwa anggota kelompok dapat menemukan masalah yang mungkin terlewat ketika saya menguji game sendiri. Selain itu, laporan bug perlu ditindaklanjuti dengan perbaikan dan pengujian ulang agar hasilnya benar-benar dapat diperiksa.
 
 ### 7.4 Hasil Review Internal
 
@@ -212,9 +254,11 @@ Dalam proses tersebut, temuan dan konfirmasi perbaikan disampaikan melalui chat 
 | Action | Pembagian tugas diterapkan dalam pengerjaan tugas besar OOP. |
 | Monitoring | Seluruh anggota, termasuk saya, mencatat aktivitas pengerjaan melalui log activity setiap hari. |
 | Transparansi | Log activity dibiarkan kosong apabila tidak ada progres yang dilakukan pada hari tersebut. |
-| Testing | Game dijalankan dan dimainkan secara langsung melalui GUI untuk memeriksa hasil pengerjaan. |
-| Communication | Bug atau kekurangan yang ditemukan disampaikan melalui grup agar dapat diperiksa oleh anggota terkait. |
-| Result | Kelompok memiliki pembagian tanggung jawab, praktik pencatatan aktivitas, dan mekanisme pemeriksaan hasil pengerjaan. |
+| Initial Testing | Fawwaz, Davin, dan Akmal mencoba game melalui GUI. |
+| Bug Reporting | Akmal menemukan masalah musik lobby yang bertabrakan dengan musik pada layar menang atau kalah. |
+| Corrective Action | Saya memperbaiki mekanisme audio sekitar 3–6 jam setelah menerima laporan Akmal. |
+| Retesting | Fawwaz, Davin, dan Akmal mencoba kembali game setelah perbaikan. |
+| Result | Ketiga anggota mengonfirmasi bahwa musik sudah tidak bertabrakan lagi. |
 
 ### Evaluasi
 
@@ -222,13 +266,13 @@ Menurut saya, perubahan paling penting dari proses ini adalah adanya tindakan ny
 
 Pembagian tugas membantu setiap anggota mengetahui tanggung jawabnya, sedangkan log activity membuat perkembangan pekerjaan lebih mudah dipantau. Selain itu, pengujian melalui GUI membantu kelompok memeriksa apakah hasil pengerjaan benar-benar berjalan sesuai harapan.
 
-Saya juga belajar bahwa proses review tidak cukup hanya dengan melihat apakah kode sudah selesai ditulis. Program perlu dijalankan dan digunakan secara langsung agar bug atau kekurangan dapat diketahui.
+Pengujian GUI juga memberikan contoh nyata bagaimana komunikasi dan tindakan saling berhubungan. Ketika Akmal menemukan bug audio, ia menyampaikan masalah tersebut melalui grup. Saya kemudian memperbaikinya, dan ketiga anggota kembali melakukan pengujian untuk memastikan hasil perbaikan.
 
-Meskipun demikian, saya tidak ingin langsung menyimpulkan bahwa masalah koordinasi sudah sepenuhnya selesai. Mekanisme pembagian tugas, pencatatan aktivitas, dan pengujian sudah membantu proses pengerjaan, tetapi konsistensi anggota dalam mengerjakan tugas lebih awal dan memberikan perkembangan tetap perlu diperhatikan.
+Dengan demikian, proses review tidak berhenti pada penemuan masalah. Ada tindak lanjut dan pemeriksaan ulang untuk melihat apakah masalah tersebut sudah terselesaikan.
 
-Selain itu, belum semua tindakan memiliki artefak yang disertakan dalam portofolio. Dokumen pembagian tugas sudah memiliki tautan, tetapi log activity dan pengujian GUI masih dijelaskan secara naratif.
+Meskipun demikian, saya tidak ingin langsung menyimpulkan bahwa seluruh masalah koordinasi kelompok sudah sepenuhnya selesai. Mekanisme pembagian tugas, pencatatan aktivitas, dan pengujian sudah membantu proses pengerjaan, tetapi konsistensi anggota dalam mengerjakan tugas lebih awal dan memberikan perkembangan tetap perlu diperhatikan.
 
-Hal ini penting karena keberhasilan sebuah kesepakatan tidak hanya dilihat dari persetujuan awal, tetapi juga dari pelaksanaan dan bukti review yang dapat diperiksa.
+Selain itu, belum semua tindakan memiliki artefak yang disertakan dalam portofolio. Dokumen pembagian tugas sudah memiliki tautan, sedangkan log activity belum disertakan sebagai tautan atau lampiran. Untuk pengujian GUI, bukti yang dicantumkan berupa konfirmasi tertulis dari anggota kelompok melalui grup, termasuk laporan bug, respons perbaikan, dan hasil pengujian ulang. Screenshot atau rekaman GUI tidak disertakan karena dokumentasi visual memang tidak diwajibkan dalam proses pengujian tersebut.
 
 ## 8. Adaptation dan Follow-up
 
@@ -245,6 +289,8 @@ Jika menghadapi tugas kelompok berikutnya, saya ingin mempertahankan beberapa ha
 7. Melakukan update progres secara lebih konsisten tanpa harus selalu menunggu pengingat.
 8. Menyimpan dokumentasi pembagian tugas dan hasil review agar proses pelaksanaan dapat diperiksa kembali.
 
+Dari pengalaman perbaikan bug audio, saya juga belajar bahwa proses pengujian sebaiknya tidak berhenti setelah masalah ditemukan dan diperbaiki. Pengujian ulang oleh anggota lain membantu memastikan bahwa perubahan yang dilakukan memang menyelesaikan masalah yang dilaporkan.
+
 Saya juga ingin menghindari pola koordinasi yang hanya aktif ketika deadline sudah dekat. Dengan adanya pembagian tugas, pencatatan progres, dan pemeriksaan hasil yang lebih teratur, saya berharap pekerjaan dapat diselesaikan dengan lebih terencana.
 
 ## 9. Analisis Komunikasi
@@ -254,11 +300,13 @@ Saya juga ingin menghindari pola koordinasi yang hanya aktif ketika deadline sud
 | Person & Character | Saya mengambil inisiatif untuk memperbaiki koordinasi, tetapi tetap memberikan kesempatan kepada anggota untuk menentukan tanggung jawabnya sendiri. |
 | Objective & State | Saya mengidentifikasi adanya kesenjangan antara tujuan menyelesaikan tugas bersama dengan tindakan anggota yang belum selalu konsisten. |
 | Repertoire & Language | Saya menggunakan pendekatan diskusi dan konfirmasi, bukan langsung memberikan aturan kepada anggota kelompok. |
-| Response & Adaptation | Saya memperhatikan respons anggota ketika pembagian tugas dilakukan. Respons "oke" menjadi tanda bahwa pembagian dapat dilanjutkan dan diterapkan. |
+| Response & Adaptation | Saya menerima laporan bug dari Akmal dan menindaklanjutinya dengan perbaikan pada sistem audio. |
 | Agreement & Action | Anggota ikut mengisi pembagian tugas, mencatat aktivitas melalui log activity, dan menggunakan pembagian tersebut dalam pengerjaan tugas besar OOP. |
-| Review & Relationship | Pengujian melalui GUI dan penyampaian bug melalui grup membantu anggota saling mengetahui kekurangan hasil pekerjaan dan melakukan pemeriksaan. |
+| Review & Relationship | Fawwaz, Davin, dan Akmal melakukan pengujian ulang setelah perbaikan dan memberikan konfirmasi bahwa masalah audio sudah terselesaikan. |
 
 Dari analisis tersebut, saya belajar bahwa koordinasi kelompok tidak cukup hanya mengandalkan komunikasi. Komunikasi perlu menghasilkan kesepakatan yang dapat diterapkan, dipantau, dan dievaluasi.
+
+Saya juga menyadari bahwa masukan dari anggota kelompok perlu ditanggapi secara terbuka. Ketika Akmal melaporkan bug, saya tidak mengabaikan atau menganggapnya sebagai masalah kecil yang tidak perlu diperbaiki. Saya menindaklanjuti laporan tersebut dan meminta anggota untuk memeriksa kembali hasilnya.
 
 ## 10. Refleksi dan Pembelajaran
 
@@ -272,7 +320,15 @@ Penggunaan log activity juga memberikan pelajaran bagi saya bahwa transparansi d
 
 Selain itu, pengujian melalui GUI membuat saya memahami bahwa hasil pekerjaan tidak cukup dinilai dari kode yang sudah dibuat. Program harus dicoba secara langsung agar kekurangan dapat ditemukan dan diperbaiki.
 
-Saya juga belajar bahwa tindakan yang benar-benar dilakukan perlu dibedakan dari bukti yang tersedia untuk diperiksa orang lain. Walaupun log activity dan pengujian GUI dilakukan selama pengerjaan, portofolio ini belum menyertakan seluruh artefak pendukungnya.
+Salah satu pengalaman yang paling berkesan adalah ketika Akmal menemukan bug pada sistem audio. Awalnya, Fawwaz dan Davin menyampaikan bahwa game berjalan lancar. Namun, Akmal menemukan masalah yang lebih spesifik ketika musik lobby masih berjalan bersamaan dengan musik pada layar menang atau kalah.
+
+Dari situ saya belajar bahwa hasil pengujian setiap orang bisa berbeda karena sudut pandang dan bagian yang mereka perhatikan juga berbeda. Masukan Akmal membantu menemukan masalah yang sebelumnya belum teridentifikasi.
+
+Saya kemudian memperbaiki bagian audio sekitar 3–6 jam setelah menerima laporan. Setelah itu, Fawwaz, Davin, dan Akmal kembali mencoba game dan memastikan bahwa musik sudah tidak bertabrakan lagi.
+
+Pengalaman tersebut mengajarkan saya bahwa menerima masukan saja belum cukup. Masukan perlu ditindaklanjuti dengan tindakan yang jelas, kemudian hasilnya perlu diperiksa kembali. Saya juga belajar untuk menghargai kontribusi anggota yang bersedia meluangkan waktu untuk melakukan pengujian ulang.
+
+Saya juga menyadari bahwa tindakan yang benar-benar dilakukan perlu dibedakan dari bukti yang tersedia untuk diperiksa orang lain. Walaupun log activity dan pengujian GUI dilakukan selama pengerjaan, portofolio ini belum menyertakan seluruh artefak pendukungnya. Namun, konfirmasi tertulis dari anggota mengenai pengujian awal, temuan bug, dan pengujian ulang sudah memberikan gambaran yang lebih jelas mengenai proses tersebut.
 
 Ke depannya, saya ingin meningkatkan kemampuan dalam membuat kesepakatan yang lebih spesifik, terutama terkait target waktu, update progres, dan evaluasi pekerjaan. Saya juga ingin membiasakan diri menyimpan bukti pelaksanaan agar proses koordinasi dapat dievaluasi dengan lebih jelas.
 
@@ -294,15 +350,19 @@ Pada Week 10, saya berfokus mengubah solusi yang telah dirancang menjadi kesepak
 
 Masalah utama yang ingin saya atasi adalah kurangnya koordinasi dan belum jelasnya pemantauan tanggung jawab setiap anggota dalam pengerjaan tugas besar OOP.
 
-Untuk mengatasinya, saya menginisiasi pembagian tugas yang lebih terstruktur. Akmal, Davin, dan Fawaz ikut mengisi bagian pekerjaan masing-masing. Setelah saya melakukan konfirmasi, mereka memberikan respons "oke".
+Untuk mengatasinya, saya menginisiasi pembagian tugas yang lebih terstruktur. Akmal, Davin, dan Fawwaz ikut mengisi bagian pekerjaan masing-masing. Setelah saya melakukan konfirmasi, mereka memberikan respons "oke".
 
 Pembagian tersebut kemudian diterapkan dalam pengerjaan tugas besar OOP dan didukung oleh penggunaan dokumen Docs sebagai pembagian tanggung jawab. Selama pengerjaan, setiap anggota juga mengisi log activity berdasarkan aktivitas yang benar-benar dilakukan setiap hari.
 
-Selain itu, kelompok melakukan pemeriksaan hasil melalui GUI dengan menjalankan dan memainkan game secara langsung. Jika ditemukan bug atau kekurangan, temuan tersebut disampaikan melalui grup agar dapat diperiksa dan diperbaiki oleh anggota terkait.
+Selain itu, kelompok melakukan pemeriksaan hasil melalui GUI dengan menjalankan dan memainkan game secara langsung. Dalam pengujian awal, Akmal menemukan bug pada sistem audio karena musik lobby masih berjalan ketika game masuk ke layar kemenangan atau kekalahan.
+
+Saya kemudian memperbaiki bagian audio sekitar 3–6 jam setelah menerima laporan tersebut. Setelah perbaikan dilakukan, Fawwaz, Davin, dan Akmal kembali mencoba game dan mengonfirmasi bahwa musik sudah tidak bertabrakan lagi.
 
 Dari pengalaman ini, saya memahami bahwa keberhasilan sebuah kesepakatan tidak hanya dilihat dari persetujuan secara lisan, tetapi juga dari tindakan, pencatatan progres, dan proses review yang dilakukan setelahnya.
 
-Saya juga menyadari bahwa bukti pelaksanaan perlu disimpan dengan baik agar dapat diperiksa kembali. Dalam portofolio ini, dokumen pembagian tugas sudah disertakan melalui tautan, sedangkan log activity dan pengujian GUI masih dijelaskan berdasarkan pengalaman pelaksanaan.
+Saya juga belajar bahwa masukan dari anggota kelompok merupakan bagian penting dari proses perbaikan. Dengan komunikasi yang terbuka, masalah dapat ditemukan, ditindaklanjuti, dan diperiksa kembali bersama.
+
+Saya menyadari bahwa bukti pelaksanaan perlu disimpan dengan baik agar dapat diperiksa kembali. Dalam portofolio ini, dokumen pembagian tugas sudah disertakan melalui tautan, sedangkan log activity belum dilampirkan. Untuk pengujian GUI, konfirmasi tertulis dari anggota kelompok digunakan sebagai bukti proses pengujian, pelaporan bug, perbaikan, dan pengujian ulang.
 
 ## 13. Self-Assessment
 
@@ -311,8 +371,8 @@ Saya juga menyadari bahwa bukti pelaksanaan perlu disimpan dengan baik agar dapa
 | Person & Character | 4 | Saya mengambil inisiatif memperbaiki koordinasi dan melibatkan anggota dalam pembagian tanggung jawab. |
 | Objective & State | 4 | Saya dapat mengidentifikasi desire–action gap dan beberapa hambatan yang memengaruhi koordinasi kelompok. |
 | Repertoire, Language & AI | 4 | Saya menggunakan pendekatan diskusi, konfirmasi, pencatatan aktivitas, pengujian GUI, dan AI untuk membantu mengevaluasi kelengkapan evidence. |
-| Response & Adaptation | 3 | Saya memperhatikan respons anggota, memantau progres melalui log activity, dan melakukan pengecekan, tetapi target internal dan konsistensi update masih dapat diperjelas. |
-| Agreement, Action & Relationship | 3 | Pembagian tugas didokumentasikan dalam Docs dan digunakan selama pengerjaan. Log activity dan pengujian GUI dilakukan, tetapi artefak pendukungnya belum seluruhnya disertakan agar dapat diperiksa evaluator. |
+| Response & Adaptation | 3 | Saya menerima laporan bug dari anggota, melakukan perbaikan, dan mengajak anggota melakukan pengujian ulang. Namun, konsistensi update progres dan target internal masih dapat diperjelas. |
+| Agreement, Action & Relationship | 3 | Pembagian tugas didokumentasikan dalam Docs dan digunakan selama pengerjaan. Pengujian awal, pelaporan bug, perbaikan, serta pengujian ulang sudah memiliki konfirmasi tertulis, tetapi tautan log activity belum disertakan sebagai artefak pendukung. |
 
 ### Total: 18/20 — Lanjut
 
@@ -320,9 +380,11 @@ Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam me
 
 Saya juga memahami bahwa koordinasi yang baik membutuhkan pembagian tanggung jawab, transparansi aktivitas, serta pemeriksaan hasil pekerjaan.
 
-Namun, saya belum memberikan skor penuh pada dimensi *Response & Adaptation* serta *Agreement, Action & Relationship* karena target internal dan konsistensi update progres masih dapat diperjelas. Selain itu, dokumen pembagian tugas sudah memiliki tautan, tetapi bukti log activity dan pengujian GUI belum seluruhnya disertakan sebagai artefak yang dapat diperiksa evaluator.
+Namun, saya belum memberikan skor penuh pada dimensi *Response & Adaptation* serta *Agreement, Action & Relationship* karena konsistensi update progres dan target internal masih dapat diperjelas. Selain itu, dokumen pembagian tugas sudah memiliki tautan, tetapi log activity belum disertakan sebagai artefak yang dapat diperiksa evaluator.
 
-Hal tersebut menjadi prioritas perbaikan saya pada proses pengerjaan dan dokumentasi tugas kelompok berikutnya.
+Pengujian GUI sudah memiliki rangkaian konfirmasi tertulis dari anggota kelompok, mulai dari pengujian awal, penemuan bug, perbaikan, hingga pengujian ulang. Hal tersebut memperkuat bukti tindakan dan review yang dilakukan selama pengerjaan.
+
+Prioritas perbaikan saya berikutnya adalah meningkatkan konsistensi koordinasi dan menyimpan dokumentasi aktivitas dengan lebih teratur agar proses kerja kelompok dapat dievaluasi secara lebih lengkap.
 
 ### Assessment Dosen
 
