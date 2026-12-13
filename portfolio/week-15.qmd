@@ -1,8 +1,9 @@
+
 ---
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Siap dinilai"
-self_score: "19"
+self_score: "18"
 assessor_score: "-"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -289,9 +290,9 @@ Pada akhirnya, komunikasi yang baik bukan hanya tentang menyampaikan pesan, teta
 | Objective & State | 4 | Menentukan tujuan komunikasi, pembagian tanggung jawab, dan kondisi koordinasi yang ingin dicapai. |
 | Repertoire, Language & AI | 4 | Menggunakan pengingat, diskusi, klarifikasi, penjelasan pembagian tugas, dan AI sebagai evaluator rancangan komunikasi. |
 | Response & Adaptation | 3 | Menyesuaikan pendekatan dari pengingat menjadi diskusi bersama dan meminta bantuan asisten dosen. Terdapat feedback asdos terhadap pembagian tugas, tetapi belum ada observer feedback yang menilai keseluruhan respons komunikasi. |
-| Agreement, Action & Relationship | 4 | Terdapat pembagian tugas, persetujuan anggota, validasi asisten dosen terhadap perencanaan pembagian tugas, koordinasi yang berjalan baik, serta tidak adanya protes atau perubahan pembagian tugas yang berarti. |
+| Agreement, Action & Relationship | 3 | Terdapat pembagian tugas, persetujuan anggota, validasi asisten dosen terhadap perencanaan pembagian tugas, dan koordinasi yang berjalan baik. Namun, bukti yang tersedia belum cukup untuk menilai keseluruhan kualitas kesepakatan dan hubungan kelompok secara mendalam. |
 
-**Total Skor: 19/20 — Lanjut**
+**Total Skor: 18/20 — Lanjut**
 
 ### Refleksi Self-Assessment
 

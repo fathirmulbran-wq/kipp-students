@@ -1,8 +1,9 @@
+
 ---
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Siap dinilai"
-self_score: "20"
+self_score: "19"
 assessor_score: "—"
 description: "Satu core meaning tentang pembelajaran CTF diterjemahkan ke lima person dengan adaptasi repertoire dan language."
 categories: [Fondasi, Language]
@@ -179,6 +180,10 @@ Hal tersebut menjadi evidence bahwa pesan telah diterjemahkan oleh target menjad
 
 Dari sini saya belajar bahwa keberhasilan adaptasi language tidak hanya dilihat dari apakah pesan terdengar sesuai dengan target, tetapi juga dari **response dan understanding yang muncul setelah pesan disampaikan**.
 
+Meskipun demikian, evidence response yang tersedia masih berupa kutipan teks dalam portfolio. Belum terdapat rekaman audio, transkrip percakapan formal, atau screenshot interaksi yang dapat digunakan untuk memverifikasi respons tersebut secara independen.
+
+Keterbatasan ini membuat saya belum dapat menunjukkan secara langsung bagaimana target mengulang kembali core meaning menggunakan kata-katanya sendiri dalam sebuah artefak interaksi.
+
 ---
 
 ## Relationship dan context shift
@@ -217,7 +222,9 @@ Saya juga memahami bahwa adaptasi language bukan sekadar mengganti kata-kata. Sa
 
 Evidence dari percakapan dengan teman menunjukkan bahwa pesan yang saya sampaikan tidak hanya dipahami, tetapi juga diterjemahkan menjadi action berupa target menyelesaikan Bandit dalam dua minggu.
 
-Hal tersebut membuat saya memahami bahwa **response target merupakan bagian penting untuk mengevaluasi apakah adaptasi language berhasil atau tidak**.
+Namun, saya menyadari bahwa kutipan response saja belum sekuat bukti interaksi langsung yang dapat diperiksa kembali. Jika melakukan latihan serupa, saya perlu mendokumentasikan percakapan dengan lebih baik, misalnya dengan meminta target menjelaskan kembali inti pesan menggunakan kata-katanya sendiri atau menyampaikan rencana tindakan secara langsung.
+
+Hal tersebut membuat saya memahami bahwa **response target merupakan bagian penting untuk mengevaluasi apakah adaptasi language berhasil atau tidak**, sedangkan dokumentasi interaksi membantu memperkuat validitas evidence tersebut.
 
 ---
 
@@ -238,12 +245,14 @@ Penyusunan core meaning, pemilihan target, alasan adaptasi, dan evidence underst
 | **Person & Character** | 4 | Lima target dibedakan berdasarkan relationship, shared vocabulary, konteks, dan kebutuhan informasi. |
 | **Objective & State** | 4 | Core meaning ditetapkan terlebih dahulu sehingga tujuan komunikasi tetap konsisten di semua versi. |
 | **Repertoire, Language & AI** | 4 | Repertoire, formalitas, istilah teknis, dan tingkat detail disesuaikan dengan setiap target tanpa mengubah meaning. |
-| **Response & Adaptation** | 4 | Response teman menunjukkan understanding dan menghasilkan action; replay setelah feedback juga menunjukkan adaptasi konkret pada pesan. |
+| **Response & Adaptation** | 3 | Response teman menunjukkan understanding dan menghasilkan action berupa target menyelesaikan Bandit dalam dua minggu. Replay juga menunjukkan adaptasi konkret, tetapi belum didukung artefak interaksi yang dapat diverifikasi secara independen. |
 | **Agreement, Action & Relationship** | 4 | Pesan menghasilkan action konkret berupa target menyelesaikan Bandit, sementara relationship dan context digunakan sebagai dasar adaptasi language. |
 
-### **Total: 20/20 — Lanjut**
+### **Total: 19/20 — Lanjut**
 
-Kelima versi berhasil mempertahankan **core meaning** yang sama sambil menyesuaikan **repertoire dan language** berdasarkan person, relationship, shared vocabulary, dan context. Evidence dari response target menunjukkan bahwa pesan dapat dipahami dan diterjemahkan menjadi action. Replay sebelum dan sesudah feedback juga menunjukkan adanya proses adaptasi terhadap cara penyampaian pesan.
+Kelima versi berhasil mempertahankan **core meaning** yang sama sambil menyesuaikan **repertoire dan language** berdasarkan person, relationship, shared vocabulary, dan context. Evidence dari response target menunjukkan bahwa pesan dapat dipahami dan diterjemahkan menjadi action. Replay sebelum dan sesudah feedback juga menunjukkan proses adaptasi terhadap cara penyampaian pesan.
+
+Namun, evidence feedback masih berupa kutipan teks dan belum dilengkapi artefak interaksi langsung yang dapat diverifikasi secara independen. Oleh karena itu, masih terdapat ruang untuk meningkatkan kualitas dokumentasi evidence understanding dan adaptation.
 
 ---
 

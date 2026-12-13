@@ -3,7 +3,7 @@
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Siap dinilai"
-self_score: "19"
+self_score: "18"
 assessor_score: "-"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -35,13 +35,9 @@ Namun, saya menyadari bahwa pembagian tugas tidak seharusnya hanya ditentukan ol
 
 Karena itu, saya mencoba menggunakan pendekatan negosiasi yang lebih terbuka. Saya menyediakan beberapa pilihan bagian pekerjaan, kemudian memberikan kesempatan kepada Akmal, Davin, dan Fawaz untuk memilih bagian yang ingin mereka kerjakan.
 
-Dalam proses tersebut, saya menemukan bahwa tidak semua anggota langsung memberikan jawaban ketika ditanya mengenai pilihan tugas. Beberapa anggota sebenarnya sudah membaca pesan di grup, tetapi belum langsung memberikan respons. Saya melihat hal tersebut sebagai sinyal yang perlu diperhatikan, bukan langsung menganggap diam sebagai tanda setuju.
+Selain pembagian tugas, saya juga memperhatikan komunikasi ketika terdapat anggota yang belum memahami materi atau bagian pekerjaan tertentu. Ketika beberapa anggota terlihat diam atau belum memberikan respons melalui WhatsApp, saya mengusulkan untuk mengadakan Zoom kembali agar kami dapat membahas materi dan bagian yang belum dipahami.
 
-Ketika ditanyakan lebih lanjut, anggota menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI apabila mengalami kesulitan memahami bagian pekerjaan yang dipilih.
-
-Dari pengalaman tersebut, saya belajar bahwa proses negosiasi tidak cukup hanya memberikan pilihan. Saya juga perlu memperhatikan respons anggota, memahami kemungkinan keraguan, dan memberikan ruang agar mereka dapat menyampaikan kebutuhan atau kesulitannya.
-
-Tujuan saya bukan hanya membagi pekerjaan, tetapi juga melibatkan seluruh anggota dalam proses pengambilan keputusan agar setiap orang memiliki tanggung jawab terhadap bagian yang dipilihnya.
+Tujuan saya bukan hanya membagi pekerjaan, tetapi juga memastikan setiap anggota memiliki kesempatan untuk menyampaikan pendapat, memahami tanggung jawabnya, dan memperoleh bantuan ketika mengalami kesulitan.
 
 ## 2. Stakeholder Person Map
 
@@ -49,22 +45,24 @@ Stakeholder person map digunakan untuk memahami pihak-pihak yang terlibat, terma
 
 | Stakeholder | Objective | Constraint | Authority | Current State |
 |---|---|---|---|---|
-| Saya sendiri | Menginginkan koordinasi yang lebih teratur dan pembagian tugas yang adil. | Tidak dapat mengatur seluruh aktivitas anggota secara langsung. | Dapat menginisiasi komunikasi dan menyediakan pilihan pekerjaan. | Problem Aware dan Action |
-| Akmal | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki aktivitas dan tanggung jawab masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Mengetahui pilihan tugas dan terlibat dalam pembagian pekerjaan. |
-| Davin | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki aktivitas dan tanggung jawab masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Mengetahui pilihan tugas dan terlibat dalam pembagian pekerjaan. |
-| Fawaz | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Memiliki aktivitas dan tanggung jawab masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya. | Mengetahui pilihan tugas dan terlibat dalam pembagian pekerjaan. |
+| Saya sendiri | Menginginkan koordinasi yang lebih teratur, pembagian tugas yang adil, dan pemahaman bersama. | Tidak dapat mengatur seluruh aktivitas anggota secara langsung. | Dapat menginisiasi komunikasi, mengusulkan Zoom, dan menyediakan pilihan pekerjaan. | Problem Aware dan Action |
+| Akmal | Menyelesaikan bagian tugas yang menjadi tanggung jawabnya dan membantu anggota lain ketika diperlukan. | Memiliki aktivitas dan tanggung jawab masing-masing. | Dapat memilih serta mengerjakan bagian tugasnya dan membantu menjelaskan materi. | Action |
+| Davin | Memahami materi dan menyelesaikan bagian tugas yang menjadi tanggung jawabnya. | Membutuhkan penjelasan pada beberapa bagian materi. | Dapat bertanya, meminta penjelasan, dan mengerjakan bagian tugasnya. | Interest dan Action |
+| Fawaz | Memastikan pemahamannya terhadap materi dan tanggung jawab tugas. | Masih memiliki beberapa hal yang perlu dikonfirmasi. | Dapat bertanya dan mengonfirmasi pemahamannya kepada anggota lain. | Interest dan Action |
 
 ### Analisis Stakeholder
 
-Setiap anggota memiliki peran dan tanggung jawab yang berbeda dalam pengerjaan tugas besar OOP.
+Setiap anggota memiliki peran dan kebutuhan yang berbeda dalam pengerjaan tugas besar OOP.
 
-Saya berperan sebagai pihak yang menginisiasi pembagian tugas dan menyediakan beberapa pilihan pekerjaan. Sementara itu, Akmal, Davin, dan Fawaz memiliki kesempatan untuk menentukan bagian yang ingin mereka kerjakan.
+Saya berperan sebagai pihak yang menginisiasi pembagian tugas dan mengusulkan diskusi tambahan ketika komunikasi melalui WhatsApp belum cukup membantu anggota memahami pekerjaan.
 
-Saya menyadari bahwa saya tidak memiliki wewenang untuk mengatur seluruh aktivitas anggota. Saya hanya dapat membantu mengarahkan koordinasi, sedangkan keputusan untuk mengambil dan menyelesaikan pekerjaan tetap berada pada masing-masing anggota.
+Akmal tidak hanya memilih bagian tugasnya, tetapi juga ikut membantu menjawab pertanyaan Davin dan mengonfirmasi keraguan Fawaz.
 
-Selain itu, saya belajar bahwa membaca pesan di grup belum tentu berarti seseorang sudah siap memberikan keputusan. Respons diam setelah membaca pesan dapat memiliki beberapa kemungkinan, seperti masih mempertimbangkan pilihan atau belum yakin terhadap bagian pekerjaan yang tersedia.
+Davin menunjukkan bahwa ia masih membutuhkan penjelasan ketika mengikuti Zoom. Sementara itu, Fawaz mengajukan pertanyaan untuk memastikan pemahamannya terhadap materi.
 
-Oleh karena itu, saya perlu memperhatikan respons setiap anggota sebelum menganggap bahwa pembagian tugas sudah benar-benar disepakati.
+Dari situ saya menyadari bahwa anggota yang terlihat diam belum tentu tidak tertarik atau tidak ingin terlibat. Bisa saja mereka masih memiliki pertanyaan atau belum memahami bagian tertentu.
+
+Saya juga menyadari batas wewenang saya. Saya dapat menginisiasi diskusi dan membantu menjelaskan materi, tetapi saya tidak dapat memaksakan pemahaman atau menentukan keputusan pribadi setiap anggota.
 
 ## 3. Multi-State TAIDA
 
@@ -72,22 +70,22 @@ Setiap stakeholder dapat memiliki kondisi dan tingkat keterlibatan yang berbeda.
 
 | Stakeholder | Attention | Interest | Desire | Action |
 |---|---|---|---|---|
-| Saya sendiri | Menyadari adanya masalah koordinasi. | Tertarik mencari cara pembagian tugas yang lebih baik. | Menginginkan pembagian yang adil dan koordinasi teratur. | Menyediakan pilihan pekerjaan dan menginisiasi pembagian tugas. |
-| Akmal | Mengetahui adanya pembagian tugas. | Belum dapat dipastikan secara langsung. | Belum dapat dipastikan secara langsung. | Terlibat dalam pemilihan dan pengerjaan bagian tugas. |
-| Davin | Mengetahui adanya pembagian tugas. | Belum dapat dipastikan secara langsung. | Belum dapat dipastikan secara langsung. | Terlibat dalam pemilihan dan pengerjaan bagian tugas. |
-| Fawaz | Mengetahui adanya pembagian tugas. | Belum dapat dipastikan secara langsung. | Belum dapat dipastikan secara langsung. | Terlibat dalam pemilihan dan pengerjaan bagian tugas. |
+| Saya sendiri | Menyadari adanya masalah koordinasi dan anggota yang belum memberikan respons. | Tertarik mencari cara agar seluruh anggota memahami pembagian tugas. | Menginginkan pembagian yang adil dan komunikasi yang lebih terbuka. | Menyediakan pilihan pekerjaan dan menginisiasi Zoom tambahan. |
+| Akmal | Mengetahui pembagian tugas dan kebutuhan diskusi kelompok. | Menunjukkan keterlibatan dalam pembahasan. | Keinginan pribadinya belum diketahui secara mendalam. | Memilih bagian tugas serta membantu menjawab pertanyaan anggota lain. |
+| Davin | Mengetahui pembagian tugas, tetapi masih memiliki bagian materi yang belum dipahami. | Menunjukkan ketertarikan dengan mengajukan pertanyaan ketika Zoom. | Ingin memahami bagian yang belum dimengerti. | Bertanya sampai menyatakan sudah mengerti. |
+| Fawaz | Mengetahui pembagian tugas dan materi yang dibahas. | Menunjukkan ketertarikan melalui pertanyaan konfirmasi. | Ingin memastikan pemahamannya terhadap materi. | Mengajukan pertanyaan dan mengonfirmasi keraguannya bersama anggota lain. |
 
 ### Analisis Multi-State
 
-Dari pemetaan tersebut, saya menyadari bahwa setiap anggota belum tentu memiliki tingkat ketertarikan dan keinginan yang sama terhadap sistem pembagian tugas.
+Pada awalnya, beberapa anggota terlihat diam atau belum memberikan respons melalui WhatsApp. Saya tidak langsung menganggap kondisi tersebut sebagai tanda bahwa mereka tidak tertarik atau tidak setuju.
 
-Salah satu hal yang saya perhatikan adalah ketika saya menanyakan pilihan bagian pekerjaan melalui grup. Beberapa anggota sudah membaca pesan, tetapi tidak langsung memberikan jawaban. Pada awalnya, saya bisa saja menganggap bahwa mereka hanya belum sempat membalas. Namun, saya menyadari bahwa diam juga merupakan sinyal yang perlu diperhatikan dalam proses komunikasi.
+Saya kemudian mengusulkan Zoom tambahan untuk memberikan kesempatan kepada anggota membahas materi atau bagian tugas yang belum dipahami.
 
-Saya tidak langsung menyimpulkan bahwa mereka menolak pembagian tugas. Akan tetapi, saya juga tidak menganggap bahwa mereka sudah sepenuhnya setuju hanya karena telah membaca pesan.
+Dalam Zoom tersebut, Davin terlihat masih mengalami kebingungan dan mengajukan pertanyaan. Fawaz juga bertanya untuk mengonfirmasi pemahamannya.
 
-Dalam proses komunikasi berikutnya, anggota menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI apabila mengalami kesulitan memahami bagian pekerjaan. Hal ini memberikan gambaran bahwa salah satu hal yang mereka pertimbangkan adalah bagaimana menghadapi kesulitan ketika mengerjakan tugas.
+Dari respons tersebut, saya dapat melihat bahwa tingkat pemahaman dan kebutuhan setiap anggota tidak selalu sama. Namun, saya juga tidak dapat menyimpulkan seluruh motivasi pribadi mereka hanya berdasarkan pertanyaan yang disampaikan.
 
-Saya kemudian memahami bahwa kebutuhan anggota tidak hanya berkaitan dengan pemilihan tugas, tetapi juga rasa yakin bahwa mereka dapat menyelesaikan bagian yang dipilih.
+Hal yang dapat saya pastikan adalah setiap anggota memperoleh kesempatan untuk bertanya dan terlibat dalam diskusi.
 
 ## 4. Position–Interest Analysis
 
@@ -95,24 +93,24 @@ Saya kemudian memahami bahwa kebutuhan anggota tidak hanya berkaitan dengan pemi
 
 | Stakeholder | Position | Interest |
 |---|---|---|
-| Saya sendiri | Mengusulkan pembagian tugas dengan menyediakan beberapa pilihan. | Menginginkan koordinasi yang lebih teratur dan tanggung jawab yang jelas. |
-| Akmal | Memilih bagian pekerjaan yang ingin dikerjakan. | Alasan atau pertimbangan pribadinya belum diketahui secara pasti. |
-| Davin | Memilih bagian pekerjaan yang ingin dikerjakan. | Alasan atau pertimbangan pribadinya belum diketahui secara pasti. |
-| Fawaz | Memilih bagian pekerjaan yang ingin dikerjakan. | Alasan atau pertimbangan pribadinya belum diketahui secara pasti. |
+| Saya sendiri | Mengusulkan pembagian tugas melalui pilihan pekerjaan dan mengadakan Zoom tambahan. | Menginginkan koordinasi yang lebih teratur, pembagian yang adil, dan pemahaman bersama. |
+| Akmal | Memilih bagian pekerjaan dan membantu menjawab pertanyaan anggota lain. | Kepentingan pribadinya belum diketahui secara mendalam. |
+| Davin | Mengajukan pertanyaan ketika belum memahami materi. | Memahami bagian yang sebelumnya belum dimengerti. |
+| Fawaz | Mengajukan pertanyaan untuk mengonfirmasi pemahamannya. | Memastikan bahwa pemahamannya terhadap materi sudah sesuai. |
 
 ### Common Ground
 
-Walaupun setiap anggota mungkin memiliki pertimbangan masing-masing, terdapat beberapa tujuan bersama yang terlihat dari proses pengerjaan tugas.
+Dari proses pembagian tugas dan diskusi kelompok, terdapat beberapa tujuan bersama yang dapat saya identifikasi.
 
 1. Tugas besar OOP perlu diselesaikan oleh seluruh anggota.
 2. Setiap anggota perlu memiliki tanggung jawab yang jelas.
 3. Pembagian pekerjaan perlu dilakukan agar tugas tidak hanya bergantung pada satu orang.
-4. Setiap anggota perlu menyelesaikan bagian pekerjaan yang telah dipilih.
-5. Anggota perlu memiliki cara untuk mengatasi kesulitan ketika memahami atau mengerjakan bagian tugasnya.
+4. Setiap anggota perlu memahami bagian pekerjaan yang menjadi tanggung jawabnya.
+5. Anggota kelompok dapat saling membantu ketika ada yang mengalami kesulitan.
 
-Menurut saya, tujuan bersama tersebut menjadi dasar untuk membangun pembagian tugas yang lebih terstruktur.
+Menurut saya, tujuan bersama tersebut menjadi dasar untuk membangun pembagian tugas dan komunikasi yang lebih terstruktur.
 
-Saya juga menyadari bahwa common ground tidak berarti semua anggota memiliki motivasi yang sama. Kesamaan yang dapat saya identifikasi adalah kebutuhan untuk menyelesaikan tugas kelompok dengan pembagian tanggung jawab yang jelas.
+Saya juga menyadari bahwa common ground tidak berarti semua anggota memiliki motivasi yang sama. Kesamaan yang dapat saya identifikasi adalah kebutuhan untuk menyelesaikan tugas kelompok dan saling membantu ketika diperlukan.
 
 ## 5. Negotiation Options dan Trade-offs
 
@@ -122,21 +120,22 @@ Dalam menentukan pembagian tugas, terdapat beberapa pendekatan yang dapat diguna
 |---|---|---|
 | Saya menentukan seluruh pembagian tugas. | Proses pembagian dapat berlangsung lebih cepat. | Anggota memiliki sedikit kesempatan untuk menentukan pekerjaan yang diinginkan. |
 | Anggota memilih sendiri bagian pekerjaan dari beberapa pilihan. | Anggota memiliki kebebasan memilih dan mempertimbangkan kesanggupannya. | Beberapa bagian mungkin lebih diminati daripada bagian lainnya. |
-| Pembagian dilakukan melalui diskusi bersama. | Setiap anggota dapat menyampaikan pendapat. | Membutuhkan waktu lebih lama untuk mencapai kesepakatan. |
+| Pembagian dilakukan melalui diskusi bersama. | Setiap anggota dapat menyampaikan pendapat dan pertimbangan. | Membutuhkan waktu lebih lama untuk mencapai kesepakatan. |
 | Membagikan tugas secara acak. | Pembagian dapat dilakukan dengan cepat. | Hasil pembagian belum tentu sesuai dengan keinginan atau kemampuan anggota. |
-| Memberikan penjelasan dan bantuan ketika anggota mengalami kesulitan memahami tugas. | Anggota memiliki dukungan ketika menghadapi bagian yang belum dipahami. | Membutuhkan komunikasi dan waktu tambahan untuk membantu memahami pekerjaan. |
 
 ### Pilihan yang Digunakan
 
 Dari beberapa pilihan tersebut, saya memilih pendekatan dengan menyediakan beberapa pilihan bagian pekerjaan dan membiarkan setiap anggota menentukan sendiri bagian yang ingin mereka kerjakan.
 
-Menurut saya, cara ini menjadi jalan tengah antara pembagian tugas secara sepihak dan diskusi yang terlalu panjang.
+Saya tetap memperkirakan beban pekerjaan agar pembagian yang tersedia relatif seimbang. Dengan demikian, anggota memiliki kebebasan untuk memilih, tetapi pembagian tetap memperhatikan kebutuhan kelompok.
 
-Saya tetap membantu mengatur pilihan pekerjaan agar seluruh bagian memiliki penanggung jawab. Namun, keputusan mengenai bagian yang ingin dikerjakan diberikan kepada masing-masing anggota.
+Pendekatan ini menjadi jalan tengah antara pembagian tugas secara sepihak dan diskusi yang terlalu panjang.
 
-Selain itu, saya juga memperhatikan kemungkinan bahwa anggota belum langsung yakin dengan pilihan pekerjaannya. Ketika anggota menyampaikan bahwa mereka dapat meminta bantuan AI untuk memahami pekerjaan, saya melihat hal tersebut sebagai salah satu cara untuk mengurangi kesulitan dalam proses pengerjaan.
+Selain itu, saya juga menggunakan Zoom sebagai pilihan komunikasi tambahan ketika pembahasan melalui WhatsApp belum cukup membantu anggota memahami materi.
 
-Dengan demikian, anggota tidak hanya menerima tugas, tetapi juga memiliki kesempatan memilih dan mengetahui bahwa terdapat cara untuk membantu memahami bagian yang belum dikuasai.
+Trade-off dari pendekatan ini adalah adanya tambahan waktu untuk melakukan diskusi. Namun, saya menilai waktu tersebut layak digunakan agar anggota dapat menyampaikan pertanyaan dan memahami tanggung jawabnya sebelum melanjutkan pekerjaan.
+
+Tidak terdapat konflik pilihan atau penolakan pembagian tugas yang disampaikan anggota dalam proses ini. Karena itu, saya tidak menganggap proses tersebut sebagai penyelesaian konflik, melainkan sebagai proses konfirmasi dan penyelarasan kepentingan.
 
 ## 6. Negotiation dan Agreement
 
@@ -144,15 +143,19 @@ Dengan demikian, anggota tidak hanya menerima tugas, tetapi juga memiliki kesemp
 
 Dalam proses pembagian tugas, saya mencoba menggunakan pendekatan yang lebih terbuka. Saya tidak langsung menentukan pekerjaan untuk Akmal, Davin, dan Fawaz, tetapi terlebih dahulu menyediakan beberapa pilihan bagian yang dapat dikerjakan.
 
-Setelah pilihan tersebut diberikan, saya membiarkan setiap anggota memilih bagian yang mereka inginkan.
+Setelah pilihan tersebut diberikan, setiap anggota memperoleh kesempatan untuk mengisi bagian pekerjaan yang ingin mereka ambil.
 
-Namun, proses tersebut tidak selalu berjalan dengan respons langsung. Ketika saya menanyakan pilihan pekerjaan melalui grup, terdapat anggota yang sudah membaca pesan tetapi belum memberikan jawaban.
+Setelah seluruh anggota mengisi daftar tersebut, saya kembali memastikan apakah pembagian yang sudah dibuat dapat diterima oleh semua anggota.
 
-Saya melihat kondisi tersebut sebagai sinyal lemah. Saya tidak bisa langsung mengetahui apakah mereka sedang mempertimbangkan pilihan, belum yakin dengan kemampuannya, atau memiliki alasan lain. Karena itu, saya belajar untuk tidak menyamakan diam dengan persetujuan maupun penolakan.
+Saya bertanya:
 
-Dalam komunikasi berikutnya, anggota menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI jika mengalami kesulitan memahami bagian pekerjaan. Informasi tersebut membantu saya memahami bahwa kesulitan memahami tugas merupakan salah satu hal yang perlu diperhatikan dalam proses pembagian pekerjaan.
+> "Guys, aman nggak pembagiannya?"
 
-Saya kemudian melihat penggunaan AI sebagai salah satu bentuk bantuan untuk memahami pekerjaan, bukan sebagai pengganti tanggung jawab anggota dalam mengerjakan tugasnya.
+Semua anggota menjawab bahwa pembagian tersebut aman. Saya kemudian menegaskan bahwa pembagian tugas sudah saya perkirakan agar bebannya relatif seimbang.
+
+Davin menanggapi bahwa menurutnya pembagian tersebut sudah adil. Fawaz juga menyampaikan bahwa pembagiannya sudah adil. Akmal kemudian mengatakan bahwa pembagian tersebut aman dan jika ada anggota yang mengalami kesulitan, mereka dapat saling membantu.
+
+Dari respons tersebut, saya melihat bahwa anggota tidak hanya menerima daftar pembagian tugas, tetapi juga memberikan konfirmasi terhadap pembagian yang telah dibuat.
 
 ### Negotiation Evidence
 
@@ -161,12 +164,13 @@ Proses negosiasi yang saya lakukan dapat dijelaskan melalui beberapa tahapan ber
 1. Saya mengidentifikasi kebutuhan pembagian tugas yang lebih jelas.
 2. Saya menyediakan beberapa pilihan bagian pekerjaan.
 3. Saya memberikan kesempatan kepada Akmal, Davin, dan Fawaz untuk memilih sendiri bagian yang ingin mereka kerjakan.
-4. Ketika beberapa anggota membaca pesan tetapi belum memberikan jawaban, saya menyadari bahwa respons tersebut perlu diperhatikan dan tidak langsung dianggap sebagai persetujuan.
-5. Anggota menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI apabila mengalami kesulitan memahami pekerjaan.
-6. Informasi tersebut menjadi pertimbangan saya bahwa anggota juga membutuhkan dukungan untuk memahami bagian tugas yang dipilih.
-7. Setiap anggota kemudian terlibat dalam pemilihan dan pengerjaan bagian tugas masing-masing.
+4. Setelah seluruh anggota mengisi daftar, saya bertanya apakah pembagian tersebut sudah aman.
+5. Saya menjelaskan bahwa pembagian tugas sudah diperkirakan agar relatif seimbang.
+6. Davin dan Fawaz menyampaikan bahwa pembagian tersebut sudah adil.
+7. Akmal menyatakan bahwa anggota dapat saling membantu apabila ada yang mengalami kesulitan.
+8. Saya menegaskan kembali kesepakatan untuk saling membantu ketika diperlukan.
 
-Dari proses tersebut, saya belajar bahwa negosiasi tidak hanya berkaitan dengan pilihan yang diberikan, tetapi juga kemampuan memahami respons dan kebutuhan anggota selama proses pengambilan keputusan.
+Dengan proses tersebut, keputusan pembagian tugas tidak hanya berasal dari saya, tetapi juga memperoleh tanggapan dan persetujuan dari anggota lainnya.
 
 ### Agreement yang Dicapai
 
@@ -174,78 +178,85 @@ Dari proses tersebut, saya belajar bahwa negosiasi tidak hanya berkaitan dengan 
 |---|---|---|
 | Menyediakan beberapa pilihan bagian pekerjaan. | Saya sendiri. | Sebelum pembagian tugas. |
 | Memilih bagian pekerjaan yang ingin dikerjakan. | Akmal, Davin, dan Fawaz. | Saat pembagian tugas. |
-| Mengerjakan bagian sesuai pilihan masing-masing. | Seluruh anggota. | Selama pengerjaan tugas. |
-| Meminta bantuan ketika mengalami kesulitan memahami pekerjaan. | Setiap anggota yang membutuhkan. | Ketika menghadapi bagian yang belum dipahami. |
-| Mengecek perkembangan pekerjaan. | Saya sendiri. | Selama proses pengerjaan. |
-| Memastikan setiap bagian memiliki penanggung jawab. | Seluruh anggota. | Selama pembagian dan pengerjaan tugas. |
+| Menerima pembagian yang telah dikonfirmasi bersama. | Seluruh anggota. | Setelah pembagian tugas diperiksa. |
+| Mengerjakan bagian sesuai tanggung jawab masing-masing. | Seluruh anggota. | Selama pengerjaan tugas. |
+| Saling membantu apabila ada anggota yang mengalami kesulitan. | Seluruh anggota. | Ketika terdapat kendala dalam pengerjaan. |
 
 ### Agreement dan Dissent
 
-Dalam proses pembagian tersebut, Akmal, Davin, dan Fawaz memberikan respons "oke" terhadap usulan yang disampaikan. Setelah itu, mereka terlibat dalam pemilihan bagian pekerjaan masing-masing.
+Dalam proses pembagian tugas, seluruh anggota memberikan respons bahwa pembagian tersebut aman dan adil.
 
-Namun, saya juga menemukan adanya respons yang tidak langsung diberikan ketika pertanyaan mengenai pilihan tugas disampaikan. Beberapa anggota sudah membaca pesan di grup, tetapi memilih diam terlebih dahulu.
+Akmal juga menyampaikan bahwa anggota dapat saling membantu apabila ada yang mengalami kesulitan. Saya kemudian menegaskan kembali bahwa pembagian tugas sudah selesai dan anggota dapat saling melakukan backup ketika diperlukan.
 
-Saya tidak menganggap hal tersebut sebagai penolakan secara langsung karena tidak ada pernyataan eksplisit bahwa mereka menolak pilihan pekerjaan. Akan tetapi, kondisi tersebut menunjukkan bahwa tidak semua anggota langsung memberikan keputusan ketika diminta memilih.
+Setelah itu, anggota lain menjawab "okey, thank you" dan pertemuan kami akhiri.
 
-Di sisi lain, anggota menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI ketika mengalami kesulitan memahami pekerjaan. Hal ini menjadi informasi penting bagi saya karena menunjukkan bahwa dukungan dalam memahami tugas juga perlu diperhatikan.
+Tidak ada penolakan atau keberatan yang disampaikan secara langsung dalam proses tersebut. Namun, saya tidak menganggap tidak adanya penolakan sebagai bukti bahwa seluruh anggota memiliki pendapat dan kepentingan pribadi yang sama.
 
-Dengan demikian, saya belajar bahwa kesepakatan tidak cukup dilihat dari respons "oke". Saya perlu memperhatikan sinyal yang muncul sebelum dan setelah kesepakatan, termasuk diam, keraguan, serta kebutuhan anggota untuk memperoleh bantuan.
+Hal yang dapat saya pastikan adalah setiap anggota memperoleh kesempatan untuk memilih bagian pekerjaan, mengonfirmasi pembagian, dan menyepakati prinsip saling membantu.
 
 ## 7. Relationship Review
 
 Menurut saya, hubungan antaranggota merupakan hal penting yang perlu dijaga selama proses negosiasi.
 
-Dengan memberikan kesempatan kepada anggota untuk memilih pekerjaan sendiri, saya berusaha menciptakan suasana pembagian tugas yang lebih terbuka dan tidak terkesan memaksakan keputusan.
+Dalam pengalaman ini, saya berusaha tidak hanya berfokus pada pembagian pekerjaan, tetapi juga memberikan ruang kepada anggota untuk bertanya dan meminta bantuan.
 
-Saya juga menyadari bahwa anggota yang diam setelah membaca pesan tidak selalu berarti tidak peduli atau menolak. Ada kemungkinan mereka masih mempertimbangkan pilihan atau belum yakin dengan bagian yang akan dikerjakan.
+Ketika Davin mengalami kebingungan, saya dan Akmal membantu menjawab pertanyaannya sampai ia menyatakan sudah mengerti. Ketika Fawaz mengajukan pertanyaan untuk mengonfirmasi pemahamannya, saya, Akmal, dan Davin ikut membantu memberikan konfirmasi.
 
-Ketika anggota menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI, saya melihat bahwa keterbukaan dalam menyampaikan kesulitan juga merupakan bagian penting dari hubungan kelompok.
+Setelah pembahasan selesai, saya bertanya kepada seluruh anggota:
 
-Beberapa hal yang saya pelajari dari pendekatan ini adalah:
+> "Ada lagi nggak guys yang ingin ditanya?"
 
-1. Memberikan kesempatan kepada anggota untuk menentukan pilihan.
-2. Tidak langsung menganggap diam sebagai bentuk persetujuan.
-3. Memperhatikan kemungkinan adanya keraguan sebelum anggota mengambil keputusan.
-4. Menghargai kebutuhan anggota untuk meminta bantuan ketika mengalami kesulitan.
-5. Menghindari pembagian tugas yang hanya menguntungkan satu pihak.
-6. Tetap melakukan pengecekan progres tanpa mengambil alih pekerjaan anggota lain.
+Mereka menjawab secara serentak bahwa sudah cukup dan tidak ada lagi yang ingin ditanyakan.
 
-Menurut saya, pendekatan ini membantu menciptakan pembagian tanggung jawab yang lebih terbuka. Setiap anggota memiliki kesempatan untuk terlibat dalam keputusan yang berkaitan dengan pekerjaannya.
+Bagi saya, proses tersebut menunjukkan bahwa komunikasi kelompok tidak hanya berlangsung satu arah. Anggota memperoleh kesempatan untuk bertanya, anggota lain dapat membantu menjawab, dan saya memastikan kembali apakah masih ada hal yang perlu dibahas.
 
-Namun, hubungan yang baik juga perlu dijaga melalui komunikasi selama pengerjaan, bukan hanya ketika pembagian tugas dilakukan.
+Beberapa hal yang saya pelajari dari pengalaman ini adalah:
+
+1. Memberikan kesempatan kepada anggota untuk menentukan pilihan pekerjaan.
+2. Memastikan pembagian tugas dapat diterima oleh seluruh anggota.
+3. Tidak langsung menganggap anggota yang diam sebagai anggota yang tidak tertarik.
+4. Memberikan ruang tambahan untuk bertanya ketika ada materi yang belum dipahami.
+5. Mendorong anggota untuk saling membantu ketika menghadapi kesulitan.
+
+Menurut saya, pendekatan tersebut membantu menciptakan suasana koordinasi yang lebih terbuka. Namun, saya tetap perlu menjaga komunikasi selama pengerjaan tugas, bukan hanya ketika pembagian pekerjaan dilakukan.
 
 ## 8. Adaptation dan Follow-up
 
-Dari pengalaman tersebut, saya menyadari bahwa respons anggota perlu diperhatikan lebih jauh. Jika menghadapi situasi serupa pada pengerjaan berikutnya, saya tidak ingin langsung menganggap anggota yang diam sudah menyetujui pilihan yang diberikan.
+Salah satu bentuk adaptasi yang saya lakukan terjadi ketika beberapa anggota terlihat diam atau belum memberikan respons melalui WhatsApp.
 
-Saya akan melakukan beberapa penyesuaian:
+Saya tidak langsung menyimpulkan bahwa mereka sudah memahami seluruh materi atau tidak memiliki pertanyaan. Sebagai tindak lanjut, saya mengusulkan untuk mengadakan Zoom kembali agar kami dapat membahas materi atau bagian tugas yang belum dimengerti.
 
-1. Memberikan waktu kepada anggota untuk mempertimbangkan pilihan pekerjaan.
-2. Menanyakan kembali apakah terdapat bagian yang masih membingungkan atau belum sesuai dengan kemampuan mereka.
-3. Menjelaskan pilihan pekerjaan dan tingkat kesulitannya sebelum anggota menentukan pilihan.
-4. Menawarkan alternatif apabila anggota merasa kurang yakin dengan bagian yang dipilih.
-5. Memberikan ruang bagi anggota untuk menyampaikan kendala tanpa merasa dihakimi.
-6. Mendorong anggota untuk meminta bantuan ketika mengalami kesulitan memahami pekerjaan, termasuk menggunakan AI sebagai alat bantu belajar.
-7. Melakukan pengecekan progres agar pekerjaan tetap berjalan sesuai tanggung jawab masing-masing.
+Dalam Zoom tersebut, saya melihat Davin masih mengalami kebingungan. Saya dan Akmal kemudian membantu menjawab pertanyaan yang diajukan Davin sampai ia mengatakan bahwa dirinya sudah mengerti.
 
-Saya juga ingin lebih berhati-hati dalam membaca sinyal komunikasi. Respons singkat, keterlambatan membalas, atau diam setelah membaca pesan tidak boleh langsung saya artikan sebagai persetujuan maupun penolakan.
+Fawaz juga mengajukan pertanyaan, tetapi pertanyaannya lebih ditujukan untuk mengonfirmasi pemahamannya. Saya, Akmal, dan Davin kemudian membantu menjelaskan dan mengonfirmasi keraguan tersebut.
 
-Dengan pendekatan tersebut, saya berharap proses negosiasi berikutnya dapat lebih memperhatikan kebutuhan setiap anggota, bukan hanya berfokus pada cepatnya pembagian tugas selesai.
+Setelah pembahasan selesai, saya bertanya kepada semua anggota apakah masih ada hal yang ingin ditanyakan. Mereka menjawab secara serentak bahwa sudah cukup dan tidak ada lagi pertanyaan.
+
+Dari pengalaman tersebut, saya belajar bahwa pendekatan komunikasi perlu disesuaikan dengan kebutuhan anggota. Ketika komunikasi melalui chat belum cukup membantu, diskusi langsung melalui Zoom dapat memberikan kesempatan yang lebih baik untuk bertanya dan menjelaskan materi.
+
+Untuk koordinasi berikutnya, saya ingin mempertahankan beberapa pendekatan berikut:
+
+1. Menyediakan pilihan pekerjaan dengan beban yang relatif seimbang.
+2. Memastikan setiap anggota memahami bagian yang menjadi tanggung jawabnya.
+3. Mengadakan diskusi tambahan apabila terdapat materi atau bagian pekerjaan yang belum dipahami.
+4. Memberikan kesempatan kepada anggota untuk bertanya tanpa merasa sungkan.
+5. Mendorong anggota untuk saling membantu ketika ada kesulitan.
+6. Melakukan pengecekan progres agar pekerjaan tetap berjalan sesuai tanggung jawab masing-masing.
+
+Saya juga menyadari bahwa keberhasilan satu sesi Zoom belum otomatis membuktikan seluruh masalah koordinasi telah selesai. Karena itu, saya tetap perlu melihat bagaimana kesepakatan tersebut dijalankan selama pengerjaan tugas.
 
 ## 9. Analisis Komunikasi
 
 | Elemen | Evidence dan Analisis |
 |---|---|
-| Person & Character | Saya mengidentifikasi peran, wewenang, dan tanggung jawab setiap anggota dalam pengerjaan tugas kelompok. |
-| Objective & State | Saya memetakan kondisi setiap stakeholder dan menyadari bahwa anggota dapat memiliki tingkat kesiapan yang berbeda dalam menentukan pilihan pekerjaan. |
-| Repertoire & Language | Saya menggunakan pendekatan negosiasi dengan menyediakan beberapa pilihan pekerjaan dan memberikan kesempatan kepada anggota untuk memilih. |
-| Response & Adaptation | Saya memperhatikan anggota yang sudah membaca pesan tetapi belum memberikan jawaban. Saya juga mempertimbangkan informasi bahwa anggota merasa aman meminta bantuan AI ketika kesulitan memahami pekerjaan. |
-| Agreement & Action | Anggota memberikan respons, memilih bagian pekerjaan, dan menjalankan tanggung jawab masing-masing. |
-| Relationship Outcome | Pembagian tugas menjadi lebih terbuka karena setiap anggota dilibatkan dalam proses menentukan bagian pekerjaan. Kebutuhan anggota untuk meminta bantuan juga menjadi hal yang lebih diperhatikan. |
+| Person & Character | Saya mengidentifikasi perbedaan kebutuhan anggota. Davin membutuhkan penjelasan materi, sedangkan Fawaz mengajukan pertanyaan untuk mengonfirmasi pemahaman. |
+| Objective & State | Saya memetakan tujuan dan kondisi setiap anggota berdasarkan respons yang terlihat, tanpa menganggap mengetahui seluruh motivasi pribadi mereka. |
+| Repertoire & Language | Saya menggunakan pilihan pembagian tugas, pertanyaan konfirmasi, serta diskusi melalui Zoom sebagai pendekatan komunikasi. |
+| Response & Adaptation | Ketika anggota belum memberikan respons melalui WhatsApp, saya mengusulkan Zoom tambahan. Saya dan Akmal membantu Davin, sedangkan pertanyaan Fawaz dikonfirmasi bersama. |
+| Agreement & Action | Seluruh anggota mengonfirmasi pembagian tugas sebagai pembagian yang aman dan adil, serta menyepakati prinsip saling membantu ketika ada kesulitan. |
+| Relationship Outcome | Anggota memperoleh kesempatan untuk memilih pekerjaan, menyampaikan pertanyaan, dan membantu anggota lain dalam memahami materi. |
 
-Dari proses ini, saya belajar bahwa keberhasilan negosiasi bukan hanya dilihat dari tercapainya kesepakatan. Saya juga perlu memahami respons yang tidak selalu disampaikan secara langsung.
-
-Sinyal seperti diam setelah membaca pesan perlu diperhatikan karena dapat menunjukkan bahwa anggota masih memiliki pertimbangan yang belum disampaikan. Oleh karena itu, saya perlu memberikan ruang komunikasi yang lebih terbuka agar setiap anggota merasa nyaman menyampaikan pendapat dan kesulitannya.
+Dari proses ini, saya belajar bahwa keberhasilan negosiasi bukan hanya dilihat dari tercapainya pembagian tugas. Saya juga perlu memastikan bahwa setiap anggota memiliki kesempatan untuk menyampaikan pendapat dan memperoleh bantuan ketika dibutuhkan.
 
 ## 10. Refleksi dan Pembelajaran
 
@@ -253,13 +264,15 @@ Dari proses Multi-Person Negotiation Challenge, saya belajar bahwa negosiasi tid
 
 Terkadang, memberikan pilihan dan kesempatan kepada orang lain untuk menentukan keputusan juga merupakan bagian dari proses negosiasi.
 
-Sebelumnya, saya lebih berfokus pada bagaimana membagi pekerjaan agar tugas kelompok dapat segera dikerjakan. Namun, melalui pengalaman ini saya menyadari bahwa proses pembagian tugas juga perlu memperhatikan keterlibatan setiap anggota.
+Sebelumnya, saya lebih berfokus pada bagaimana membagi pekerjaan agar tugas kelompok dapat segera dikerjakan. Namun, melalui pengalaman ini saya menyadari bahwa pembagian tugas juga perlu memperhatikan keterlibatan dan pemahaman setiap anggota.
 
-Saya juga belajar bahwa tidak semua respons harus disampaikan secara langsung. Ketika anggota sudah membaca pesan tetapi belum memberikan jawaban, saya tidak seharusnya langsung menganggap bahwa mereka setuju atau tidak peduli.
+Saya juga mendapatkan pembelajaran ketika beberapa anggota terlihat diam melalui WhatsApp. Awalnya, saya belum mengetahui apakah mereka sudah memahami materi atau masih memiliki pertanyaan. Dengan mengusulkan Zoom tambahan, saya mendapatkan kesempatan untuk mengetahui bagian yang masih membingungkan bagi anggota.
 
-Informasi mengenai penggunaan AI juga memberikan pembelajaran bagi saya. Saya memahami bahwa sebagian anggota mungkin membutuhkan bantuan untuk memahami bagian pekerjaan yang belum dikuasai. Karena itu, saya perlu membangun suasana kelompok yang membuat anggota merasa aman untuk bertanya dan meminta bantuan.
+Saya melihat bahwa Davin masih membutuhkan penjelasan, sementara Fawaz membutuhkan konfirmasi. Hal ini membuat saya memahami bahwa kebutuhan komunikasi setiap anggota bisa berbeda meskipun mereka sedang mengerjakan tugas kelompok yang sama.
 
-Ke depannya, saya ingin meningkatkan kemampuan membaca sinyal komunikasi yang lebih halus, menggali alasan di balik pilihan anggota, serta menawarkan alternatif ketika seseorang merasa kurang yakin dengan tanggung jawabnya.
+Selain itu, saya belajar bahwa kesepakatan tidak cukup hanya berupa persetujuan terhadap pembagian tugas. Kesepakatan juga perlu mencakup bagaimana anggota saling membantu apabila mengalami kesulitan.
+
+Hal yang masih perlu saya tingkatkan adalah kemampuan menggali kepentingan setiap anggota secara lebih mendalam dan mengevaluasi apakah kesepakatan saling membantu benar-benar berjalan selama pengerjaan tugas.
 
 ## 11. Penggunaan AI
 
@@ -267,13 +280,9 @@ AI digunakan sebagai alat bantu dalam proses penyusunan dan evaluasi portfolio.
 
 AI membantu saya memeriksa struktur evidence dan mengidentifikasi hubungan antara person, character, objective, state, repertoire, language, response, adaptation, dan relationship.
 
-AI juga membantu saya membedakan antara fakta yang benar-benar terjadi dengan interpretasi terhadap tindakan anggota. Hal ini penting agar saya tidak menganggap respons singkat atau diam sebagai bukti bahwa seluruh anggota memiliki kepentingan dan motivasi yang sama.
+AI juga membantu saya membedakan antara fakta yang benar-benar terjadi dengan interpretasi terhadap tindakan anggota. Hal ini penting agar saya tidak menganggap respons singkat sebagai bukti bahwa seluruh anggota memiliki kepentingan dan motivasi yang sama.
 
-Dalam konteks pengerjaan tugas besar OOP, anggota kelompok juga menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI apabila mengalami kesulitan memahami pekerjaan. Hal ini menunjukkan bahwa AI dapat menjadi salah satu alat bantu untuk memahami materi atau bagian tugas yang belum dikuasai.
-
-Namun, penggunaan AI tetap perlu disertai pemahaman dan pemeriksaan dari anggota yang menggunakannya. Tanggung jawab untuk memahami dan menyelesaikan bagian pekerjaan tetap berada pada masing-masing anggota.
-
-Pengalaman pengerjaan tugas besar OOP, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
+Namun, pengalaman pengerjaan tugas besar OOP, fakta mengenai kejadian, dan refleksi yang dituliskan tetap berasal dari pengalaman saya sendiri.
 
 Saya tidak menggunakan AI untuk membuat percakapan atau pengalaman yang tidak pernah saya alami. Jika terdapat bagian yang tidak dapat saya pastikan berdasarkan pengalaman, bagian tersebut tidak saya jadikan sebagai fakta.
 
@@ -283,31 +292,31 @@ Pada Week 11, saya berfokus menerapkan pendekatan negosiasi yang melibatkan bebe
 
 Dalam pengerjaan tugas besar OOP, saya menyediakan beberapa pilihan bagian pekerjaan dan memberikan kesempatan kepada Akmal, Davin, serta Fawaz untuk memilih sendiri bagian yang ingin mereka kerjakan.
 
-Selama proses tersebut, saya menemukan bahwa beberapa anggota sudah membaca pesan di grup tetapi belum langsung memberikan jawaban ketika ditanya mengenai pilihan tugas. Saya belajar bahwa respons diam tidak dapat langsung dianggap sebagai persetujuan ataupun penolakan.
+Setelah pembagian dilakukan, saya kembali memastikan apakah seluruh anggota merasa pembagian tersebut sudah adil. Anggota memberikan konfirmasi bahwa pembagian tugas sudah aman dan menyepakati prinsip saling membantu apabila ada yang mengalami kesulitan.
 
-Anggota juga menyampaikan bahwa mereka merasa aman untuk meminta bantuan AI apabila mengalami kesulitan memahami pekerjaan. Hal ini membuat saya menyadari bahwa proses negosiasi perlu memperhatikan kebutuhan anggota dalam memahami dan menjalankan tanggung jawabnya.
+Selain itu, ketika beberapa anggota terlihat diam melalui WhatsApp, saya mengusulkan Zoom tambahan. Dalam diskusi tersebut, Davin memperoleh bantuan sampai menyatakan sudah mengerti, sedangkan pertanyaan Fawaz dikonfirmasi bersama. Saya juga memastikan kembali apakah masih ada hal yang ingin ditanyakan oleh anggota lain.
 
-Dari pengalaman ini, saya memahami bahwa negosiasi yang baik bukan hanya tentang mencapai kesepakatan, tetapi juga memberikan ruang bagi setiap pihak untuk menyampaikan pertimbangan, memilih tanggung jawab, dan meminta bantuan ketika mengalami kesulitan.
+Dari pengalaman ini, saya memahami bahwa negosiasi yang baik bukan hanya tentang mencapai kesepakatan, tetapi juga memberikan ruang bagi setiap pihak untuk memilih, menyampaikan pertanyaan, dan memperoleh dukungan.
 
-Saya juga menyadari bahwa memahami kepentingan setiap stakeholder membutuhkan komunikasi lebih lanjut. Karena itu, saya ingin meningkatkan kemampuan membaca sinyal komunikasi dan menyesuaikan pendekatan agar proses negosiasi berikutnya dapat berjalan lebih baik.
+Saya juga menyadari bahwa memahami kepentingan setiap stakeholder membutuhkan komunikasi lebih lanjut. Karena itu, saya ingin meningkatkan kemampuan dalam menggali kebutuhan anggota dan mengevaluasi pelaksanaan kesepakatan agar koordinasi kelompok dapat berjalan lebih baik.
 
 ## 13. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|:---:|---|
-| Person & Character | 4 | Mengidentifikasi peran, tujuan, batasan, dan wewenang setiap anggota kelompok. |
-| Objective & State | 4 | Memetakan kondisi TAIDA setiap stakeholder serta memperhatikan perbedaan kesiapan anggota dalam menentukan pilihan. |
-| Repertoire, Language & AI | 4 | Menggunakan pendekatan negosiasi melalui pemberian pilihan pekerjaan dan memahami AI sebagai alat bantu untuk memahami tugas. |
-| Response & Adaptation | 3 | Memperhatikan sinyal diam setelah pesan dibaca dan mempertimbangkan kebutuhan anggota terhadap bantuan AI, tetapi penggalian alasan setiap anggota masih perlu ditingkatkan. |
-| Agreement, Action & Relationship | 4 | Anggota terlibat dalam pemilihan bagian pekerjaan dan memiliki ruang untuk menyampaikan kebutuhan bantuan ketika mengalami kesulitan. |
+| Person & Character | 4 | Mengidentifikasi peran, kebutuhan, batasan, dan wewenang setiap anggota berdasarkan kejadian yang diamati. |
+| Objective & State | 4 | Memetakan kondisi TAIDA setiap stakeholder dan membedakan hal yang diketahui dengan kepentingan pribadi yang belum dapat dipastikan. |
+| Repertoire, Language & AI | 4 | Menggunakan pilihan pembagian tugas, pertanyaan konfirmasi, Zoom, dan AI sebagai alat bantu evaluasi evidence. |
+| Response & Adaptation | 3 | Mengusulkan Zoom ketika anggota belum merespons melalui WhatsApp, membantu menjawab pertanyaan, dan memastikan kembali pemahaman anggota. Evaluasi jangka panjang masih perlu ditingkatkan. |
+| Agreement, Action & Relationship | 3 | Anggota mengonfirmasi pembagian yang adil dan menyepakati prinsip saling membantu. Namun, bukti pelaksanaan kesepakatan dan dampak jangka panjangnya masih terbatas. |
 
-### Total: 19/20 — Lanjut
+### Total: 18/20 — Lanjut
 
-Berdasarkan evaluasi tersebut, saya menilai bahwa proses negosiasi yang dilakukan sudah melibatkan seluruh anggota dalam pengambilan keputusan. Saya tidak hanya menentukan pembagian tugas sendiri, tetapi juga memberikan kesempatan kepada setiap anggota untuk memilih tanggung jawabnya.
+Berdasarkan evaluasi tersebut, saya menilai bahwa proses negosiasi sudah melibatkan seluruh anggota dalam pengambilan keputusan. Saya tidak hanya menentukan pembagian tugas sendiri, tetapi juga memberikan kesempatan kepada setiap anggota untuk memilih dan mengonfirmasi tanggung jawabnya.
 
-Saya juga belajar bahwa respons anggota tidak selalu terlihat melalui jawaban langsung. Sinyal seperti diam setelah membaca pesan perlu diperhatikan agar saya tidak terlalu cepat menyimpulkan bahwa kesepakatan sudah tercapai.
+Saya juga telah melakukan penyesuaian komunikasi ketika anggota belum memberikan respons melalui WhatsApp, yaitu dengan mengadakan Zoom tambahan untuk membahas bagian yang belum dipahami.
 
-Namun, saya masih perlu meningkatkan kemampuan dalam menggali kepentingan dan alasan di balik pilihan setiap anggota. Dengan begitu, proses negosiasi berikutnya tidak hanya menghasilkan pembagian tugas, tetapi juga pemahaman yang lebih baik terhadap kebutuhan masing-masing stakeholder.
+Namun, saya masih perlu meningkatkan kemampuan dalam menggali kepentingan setiap anggota secara langsung serta mengevaluasi pelaksanaan kesepakatan saling membantu selama pengerjaan tugas.
 
 ### Assessment Dosen
 

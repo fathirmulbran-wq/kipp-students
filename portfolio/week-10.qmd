@@ -3,7 +3,7 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "19"
+self_score: "18"
 assessor_score: "-"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -29,7 +29,7 @@ Menemukan *desire–action gap* dan menghasilkan *agreement* yang feasible serta
 
 Pada tugas besar OOP, saya sebelumnya menemukan adanya kendala dalam koordinasi kelompok. Walaupun setiap anggota sudah memiliki tanggung jawab masing-masing, pelaksanaan pekerjaan belum selalu berjalan sesuai harapan. Ada anggota yang cukup aktif berkomunikasi, tetapi ada juga yang cenderung baru mengerjakan bagiannya ketika deadline sudah dekat.
 
-Kondisi tersebut menunjukkan adanya *desire–action gap*. Kami sebenarnya memiliki tujuan yang sama, yaitu menyelesaikan tugas besar dengan baik, tetapi tindakan setiap anggota belum selalu berjalan secara konsisten.
+Kondisi tersebut menunjukkan adanya *desire–action gap*. Kami memiliki tujuan yang sama, yaitu menyelesaikan tugas besar dengan baik, tetapi tindakan setiap anggota belum selalu berjalan secara konsisten.
 
 Saya menyadari bahwa sekadar mengingatkan anggota tidak cukup untuk menyelesaikan masalah tersebut. Diperlukan pembagian tanggung jawab yang lebih jelas agar setiap orang mengetahui bagian pekerjaan yang harus dikerjakan.
 
@@ -169,9 +169,13 @@ Pada tahap pelaksanaan, saya berusaha memastikan bahwa solusi yang diusulkan tid
 
 ### 7.1 Bukti Pembagian Tugas
 
-Pembagian pekerjaan kelompok dibuat dalam dokumen Docs yang berisi bagian pekerjaan dan tanggung jawab seluruh anggota, yaitu saya, Akmal, Davin, dan Fawaz.
+Pembagian pekerjaan kelompok dibuat dalam dokumen Google Docs yang berisi bagian pekerjaan dan tanggung jawab seluruh anggota, yaitu saya, Akmal, Davin, dan Fawaz.
 
 Setiap anggota memiliki bagian pekerjaan masing-masing yang menjadi acuan selama pengerjaan. Dokumen tersebut juga merupakan salah satu berkas yang memang diwajibkan untuk dikumpulkan dalam tugas besar OOP.
+
+Dokumen pembagian tugas dapat diakses melalui tautan berikut:
+
+[Dokumen Pembagian Tugas OOP](https://docs.google.com/document/d/1oD6EYVuFUon0-sndyua4PV4DnyJbMDejsUqXJDVy8mk/edit?usp=sharing)
 
 Dengan adanya dokumen tersebut, pembagian tanggung jawab memiliki bentuk dokumentasi yang dapat digunakan kembali oleh seluruh anggota selama pengerjaan.
 
@@ -185,6 +189,8 @@ Log activity ini membantu kelompok melihat perkembangan pengerjaan dari hari ke 
 
 Bagi saya, pencatatan ini juga membantu meningkatkan transparansi karena perkembangan pekerjaan tidak hanya berdasarkan perkiraan atau pengakuan secara lisan, tetapi dicatat berdasarkan aktivitas yang benar-benar dilakukan.
 
+Namun, dalam portofolio ini saya belum menyertakan tautan atau lampiran log activity yang dapat diperiksa secara langsung oleh evaluator. Karena itu, bagian ini saya jelaskan sebagai praktik yang dilakukan selama pengerjaan, bukan sebagai artefak yang sudah dapat diverifikasi melalui portofolio.
+
 ### 7.3 Bukti Pengujian melalui GUI
 
 Selain memantau perkembangan pekerjaan melalui log activity, kelompok juga melakukan pemeriksaan terhadap hasil pengerjaan secara langsung melalui GUI.
@@ -193,7 +199,9 @@ Karena proyek yang dibuat berupa game, pengujian dilakukan dengan menjalankan da
 
 Pemeriksaan melalui GUI menjadi bagian penting karena kode yang sudah selesai ditulis belum tentu menghasilkan program yang berjalan dengan baik ketika digunakan.
 
-Jika ditemukan bug atau kekurangan ketika game dimainkan, temuan tersebut langsung disampaikan melalui grup. Dengan begitu, anggota yang bertanggung jawab terhadap bagian kode terkait dapat mengetahui masalah yang ditemukan dan melakukan pemeriksaan atau perbaikan.
+Jika ditemukan bug atau kekurangan ketika game dimainkan, temuan tersebut disampaikan melalui grup. Dengan begitu, anggota yang bertanggung jawab terhadap bagian kode terkait dapat mengetahui masalah yang ditemukan dan melakukan pemeriksaan atau perbaikan.
+
+Dalam proses tersebut, temuan dan konfirmasi perbaikan disampaikan melalui chat grup. Saya tidak menyertakan screenshot atau rekaman GUI dalam portofolio ini, sehingga pengujian tersebut masih dijelaskan berdasarkan pengalaman pelaksanaan, bukan melalui lampiran visual yang dapat diperiksa langsung oleh evaluator.
 
 ### 7.4 Hasil Review Internal
 
@@ -206,7 +214,7 @@ Jika ditemukan bug atau kekurangan ketika game dimainkan, temuan tersebut langsu
 | Transparansi | Log activity dibiarkan kosong apabila tidak ada progres yang dilakukan pada hari tersebut. |
 | Testing | Game dijalankan dan dimainkan secara langsung melalui GUI untuk memeriksa hasil pengerjaan. |
 | Communication | Bug atau kekurangan yang ditemukan disampaikan melalui grup agar dapat diperiksa oleh anggota terkait. |
-| Result | Kelompok memiliki pembagian tanggung jawab, catatan aktivitas, dan mekanisme pemeriksaan hasil pengerjaan. |
+| Result | Kelompok memiliki pembagian tanggung jawab, praktik pencatatan aktivitas, dan mekanisme pemeriksaan hasil pengerjaan. |
 
 ### Evaluasi
 
@@ -218,7 +226,9 @@ Saya juga belajar bahwa proses review tidak cukup hanya dengan melihat apakah ko
 
 Meskipun demikian, saya tidak ingin langsung menyimpulkan bahwa masalah koordinasi sudah sepenuhnya selesai. Mekanisme pembagian tugas, pencatatan aktivitas, dan pengujian sudah membantu proses pengerjaan, tetapi konsistensi anggota dalam mengerjakan tugas lebih awal dan memberikan perkembangan tetap perlu diperhatikan.
 
-Hal ini penting karena keberhasilan sebuah kesepakatan tidak hanya dilihat dari persetujuan awal, tetapi juga dari pelaksanaan dan evaluasi yang dilakukan selama proses pengerjaan.
+Selain itu, belum semua tindakan memiliki artefak yang disertakan dalam portofolio. Dokumen pembagian tugas sudah memiliki tautan, tetapi log activity dan pengujian GUI masih dijelaskan secara naratif.
+
+Hal ini penting karena keberhasilan sebuah kesepakatan tidak hanya dilihat dari persetujuan awal, tetapi juga dari pelaksanaan dan bukti review yang dapat diperiksa.
 
 ## 8. Adaptation dan Follow-up
 
@@ -233,6 +243,7 @@ Jika menghadapi tugas kelompok berikutnya, saya ingin mempertahankan beberapa ha
 5. Mengajak anggota menyampaikan bug atau kendala melalui grup agar dapat segera ditindaklanjuti.
 6. Menentukan target penyelesaian internal sebelum deadline utama.
 7. Melakukan update progres secara lebih konsisten tanpa harus selalu menunggu pengingat.
+8. Menyimpan dokumentasi pembagian tugas dan hasil review agar proses pelaksanaan dapat diperiksa kembali.
 
 Saya juga ingin menghindari pola koordinasi yang hanya aktif ketika deadline sudah dekat. Dengan adanya pembagian tugas, pencatatan progres, dan pemeriksaan hasil yang lebih teratur, saya berharap pekerjaan dapat diselesaikan dengan lebih terencana.
 
@@ -261,7 +272,9 @@ Penggunaan log activity juga memberikan pelajaran bagi saya bahwa transparansi d
 
 Selain itu, pengujian melalui GUI membuat saya memahami bahwa hasil pekerjaan tidak cukup dinilai dari kode yang sudah dibuat. Program harus dicoba secara langsung agar kekurangan dapat ditemukan dan diperbaiki.
 
-Ke depannya, saya ingin meningkatkan kemampuan dalam membuat kesepakatan yang lebih spesifik, terutama terkait target waktu, update progres, dan evaluasi pekerjaan.
+Saya juga belajar bahwa tindakan yang benar-benar dilakukan perlu dibedakan dari bukti yang tersedia untuk diperiksa orang lain. Walaupun log activity dan pengujian GUI dilakukan selama pengerjaan, portofolio ini belum menyertakan seluruh artefak pendukungnya.
+
+Ke depannya, saya ingin meningkatkan kemampuan dalam membuat kesepakatan yang lebih spesifik, terutama terkait target waktu, update progres, dan evaluasi pekerjaan. Saya juga ingin membiasakan diri menyimpan bukti pelaksanaan agar proses koordinasi dapat dievaluasi dengan lebih jelas.
 
 ## 11. Penggunaan AI
 
@@ -289,6 +302,8 @@ Selain itu, kelompok melakukan pemeriksaan hasil melalui GUI dengan menjalankan 
 
 Dari pengalaman ini, saya memahami bahwa keberhasilan sebuah kesepakatan tidak hanya dilihat dari persetujuan secara lisan, tetapi juga dari tindakan, pencatatan progres, dan proses review yang dilakukan setelahnya.
 
+Saya juga menyadari bahwa bukti pelaksanaan perlu disimpan dengan baik agar dapat diperiksa kembali. Dalam portofolio ini, dokumen pembagian tugas sudah disertakan melalui tautan, sedangkan log activity dan pengujian GUI masih dijelaskan berdasarkan pengalaman pelaksanaan.
+
 ## 13. Self-Assessment
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
@@ -297,13 +312,17 @@ Dari pengalaman ini, saya memahami bahwa keberhasilan sebuah kesepakatan tidak h
 | Objective & State | 4 | Saya dapat mengidentifikasi desire–action gap dan beberapa hambatan yang memengaruhi koordinasi kelompok. |
 | Repertoire, Language & AI | 4 | Saya menggunakan pendekatan diskusi, konfirmasi, pencatatan aktivitas, pengujian GUI, dan AI untuk membantu mengevaluasi kelengkapan evidence. |
 | Response & Adaptation | 3 | Saya memperhatikan respons anggota, memantau progres melalui log activity, dan melakukan pengecekan, tetapi target internal dan konsistensi update masih dapat diperjelas. |
-| Agreement, Action & Relationship | 4 | Pembagian tugas didokumentasikan dalam Docs, seluruh anggota mengisi log activity berdasarkan pekerjaan harian, dan hasil pengerjaan diperiksa melalui GUI. Bug atau kekurangan disampaikan melalui grup untuk ditindaklanjuti. |
+| Agreement, Action & Relationship | 3 | Pembagian tugas didokumentasikan dalam Docs dan digunakan selama pengerjaan. Log activity dan pengujian GUI dilakukan, tetapi artefak pendukungnya belum seluruhnya disertakan agar dapat diperiksa evaluator. |
 
-### Total: 19/20 — Lanjut
+### Total: 18/20 — Lanjut
 
 Berdasarkan evaluasi tersebut, saya menilai bahwa saya sudah cukup baik dalam mengidentifikasi hambatan, menginisiasi kesepakatan, dan mendorong tindakan nyata dalam kelompok.
 
-Saya juga memahami bahwa koordinasi yang baik membutuhkan pembagian tanggung jawab, transparansi aktivitas, serta pemeriksaan hasil pekerjaan. Namun, saya masih perlu meningkatkan kualitas kesepakatan, terutama dalam menentukan target waktu dan menjaga konsistensi update progres.
+Saya juga memahami bahwa koordinasi yang baik membutuhkan pembagian tanggung jawab, transparansi aktivitas, serta pemeriksaan hasil pekerjaan.
+
+Namun, saya belum memberikan skor penuh pada dimensi *Response & Adaptation* serta *Agreement, Action & Relationship* karena target internal dan konsistensi update progres masih dapat diperjelas. Selain itu, dokumen pembagian tugas sudah memiliki tautan, tetapi bukti log activity dan pengujian GUI belum seluruhnya disertakan sebagai artefak yang dapat diperiksa evaluator.
+
+Hal tersebut menjadi prioritas perbaikan saya pada proses pengerjaan dan dokumentasi tugas kelompok berikutnya.
 
 ### Assessment Dosen
 
